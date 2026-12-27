@@ -319,7 +319,7 @@
   <div id="modal-question" class="modal-backdrop fixed inset-0 z-50 hidden bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4">
     <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl w-full max-w-2xl max-h-[92vh] flex flex-col shadow-2xl overflow-hidden">
       <div class="px-5 py-4 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between shrink-0">
-        <h3 class="text-sm font-extrabold">Nova Questão</h3>
+        <h3 id="modal-question-title" class="text-sm font-extrabold">Nova Questão</h3>
         <button onclick="closeModal('modal-question')" class="p-1 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800">
           <i data-lucide="x" class="w-4 h-4"></i>
         </button>
@@ -733,6 +733,7 @@
     let typeFilter = 'all';
     let editingSubjectId = null;
     let editingChapterId = null;
+    let editingQuestionId = null;
     let tempQuestionImage = '';
     let sessionActive = false;
     let sessionFinished = false;
@@ -1541,6 +1542,7 @@
             </div>
             <div class="flex items-center gap-1">
               ${answered ? `<button onclick="resetQuestion('${q.id}')" title="Limpar resposta" class="p-1.5 rounded-lg text-slate-400 hover:text-indigo-500 hover:bg-slate-100 dark:hover:bg-slate-800"><i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i></button>` : ''}
+              ${!isSession ? `<button onclick="openQuestionModal('${q.id}')" title="Editar questão" class="p-1.5 rounded-lg text-slate-400 hover:text-indigo-500 hover:bg-slate-100 dark:hover:bg-slate-800"><i data-lucide="pencil" class="w-3.5 h-3.5"></i></button>` : ''}
               ${!isSession ? `<button onclick="deleteQuestion('${q.id}')" title="Excluir questão" class="p-1.5 rounded-lg text-slate-400 hover:text-rose-500 hover:bg-rose-50 dark:hover:bg-rose-950/40"><i data-lucide="trash-2" class="w-3.5 h-3.5"></i></button>` : ''}
             </div>
           </div>
@@ -1762,36 +1764,75 @@
     }
 
     // ==================== NOVA QUESTÃO & IMAGEM ====================
-    function openQuestionModal() {
-      tempQuestionImage = '';
-      document.getElementById('q-image-url').value = '';
-      document.getElementById('q-image-preview').src = '';
-      document.getElementById('q-image-preview-wrap').classList.add('hidden');
-      document.getElementById('q-stem').value = '';
-      ['A', 'B', 'C', 'D', 'E'].forEach(l => document.getElementById('q-opt-' + l).value = '');
-      document.getElementById('q-comment').value = '';
-      document.getElementById('q-ref').value = '';
+    function openQuestionModal(qId = null) {
+      editingQuestionId = qId;
+      const q = qId ? state.questions.find(x => x.id === qId) : null;
+      const titleEl = document.getElementById('modal-question-title');
+      if (titleEl) titleEl.textContent = q ? 'Editar Questão' : 'Nova Questão';
 
-      let defArea = 'area-2';
-      let defSubj = '';
-      let defChap = '';
-      if (activeScope.type === 'area') defArea = activeScope.id;
-      if (activeScope.type === 'subject') {
-        const s = state.subjects.find(x => x.id === activeScope.id);
-        if (s) { defArea = s.areaId; defSubj = s.id; }
+      if (q) {
+        tempQuestionImage = q.image || '';
+        document.getElementById('q-image-url').value = (q.image && !q.image.startsWith('data:')) ? q.image : '';
+        document.getElementById('q-image-file').value = '';
+        const wrap = document.getElementById('q-image-preview-wrap');
+        const img = document.getElementById('q-image-preview');
+        if (q.image) {
+          img.src = q.image;
+          wrap.classList.remove('hidden');
+        } else {
+          img.src = '';
+          wrap.classList.add('hidden');
+        }
+
+        document.getElementById('q-type').value = q.type || 'correta';
+        document.getElementById('q-answer').value = q.answer || 'A';
+        document.getElementById('q-stem').value = q.stem || '';
+        ['A', 'B', 'C', 'D', 'E'].forEach(l => {
+          document.getElementById('q-opt-' + l).value = (q.options && q.options[l]) || '';
+        });
+        document.getElementById('q-comment').value = q.comment || '';
+        document.getElementById('q-ref').value = q.reference || '';
+
+        const defArea = q.areaId || 'area-2';
+        populateAreaSelect('q-area', defArea);
+        populateSubjectSelect('q-subject', defArea, 'q-chapter');
+        if (q.subjectId) {
+          document.getElementById('q-subject').value = q.subjectId;
+          populateChapterSelect('q-chapter', q.subjectId);
+        }
+        if (q.chapterId) document.getElementById('q-chapter').value = q.chapterId;
+      } else {
+        tempQuestionImage = '';
+        document.getElementById('q-image-url').value = '';
+        document.getElementById('q-image-file').value = '';
+        document.getElementById('q-image-preview').src = '';
+        document.getElementById('q-image-preview-wrap').classList.add('hidden');
+        document.getElementById('q-stem').value = '';
+        ['A', 'B', 'C', 'D', 'E'].forEach(l => document.getElementById('q-opt-' + l).value = '');
+        document.getElementById('q-comment').value = '';
+        document.getElementById('q-ref').value = '';
+
+        let defArea = 'area-2';
+        let defSubj = '';
+        let defChap = '';
+        if (activeScope.type === 'area') defArea = activeScope.id;
+        if (activeScope.type === 'subject') {
+          const s = state.subjects.find(x => x.id === activeScope.id);
+          if (s) { defArea = s.areaId; defSubj = s.id; }
+        }
+        if (activeScope.type === 'chapter') {
+          const c = state.chapters.find(x => x.id === activeScope.id);
+          const s = c ? state.subjects.find(x => x.id === c.subjectId) : null;
+          if (s) { defArea = s.areaId; defSubj = s.id; defChap = c.id; }
+        }
+        populateAreaSelect('q-area', defArea);
+        populateSubjectSelect('q-subject', defArea, 'q-chapter');
+        if (defSubj) {
+          document.getElementById('q-subject').value = defSubj;
+          populateChapterSelect('q-chapter', defSubj);
+        }
+        if (defChap) document.getElementById('q-chapter').value = defChap;
       }
-      if (activeScope.type === 'chapter') {
-        const c = state.chapters.find(x => x.id === activeScope.id);
-        const s = c ? state.subjects.find(x => x.id === c.subjectId) : null;
-        if (s) { defArea = s.areaId; defSubj = s.id; defChap = c.id; }
-      }
-      populateAreaSelect('q-area', defArea);
-      populateSubjectSelect('q-subject', defArea, 'q-chapter');
-      if (defSubj) {
-        document.getElementById('q-subject').value = defSubj;
-        populateChapterSelect('q-chapter', defSubj);
-      }
-      if (defChap) document.getElementById('q-chapter').value = defChap;
       openModal('modal-question');
     }
 
@@ -1858,196 +1899,45 @@
         E: document.getElementById('q-opt-E').value.trim()
       };
 
-      state.questions.unshift({
-        id: uid('q'),
-        areaId,
-        subjectId,
-        chapterId,
-        type,
-        stem,
-        options,
-        answer,
-        comment: document.getElementById('q-comment').value.trim(),
-        reference: document.getElementById('q-ref').value.trim(),
-        image: tempQuestionImage || document.getElementById('q-image-url').value.trim(),
-        selected: null,
-        eliminated: []
-      });
+      const image = tempQuestionImage || document.getElementById('q-image-url').value.trim();
+
+      if (editingQuestionId) {
+        const q = state.questions.find(x => x.id === editingQuestionId);
+        if (q) {
+          q.areaId = areaId;
+          q.subjectId = subjectId;
+          q.chapterId = chapterId;
+          q.type = type;
+          q.stem = stem;
+          q.options = options;
+          q.answer = answer;
+          q.comment = document.getElementById('q-comment').value.trim();
+          q.reference = document.getElementById('q-ref').value.trim();
+          q.image = image;
+        }
+        editingQuestionId = null;
+        showToast('Questão atualizada!');
+      } else {
+        state.questions.unshift({
+          id: uid('q'),
+          areaId,
+          subjectId,
+          chapterId,
+          type,
+          stem,
+          options,
+          answer,
+          comment: document.getElementById('q-comment').value.trim(),
+          reference: document.getElementById('q-ref').value.trim(),
+          image,
+          selected: null,
+          eliminated: []
+        });
+        showToast('Questão adicionada!');
+      }
 
       saveState();
       closeModal('modal-question');
-      renderAll();
-      showToast('Questão adicionada!');
-    }
-
-    // ==================== IMPORTADOR JSON (NOTEBOOKLM) ====================
-    function openImportModal() {
-      let defArea = 'area-2';
-      if (activeScope.type === 'area') defArea = activeScope.id;
-      populateAreaSelect('imp-area', defArea);
-      populateSubjectSelect('imp-subject', defArea, 'imp-chapter');
-      document.getElementById('imp-new-chapter').value = '';
-      document.getElementById('imp-json').value = '';
-      openModal('modal-import');
-    }
-
-    function loadJsonFileToTextarea(input) {
-      const file = input.files && input.files[0];
-      if (!file) return;
-      const reader = new FileReader();
-      reader.onload = (e) => { document.getElementById('imp-json').value = e.target.result || ''; };
-      reader.readAsText(file, 'utf-8');
-    }
-
-    function importJsonQuestions() {
-      const areaId = document.getElementById('imp-area').value;
-      const subjectId = document.getElementById('imp-subject').value;
-      let chapterId = document.getElementById('imp-chapter').value;
-      const newChapName = document.getElementById('imp-new-chapter').value.trim();
-
-      if (newChapName && subjectId) {
-        chapterId = uid('chap');
-        state.chapters.push({ id: chapterId, subjectId, name: newChapName });
-        if (!state.expandedSubjects.includes(subjectId)) state.expandedSubjects.push(subjectId);
-      }
-
-      let raw = document.getElementById('imp-json').value.trim();
-      if (!raw) { showToast('Cole o JSON das questões', 'error'); return; }
-      raw = raw.replace(/^```json\s*/i, '').replace(/^```\s*/i, '').replace(/```\s*$/, '').trim();
-
-      try {
-        const parsed = JSON.parse(raw);
-        const items = Array.isArray(parsed)
-          ? parsed
-          : Array.isArray(parsed.questoes)
-          ? parsed.questoes
-          : Array.isArray(parsed.questions)
-          ? parsed.questions
-          : [parsed];
-        let added = 0;
-
-        items.forEach(item => {
-          const stem = item.enunciado || item.stem || item.pergunta || item.question || '';
-          const opts = item.alternativas || item.options || {};
-          const answer = String(item.gabarito || item.answer || 'A').trim().toUpperCase().charAt(0);
-          if (!stem) return;
-
-          state.questions.unshift({
-            id: uid('q'),
-            areaId,
-            subjectId,
-            chapterId,
-            type: (item.tipo || item.type || 'correta').toLowerCase().includes('inc') ? 'incorreta'
-                : (item.tipo || item.type || '').toLowerCase().includes('c') && (item.tipo || item.type || '').toLowerCase().includes('e') ? 'ce'
-                : 'correta',
-            stem,
-            options: {
-              A: opts.A || opts.a || '',
-              B: opts.B || opts.b || '',
-              C: opts.C || opts.c || '',
-              D: opts.D || opts.d || '',
-              E: opts.E || opts.e || ''
-            },
-            answer: ['A', 'B', 'C', 'D', 'E'].includes(answer) ? answer : 'A',
-            comment: item.comentario || item.comment || item.explicacao || item.explanation || '',
-            reference: item.referencia || item.reference || (parsed.quiz || ''),
-            image: item.imagem || item.image || '',
-            selected: null,
-            eliminated: []
-          });
-          added++;
-        });
-
-        saveState();
-        closeModal('modal-import');
-        renderAll();
-        showToast(`${added} questão(ões) importada(s)!`);
-      } catch (err) {
-        console.error(err);
-        showToast('JSON inválido. Verifique as barras duplas \\\\ nas fórmulas.', 'error');
-      }
-    }
-
-    // ==================== CONFIGURAR SIMULADO / PDF ====================
-    function openSimConfigModal() {
-      const container = document.getElementById('sim-tree-container');
-      container.innerHTML = AREAS.map(area => {
-        const subjs = state.subjects.filter(s => s.areaId === area.id);
-        const aCount = state.questions.filter(q => q.areaId === area.id).length;
-        return `
-          <div class="space-y-1">
-            <label class="flex items-center justify-between gap-2 text-xs font-bold cursor-pointer">
-              <span class="flex items-center gap-2 min-w-0">
-                <input type="checkbox" class="sim-area-cb rounded border-slate-300 text-indigo-600" data-area="${area.id}" checked onchange="onSimAreaToggle('${area.id}', this.checked)" />
-                <span class="truncate">${esc(area.name)}</span>
-              </span>
-              <span class="text-[10px] font-semibold text-slate-400 shrink-0">${aCount} q.</span>
-            </label>
-            ${subjs.length ? `<div class="pl-6 space-y-1">${subjs.map(s => {
-              const sCount = state.questions.filter(q => q.subjectId === s.id).length;
-              return `
-                <label class="flex items-center justify-between gap-2 text-[11px] font-medium text-slate-600 dark:text-slate-400 cursor-pointer">
-                  <span class="flex items-center gap-2 min-w-0">
-                    <input type="checkbox" class="sim-subj-cb rounded border-slate-300 text-indigo-600" data-area="${area.id}" data-subj="${s.id}" checked />
-                    <span class="truncate">${esc(s.name)}</span>
-                  </span>
-                  <span class="text-[10px] text-slate-400 shrink-0">${sCount} q.</span>
-                </label>
-              `;
-            }).join('')}</div>` : ''}
-          </div>
-        `;
-      }).join('');
-      openModal('modal-sim-config');
-    }
-
-    function onSimAreaToggle(areaId, checked) {
-      document.querySelectorAll(`.sim-subj-cb[data-area="${areaId}"]`).forEach(cb => { cb.checked = checked; });
-    }
-
-    function toggleAllSimCheckboxes(checked) {
-      document.querySelectorAll('.sim-area-cb, .sim-subj-cb').forEach(cb => { cb.checked = checked; });
-    }
-
-    function setSimQty(val) {
-      const inp = document.getElementById('sim-qty');
-      if (val === 'all') inp.value = Math.max(1, state.questions.length);
-      else inp.value = val;
-    }
-
-    function collectConfiguredQuestions() {
-      const selectedAreas = Array.from(document.querySelectorAll('.sim-area-cb:checked')).map(cb => cb.dataset.area);
-      const selectedSubjs = Array.from(document.querySelectorAll('.sim-subj-cb:checked')).map(cb => cb.dataset.subj);
-      const filterMode = document.getElementById('sim-filter').value;
-      const qty = parseInt(document.getElementById('sim-qty').value, 10) || 10;
-      const shuffle = document.getElementById('sim-shuffle').checked;
-      sessionIncludePdfKey = document.getElementById('sim-pdf-key').checked;
-
-      let pool = state.questions.filter(q => {
-        const matchSubj = q.subjectId && selectedSubjs.includes(q.subjectId);
-        const matchAreaNoSubj = !q.subjectId && selectedAreas.includes(q.areaId);
-        if (!matchSubj && !matchAreaNoSubj && !selectedAreas.includes(q.areaId)) return false;
-        if (filterMode === 'unanswered' && q.selected) return false;
-        if (filterMode === 'wrong' && (!q.selected || q.selected === q.answer)) return false;
-        return true;
-      });
-
-      if (shuffle) pool = [...pool].sort(() => Math.random() - 0.5);
-      return pool.slice(0, qty);
-    }
-
-    function startConfiguredSim() {
-      const pool = collectConfiguredQuestions();
-      if (pool.length === 0) { showToast('Nenhuma questão encontrada com esses filtros', 'error'); return; }
-      sessionQueue = pool;
-      sessionIndex = 0;
-      sessionActive = true;
-      sessionFinished = false;
-      simSeconds = 0;
-      simPaused = false;
-      startSimTimer();
-      closeModal('modal-sim-config');
-      toggleSidebar(false);
       renderAll();
     }
 
