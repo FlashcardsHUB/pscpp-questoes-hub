@@ -1917,11 +1917,17 @@
 
       try {
         const parsed = JSON.parse(raw);
-        const items = Array.isArray(parsed) ? parsed : (Array.isArray(parsed.questoes) ? parsed.questoes : [parsed]);
+        const items = Array.isArray(parsed)
+          ? parsed
+          : Array.isArray(parsed.questoes)
+          ? parsed.questoes
+          : Array.isArray(parsed.questions)
+          ? parsed.questions
+          : [parsed];
         let added = 0;
 
         items.forEach(item => {
-          const stem = item.enunciado || item.stem || item.pergunta || '';
+          const stem = item.enunciado || item.stem || item.pergunta || item.question || '';
           const opts = item.alternativas || item.options || {};
           const answer = String(item.gabarito || item.answer || 'A').trim().toUpperCase().charAt(0);
           if (!stem) return;
@@ -1943,8 +1949,8 @@
               E: opts.E || opts.e || ''
             },
             answer: ['A', 'B', 'C', 'D', 'E'].includes(answer) ? answer : 'A',
-            comment: item.comentario || item.comment || item.explicacao || '',
-            reference: item.referencia || item.reference || '',
+            comment: item.comentario || item.comment || item.explicacao || item.explanation || '',
+            reference: item.referencia || item.reference || (parsed.quiz || ''),
             image: item.imagem || item.image || '',
             selected: null,
             eliminated: []
