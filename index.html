@@ -163,15 +163,18 @@
 
       <!-- Rodapé da Sidebar -->
       <div class="p-3 border-t border-slate-200 dark:border-slate-800/80 space-y-2">
-        <div id="sync-status-badge" class="flex items-center justify-center gap-1.5 px-2.5 py-1.5 rounded-lg text-[10px] font-semibold bg-slate-100 dark:bg-slate-800/70 text-slate-500 dark:text-slate-400">
-          <span class="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse" id="sync-status-dot"></span>
-          <span id="sync-status-text">Conectando à nuvem...</span>
-        </div>
+        <button onclick="openGithubSyncModal()" id="sync-status-badge" class="w-full flex items-center justify-center gap-1.5 px-2.5 py-1.5 rounded-lg text-[10px] font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800/70 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-300 transition-colors cursor-pointer" title="Configurar sincronização via GitHub">
+          <span class="w-1.5 h-1.5 rounded-full bg-amber-400" id="sync-status-dot"></span>
+          <span id="sync-status-text">Sincronizar via GitHub</span>
+        </button>
         <div class="flex items-center justify-between gap-2">
           <button onclick="toggleTheme()" class="flex-1 flex items-center justify-center gap-2 px-3 py-2 rounded-xl text-xs font-medium bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors">
             <i data-lucide="sun" class="w-3.5 h-3.5 hidden dark:block"></i>
             <i data-lucide="moon" class="w-3.5 h-3.5 block dark:hidden"></i>
             <span id="theme-label">Tema Claro</span>
+          </button>
+          <button onclick="openGithubSyncModal()" title="Publicar &amp; Sincronizar via GitHub" class="p-2 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors">
+            <i data-lucide="github" class="w-4 h-4"></i>
           </button>
           <button onclick="openBackupModal()" title="Backup e Restauração" class="p-2 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors">
             <i data-lucide="database" class="w-4 h-4"></i>
@@ -472,65 +475,68 @@
       <div class="p-5 space-y-4 overflow-y-auto flex-1">
         <div>
           <div class="flex items-center justify-between mb-2">
-            <label class="text-xs font-semibold text-slate-600 dark:text-slate-300">Disciplinas / Áreas do Simulado</label>
-            <div class="flex gap-2">
-              <button type="button" onclick="toggleAllSimCheckboxes(true)" class="text-[11px] font-semibold text-indigo-600 dark:text-indigo-400 hover:underline">Selecionar todas</button>
-              <button type="button" onclick="toggleAllSimCheckboxes(false)" class="text-[11px] font-semibold text-slate-500 hover:underline">Limpar</button>
+            <label class="text-xs font-semibold text-slate-600 dark:text-slate-300">Selecione as Áreas e Matérias</label>
+            <div class="flex gap-2 text-[11px] font-semibold">
+              <button type="button" onclick="toggleAllSimCheckboxes(true)" class="text-indigo-600 dark:text-indigo-400 hover:underline">Selecionar todas</button>
+              <span class="text-slate-300 dark:text-slate-700">|</span>
+              <button type="button" onclick="toggleAllSimCheckboxes(false)" class="text-slate-500 hover:underline">Limpar</button>
             </div>
           </div>
-          <div id="sim-tree-container" class="max-h-52 overflow-y-auto rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950/50 p-3 space-y-2"></div>
+          <div id="sim-tree-container" class="max-h-48 overflow-y-auto p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 space-y-2.5"></div>
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
           <div>
-            <label class="block text-xs font-semibold mb-1.5 text-slate-600 dark:text-slate-300">Filtro de Questões</label>
+            <label class="block text-xs font-semibold mb-1 text-slate-600 dark:text-slate-300">Quantidade de Questões</label>
+            <input id="sim-qty" type="number" min="1" value="10" class="w-full px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700" />
+            <div class="flex flex-wrap gap-1 mt-1.5">
+              <button type="button" onclick="setSimQty(5)" class="px-2 py-0.5 rounded-md text-[10px] font-semibold bg-slate-200/80 dark:bg-slate-800 hover:bg-indigo-100 dark:hover:bg-indigo-500/20">5</button>
+              <button type="button" onclick="setSimQty(10)" class="px-2 py-0.5 rounded-md text-[10px] font-semibold bg-slate-200/80 dark:bg-slate-800 hover:bg-indigo-100 dark:hover:bg-indigo-500/20">10</button>
+              <button type="button" onclick="setSimQty(20)" class="px-2 py-0.5 rounded-md text-[10px] font-semibold bg-slate-200/80 dark:bg-slate-800 hover:bg-indigo-100 dark:hover:bg-indigo-500/20">20</button>
+              <button type="button" onclick="setSimQty(30)" class="px-2 py-0.5 rounded-md text-[10px] font-semibold bg-slate-200/80 dark:bg-slate-800 hover:bg-indigo-100 dark:hover:bg-indigo-500/20">30</button>
+              <button type="button" onclick="setSimQty(50)" class="px-2 py-0.5 rounded-md text-[10px] font-semibold bg-slate-200/80 dark:bg-slate-800 hover:bg-indigo-100 dark:hover:bg-indigo-500/20">50</button>
+              <button type="button" onclick="setSimQty('all')" class="px-2 py-0.5 rounded-md text-[10px] font-semibold bg-slate-200/80 dark:bg-slate-800 hover:bg-indigo-100 dark:hover:bg-indigo-500/20">Todas</button>
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold mb-1 text-slate-600 dark:text-slate-300">Filtro</label>
             <select id="sim-filter" class="w-full px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
               <option value="all">Todas as questões</option>
               <option value="unanswered">Apenas não respondidas</option>
               <option value="wrong">Apenas erradas (Refazer)</option>
             </select>
           </div>
-          <div>
-            <label class="block text-xs font-semibold mb-1.5 text-slate-600 dark:text-slate-300">Quantidade de Questões</label>
-            <input id="sim-qty" type="number" min="1" value="10" class="w-full px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700" />
-          </div>
         </div>
 
-        <div class="flex flex-wrap gap-1.5">
-          <button type="button" onclick="setSimQty(5)" class="px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700">5</button>
-          <button type="button" onclick="setSimQty(10)" class="px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700">10</button>
-          <button type="button" onclick="setSimQty(20)" class="px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700">20</button>
-          <button type="button" onclick="setSimQty(30)" class="px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700">30</button>
-          <button type="button" onclick="setSimQty(50)" class="px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700">50</button>
-          <button type="button" onclick="setSimQty('all')" class="px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700">Todas</button>
-        </div>
-
-        <div class="space-y-2 pt-1">
+        <div class="flex flex-wrap gap-4 pt-1">
           <label class="flex items-center gap-2 text-xs font-medium cursor-pointer">
-            <input id="sim-shuffle" type="checkbox" checked class="rounded border-slate-300 text-indigo-600 focus:ring-indigo-500" />
-            <span>Embaralhar ordem das questões</span>
+            <input id="sim-shuffle" type="checkbox" checked class="rounded border-slate-300 text-indigo-600" />
+            <span>Embaralhar questões</span>
           </label>
           <label class="flex items-center gap-2 text-xs font-medium cursor-pointer">
-            <input id="sim-pdf-key" type="checkbox" checked class="rounded border-slate-300 text-indigo-600 focus:ring-indigo-500" />
-            <span>Incluir Gabarito Oficial e comentários ao gerar PDF</span>
+            <input id="sim-pdf-key" type="checkbox" checked class="rounded border-slate-300 text-indigo-600" />
+            <span>Incluir gabarito e comentários no PDF</span>
           </label>
         </div>
       </div>
-      <div class="px-5 py-3.5 bg-slate-50 dark:bg-slate-800/40 border-t border-slate-200 dark:border-slate-800 flex flex-wrap justify-end gap-2 shrink-0">
-        <button onclick="closeModal('modal-sim-config')" class="px-4 py-2 rounded-xl text-xs font-semibold bg-slate-200/70 hover:bg-slate-300/70 dark:bg-slate-800 dark:hover:bg-slate-700">Cancelar</button>
-        <button onclick="generateSimPdfFromConfig()" class="flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-semibold bg-slate-800 hover:bg-slate-700 dark:bg-slate-700 dark:hover:bg-slate-600 text-white">
+      <div class="px-5 py-3.5 bg-slate-50 dark:bg-slate-800/40 border-t border-slate-200 dark:border-slate-800 flex flex-wrap justify-between gap-2 shrink-0">
+        <button onclick="generateSimPdfFromConfig()" class="flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-white">
           <i data-lucide="printer" class="w-3.5 h-3.5"></i>
           <span>Gerar PDF</span>
         </button>
-        <button onclick="startConfiguredSim()" class="flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-semibold bg-emerald-600 hover:bg-emerald-500 text-white">
-          <i data-lucide="play" class="w-3.5 h-3.5"></i>
-          <span>Iniciar Simulado</span>
-        </button>
+        <div class="flex gap-2">
+          <button onclick="closeModal('modal-sim-config')" class="px-4 py-2 rounded-xl text-xs font-semibold bg-slate-200/70 hover:bg-slate-300/70 dark:bg-slate-800 dark:hover:bg-slate-700">Cancelar</button>
+          <button onclick="startConfiguredSim()" class="flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-semibold bg-emerald-600 hover:bg-emerald-500 text-white">
+            <i data-lucide="play" class="w-3.5 h-3.5"></i>
+            <span>Iniciar Simulado</span>
+          </button>
+        </div>
       </div>
     </div>
   </div>
 
-  <!-- ==================== MODAL: BACKUP & RESTAURAÇÃO ==================== -->
+  <!-- ==================== MODAL: BACKUP E RESTAURAÇÃO ==================== -->
   <div id="modal-backup" class="modal-backdrop fixed inset-0 z-50 hidden bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4">
     <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl w-full max-w-md shadow-2xl overflow-hidden">
       <div class="px-5 py-4 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between">
@@ -540,126 +546,208 @@
         </button>
       </div>
       <div class="p-5 space-y-3">
-        <p class="text-xs text-slate-600 dark:text-slate-400">Os seus dados já sincronizam automaticamente na nuvem. Use o backup abaixo se quiser guardar uma cópia extra em arquivo <code>.json</code>.</p>
-        <button onclick="exportBackupJson()" class="w-full flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs font-semibold bg-indigo-600 hover:bg-indigo-500 text-white transition-colors">
+        <button onclick="exportBackupJson()" class="w-full flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs font-semibold bg-indigo-600 hover:bg-indigo-500 text-white">
           <i data-lucide="download" class="w-4 h-4"></i>
           <span>Exportar Backup (.json)</span>
         </button>
-        <label class="cursor-pointer w-full flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors">
+        <label class="w-full cursor-pointer flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200">
           <i data-lucide="upload" class="w-4 h-4"></i>
           <span>Restaurar Backup (.json)</span>
           <input type="file" accept=".json" class="hidden" onchange="importBackupJson(this)" />
         </label>
-        <button onclick="resetAllProgress()" class="w-full flex items-center justify-center gap-2 px-4 py-2 rounded-xl text-xs font-semibold text-rose-600 dark:text-rose-400 hover:bg-rose-50 dark:hover:bg-rose-950/40 transition-colors">
-          <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
-          <span>Zerar apenas acertos/erros</span>
+        <div class="pt-2 border-t border-slate-200 dark:border-slate-800">
+          <button onclick="resetAllProgress()" class="w-full flex items-center justify-center gap-2 px-4 py-2 rounded-xl text-xs font-semibold text-rose-600 hover:bg-rose-50 dark:hover:bg-rose-950/40">
+            <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
+            <span>Zerar progresso (manter questões)</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: PUBLICAR & SINCRONIZAR VIA GITHUB ==================== -->
+  <div id="modal-github-sync" class="modal-backdrop fixed inset-0 z-50 hidden bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl w-full max-w-lg shadow-2xl overflow-hidden">
+      <!-- Cabeçalho -->
+      <div class="px-6 py-4 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+          <div class="w-10 h-10 rounded-xl bg-slate-900 dark:bg-slate-800 text-white flex items-center justify-center shrink-0">
+            <i data-lucide="github" class="w-5 h-5"></i>
+          </div>
+          <div class="min-w-0">
+            <h3 class="text-sm font-extrabold truncate">Publicar &amp; Sincronizar via GitHub</h3>
+            <p class="text-[11px] text-slate-500 dark:text-slate-400 truncate">Atualize o repositório direto de dentro do aplicativo</p>
+          </div>
+        </div>
+        <button onclick="closeModal('modal-github-sync')" class="p-1.5 rounded-lg text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">
+          <i data-lucide="x" class="w-4 h-4"></i>
         </button>
+      </div>
+
+      <div class="p-5 space-y-4">
+        <!-- Bloco: Configuração do Repositório -->
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-800/30 p-4 space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <div class="flex items-center gap-1.5 text-[11px] font-extrabold uppercase tracking-wider text-slate-600 dark:text-slate-300">
+              <i data-lucide="key-round" class="w-3.5 h-3.5 text-indigo-500"></i>
+              <span>Configuração do Repositório</span>
+            </div>
+            <span id="gh-status-pill" class="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-slate-200 text-slate-600 dark:bg-slate-700 dark:text-slate-300">Não configurado</span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-[10px] font-bold uppercase tracking-wide text-slate-500 dark:text-slate-400 mb-1">Usuário GitHub</label>
+              <input id="gh-user" type="text" placeholder="seu-usuario" class="w-full px-3 py-2 rounded-xl text-xs bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+            </div>
+            <div>
+              <label class="block text-[10px] font-bold uppercase tracking-wide text-slate-500 dark:text-slate-400 mb-1">Repositório</label>
+              <input id="gh-repo" type="text" placeholder="pscpp-questoes-hub" class="w-full px-3 py-2 rounded-xl text-xs bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-[10px] font-bold uppercase tracking-wide text-slate-500 dark:text-slate-400 mb-1">Personal Access Token (github_pat_... ou ghp_...)</label>
+            <input id="gh-token" type="password" placeholder="ghp_xxxxxxxxxxxxxxxxxxxx" class="w-full px-3 py-2 rounded-xl text-xs bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          </div>
+
+          <div class="flex items-center justify-between gap-2 pt-1">
+            <button type="button" onclick="clearGithubConfig()" class="text-[11px] font-semibold text-rose-500 hover:underline">Limpar token salvo</button>
+            <button type="button" onclick="saveGithubConfig()" class="px-4 py-2 rounded-xl text-xs font-bold bg-slate-900 hover:bg-slate-800 dark:bg-indigo-600 dark:hover:bg-indigo-500 text-white transition-colors">Salvar Configuração Local</button>
+          </div>
+        </div>
+
+        <!-- Bloco: Ações Diretas -->
+        <div class="rounded-2xl border border-indigo-200 dark:border-indigo-900/60 bg-indigo-50/60 dark:bg-indigo-950/20 p-4 space-y-3">
+          <div class="flex items-center gap-1.5 text-[11px] font-extrabold uppercase tracking-wider text-indigo-700 dark:text-indigo-300">
+            <i data-lucide="cloud-upload" class="w-3.5 h-3.5"></i>
+            <span>Ações Diretas</span>
+          </div>
+
+          <button type="button" id="btn-gh-push" onclick="githubPushData()" class="w-full flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs font-bold bg-indigo-600 hover:bg-indigo-500 text-white shadow-sm transition-colors">
+            <i data-lucide="upload-cloud" class="w-4 h-4"></i>
+            <span>Enviar Minhas Questões para o GitHub (questoes-padrao.json)</span>
+          </button>
+
+          <p class="text-[11px] text-slate-600 dark:text-slate-400 leading-relaxed">
+            Atualiza imediatamente o arquivo <code>questoes-padrao.json</code> no seu repositório. Ao mesclar, reconhece matérias, capítulos e questões novas mantendo o seu progresso intacto.
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1">
+            <button type="button" id="btn-gh-merge" onclick="githubPullData('merge')" class="flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl text-xs font-bold bg-white dark:bg-slate-900 border border-indigo-300 dark:border-indigo-700 text-indigo-700 dark:text-indigo-300 hover:bg-indigo-50 dark:hover:bg-indigo-950/40 transition-colors">
+              <i data-lucide="cloud-download" class="w-3.5 h-3.5"></i>
+              <span>Mesclar do GitHub</span>
+            </button>
+            <button type="button" id="btn-gh-replace" onclick="githubPullData('replace')" class="flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl text-xs font-bold bg-white dark:bg-slate-900 border border-rose-300 dark:border-rose-800 text-rose-600 dark:text-rose-400 hover:bg-rose-50 dark:hover:bg-rose-950/40 transition-colors">
+              <i data-lucide="refresh-cw" class="w-3.5 h-3.5"></i>
+              <span>Substituir pelo GitHub</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="px-6 py-3 border-t border-slate-200 dark:border-slate-800 flex justify-end">
+        <button onclick="closeModal('modal-github-sync')" class="px-4 py-1.5 rounded-xl text-xs font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">Fechar</button>
       </div>
     </div>
   </div>
 
   <!-- Container de Notificações (Toast) -->
-  <div id="toast-container" class="fixed bottom-4 right-4 z-50 space-y-2 pointer-events-none"></div>
+  <div id="toast-container" class="fixed bottom-4 right-4 z-[60] flex flex-col gap-2 pointer-events-none"></div>
 
-  <!-- ==================== LÓGICA PRINCIPAL DO APP ==================== -->
   <script>
-    // 7 Áreas Oficiais do Edital PSCPP
+    // ==================== DADOS DO EDITAL PSCPP ====================
     const AREAS = [
-      { id: 'area-1', short: 'I',   name: 'I - MANOBRABILIDADE DO NAVIO (SHIP MANOEUVRABILITY)' },
-      { id: 'area-2', short: 'II',  name: 'II - ARTE NAVAL (SHIPHANDLING)' },
-      { id: 'area-3', short: 'III', name: 'III - NAVEGAÇÃO EM ÁGUAS RESTRITAS' },
-      { id: 'area-4', short: 'IV',  name: 'IV - LEGISLAÇÃO E REGULAMENTAÇÃO' },
-      { id: 'area-5', short: 'V',   name: 'V - METEOROLOGIA, OCEANOGRAFIA E NAVEGAÇÃO' },
-      { id: 'area-6', short: 'VI',  name: 'VI - COMUNICAÇÕES' },
-      { id: 'area-7', short: 'VII', name: 'VII - CONHECIMENTOS GERAIS' }
+      { id: 'area-1', short: 'I - Manobrabilidade', name: 'I - MANOBRABILIDADE DO NAVIO (SHIP MANOEUVERABILITY)' },
+      { id: 'area-2', short: 'II - Arte Naval', name: 'II - ARTE NAVAL (SHIPHANDLING)' },
+      { id: 'area-3', short: 'III - Águas Restritas', name: 'III - NAVEGAÇÃO EM ÁGUAS RESTRITAS' },
+      { id: 'area-4', short: 'IV - Legislação', name: 'IV - LEGISLAÇÃO E REGULAMENTAÇÃO' },
+      { id: 'area-5', short: 'V - Meteo/Ocean/Nav', name: 'V - METEOROLOGIA, OCEANOGRAFIA E NAVEGAÇÃO' },
+      { id: 'area-6', short: 'VI - Comunicações', name: 'VI - COMUNICAÇÕES' },
+      { id: 'area-7', short: 'VII - Conhecimentos Gerais', name: 'VII - CONHECIMENTOS GERAIS' }
     ];
 
     function uid(prefix = 'id') {
-      return prefix + '-' + Math.random().toString(36).slice(2, 9) + '-' + Date.now().toString(36);
+      return `${prefix}_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`;
     }
 
-    function getSeedData() {
-      return {
-        theme: 'dark',
-        expandedAreas: ['area-2'],
-        expandedSubjects: ['subj-seed-1'],
-        subjects: [
-          { id: 'subj-seed-1', areaId: 'area-2', name: 'Nomenclatura do Navio' }
-        ],
-        chapters: [
-          { id: 'chap-seed-1', subjectId: 'subj-seed-1', name: 'Cap. 1 - Obras Vivas e Carena' },
-          { id: 'chap-seed-2', subjectId: 'subj-seed-1', name: 'Cap. 2 - Dimensões e Deslocamento' }
-        ],
-        questions: [
-          {
-            id: 'q-seed-1',
-            areaId: 'area-2',
-            subjectId: 'subj-seed-1',
-            chapterId: 'chap-seed-1',
-            type: 'correta',
-            stem: 'Considerando um navio em equilíbrio hidrostático em água salgada de densidade $\\rho = 1{,}025\\ \\text{t/m}^3$, o deslocamento $\\Delta$ é obtido multiplicando-se o volume das obras vivas ($V$) pela densidade. Assinale a alternativa CORRETA sobre a relação entre obras vivas, carena e deslocamento:',
-            options: {
-              A: 'Obras vivas representam o volume submerso, e $\\Delta = \\rho \\cdot V$.',
-              B: 'Carena representa o volume submerso, e $\\Delta = \\rho / V$.',
-              C: 'Obras mortas representam a parte submersa, e $\\Delta = \\rho \\cdot V$.',
-              D: 'Carena representa a superfície emersa, e $\\Delta = V / \\rho$.',
-              E: 'Obras vivas representam a área emersa, e $\\Delta = \\rho + V$.'
-            },
-            answer: 'A',
-            comment: 'Obras vivas é o VOLUME físico submerso; carena é apenas o invólucro geométrico (superfície). Pela hidrostática, $\\Delta = \\rho \\cdot V$.',
-            reference: 'Arte Naval 1.11',
-            image: '',
-            selected: null,
-            eliminated: []
+    let state = {
+      theme: 'dark',
+      expandedAreas: ['area-2'],
+      expandedSubjects: ['subj-an-1'],
+      subjects: [
+        { id: 'subj-an-1', areaId: 'area-2', name: 'Nomenclatura do Navio' }
+      ],
+      chapters: [
+        { id: 'chap-an-1', subjectId: 'subj-an-1', name: 'Cap. 1 - Obras Vivas e Carena' },
+        { id: 'chap-an-2', subjectId: 'subj-an-1', name: 'Cap. 2 - Dimensões e Deslocamento' }
+      ],
+      questions: [
+        {
+          id: 'q-demo-1',
+          areaId: 'area-2',
+          subjectId: 'subj-an-1',
+          chapterId: 'chap-an-1',
+          type: 'correta',
+          stem: 'De acordo com a Arte Naval, sendo $V$ o volume da carena e $\\rho$ a densidade da água do mar, o deslocamento $\\Delta$ é corretamente expresso por:',
+          options: {
+            A: '$\\Delta = V \\cdot \\rho$',
+            B: '$\\Delta = \\frac{V}{\\rho}$',
+            C: '$\\Delta = \\frac{\\rho}{V}$',
+            D: '$\\Delta = V + \\rho$',
+            E: '$\\Delta = V - \\rho$'
           },
-          {
-            id: 'q-seed-2',
-            areaId: 'area-2',
-            subjectId: 'subj-seed-1',
-            chapterId: 'chap-seed-2',
-            type: 'ce',
-            stem: 'Analise as assertivas abaixo sobre dimensões e estrutura do casco (C = Certa, E = Errada) e assinale a sequência CORRETA:\nI. O cintado é a fiada contínua mais espessa do costado na altura do convés principal.\nII. O resbordo é a última fiada de chapas próxima à borda falsa.\nIII. A meia-nau é uma região de extensão indefinida equidistante dos bordos.\nIV. O pontal é medido horizontalmente entre a proa e a popa.\nV. O calado é a distância vertical da quilha à linha d\'água.',
-            options: {
-              A: 'C – E – C – E – C',
-              B: 'C – C – E – E – C',
-              C: 'E – E – C – C – E',
-              D: 'C – E – E – E – C',
-              E: 'E – C – C – E – C'
-            },
-            answer: 'A',
-            comment: 'I (C), II (E - resbordo é contíguo à quilha), III (C), IV (E - pontal é vertical), V (C). Sequência correta: C – E – C – E – C.',
-            reference: 'Arte Naval 1.7, 1.29 e 1.30',
-            image: '',
-            selected: null,
-            eliminated: []
-          }
-        ]
-      };
-    }
+          answer: 'A',
+          comment: 'Pelo princípio de Arquimedes, o deslocamento equivale ao peso do volume de água deslocado pela carena: $\\Delta = V \\cdot \\rho$.',
+          reference: 'Arte Naval • Cap. 1',
+          image: '',
+          selected: null,
+          eliminated: []
+        },
+        {
+          id: 'q-demo-2',
+          areaId: 'area-2',
+          subjectId: 'subj-an-1',
+          chapterId: 'chap-an-2',
+          type: 'ce',
+          stem: 'Julgue as assertivas sobre nomenclatura do casco:\nI. Boreste fica à direita de quem olha para a proa.\nII. Obras mortas ficam abaixo da linha d\'água.\nIII. O resbordo é a primeira fiada junto à quilha.\nIV. A meia-nau é um ponto geométrico fixo.\nV. O cintado é a fiada mais resistente junto ao convés principal.',
+          options: {
+            A: 'C – E – C – E – C',
+            B: 'C – C – E – E – C',
+            C: 'E – E – C – C – E',
+            D: 'C – E – E – C – C',
+            E: 'E – C – C – E – C'
+          },
+          answer: 'A',
+          comment: 'I (C), II (E - obras mortas ficam acima da flutuação), III (C), IV (E - meia-nau é uma região), V (C).',
+          reference: 'Arte Naval • Cap. 1',
+          image: '',
+          selected: null,
+          eliminated: []
+        }
+      ]
+    };
 
-    // ==================== ESTADO DA APLICAÇÃO ====================
-    let state = getSeedData();
-    // activeScope.type: 'all' | 'area' | 'subject' | 'chapter'
     let activeScope = { type: 'all', id: null };
     let statusFilter = 'all';
     let typeFilter = 'all';
-
-    // Controle de sessão / simulado
-    let sessionActive = false;
-    let sessionQueue = [];
-    let sessionIndex = 0;
-    let sessionFinished = false;
-    let sessionIncludePdfKey = true;
-    let simTimerInterval = null;
-    let simSeconds = 0;
-    let simPaused = false;
-
-    // Edição de matéria/capítulo e imagem temporária
     let editingSubjectId = null;
     let editingChapterId = null;
     let tempQuestionImage = '';
+    let sessionActive = false;
+    let sessionFinished = false;
+    let sessionQueue = [];
+    let sessionIndex = 0;
+    let sessionIncludePdfKey = true;
+    let simSeconds = 0;
+    let simPaused = false;
+    let simTimerInterval = null;
 
-    // Status de sincronização na nuvem (exposto em window para o módulo)
+    const LOCAL_STATE_KEY = 'pscpp_questoes_hub_state_v1';
+    const GH_CONFIG_KEY = 'pscpp_questoes_hub_gh_config_v1';
+    const GH_DATA_FILE = 'questoes-padrao.json';
+
+    // Status de sincronização (exposto em window para o módulo)
     window.setSyncStatus = function setSyncStatus(status, text) {
       const dot = document.getElementById('sync-status-dot');
       const label = document.getElementById('sync-status-text');
@@ -668,13 +756,241 @@
       dot.className = 'w-1.5 h-1.5 rounded-full ' + (
         status === 'synced' ? 'bg-emerald-500' :
         status === 'syncing' ? 'bg-indigo-500 animate-pulse' :
-        status === 'error' ? 'bg-rose-500' : 'bg-amber-400 animate-pulse'
+        status === 'error' ? 'bg-rose-500' : 'bg-amber-400'
       );
     };
 
     function saveState() {
+      try {
+        localStorage.setItem(LOCAL_STATE_KEY, JSON.stringify(state));
+      } catch (e) {
+        console.warn('Erro ao salvar no localStorage:', e);
+      }
       if (window.cloudSync && typeof window.cloudSync.save === 'function') {
         window.cloudSync.save(state);
+      }
+    }
+
+    function loadLocalState() {
+      try {
+        const raw = localStorage.getItem(LOCAL_STATE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            if (!Array.isArray(parsed.subjects)) parsed.subjects = [];
+            if (!Array.isArray(parsed.chapters)) parsed.chapters = [];
+            if (!Array.isArray(parsed.questions)) parsed.questions = [];
+            if (!Array.isArray(parsed.expandedAreas)) parsed.expandedAreas = ['area-2'];
+            if (!Array.isArray(parsed.expandedSubjects)) parsed.expandedSubjects = [];
+            state = parsed;
+          }
+        }
+      } catch (e) {
+        console.warn('Erro ao ler localStorage:', e);
+      }
+    }
+
+    // ==================== SINCRONIZAÇÃO VIA GITHUB ====================
+    function getGithubConfig() {
+      try {
+        const raw = localStorage.getItem(GH_CONFIG_KEY);
+        return raw ? JSON.parse(raw) : { user: '', repo: 'pscpp-questoes-hub', token: '' };
+      } catch (e) {
+        return { user: '', repo: 'pscpp-questoes-hub', token: '' };
+      }
+    }
+
+    function updateGithubBadge() {
+      const cfg = getGithubConfig();
+      const connected = !!(cfg.user && cfg.repo && cfg.token);
+      const pill = document.getElementById('gh-status-pill');
+      if (pill) {
+        pill.textContent = connected ? 'Conectado' : 'Não configurado';
+        pill.className = 'px-2.5 py-0.5 rounded-full text-[10px] font-bold ' + (
+          connected
+            ? 'bg-emerald-100 text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-300'
+            : 'bg-slate-200 text-slate-600 dark:bg-slate-700 dark:text-slate-300'
+        );
+      }
+      if (connected) {
+        window.setSyncStatus('synced', `GitHub: ${cfg.repo}`);
+      } else {
+        window.setSyncStatus('idle', 'Sincronizar via GitHub');
+      }
+    }
+
+    function openGithubSyncModal() {
+      const cfg = getGithubConfig();
+      document.getElementById('gh-user').value = cfg.user || '';
+      document.getElementById('gh-repo').value = cfg.repo || 'pscpp-questoes-hub';
+      document.getElementById('gh-token').value = cfg.token || '';
+      updateGithubBadge();
+      openModal('modal-github-sync');
+    }
+
+    function saveGithubConfig() {
+      const user = document.getElementById('gh-user').value.trim();
+      const repo = document.getElementById('gh-repo').value.trim();
+      const token = document.getElementById('gh-token').value.trim();
+      if (!user || !repo || !token) {
+        showToast('Preencha usuário, repositório e token.', 'error');
+        return;
+      }
+      localStorage.setItem(GH_CONFIG_KEY, JSON.stringify({ user, repo, token }));
+      updateGithubBadge();
+      showToast('Configuração do GitHub salva!');
+    }
+
+    function clearGithubConfig() {
+      localStorage.removeItem(GH_CONFIG_KEY);
+      document.getElementById('gh-token').value = '';
+      updateGithubBadge();
+      showToast('Token removido deste navegador', 'info');
+    }
+
+    function utf8ToBase64(str) {
+      const bytes = new TextEncoder().encode(str);
+      let binary = '';
+      bytes.forEach(b => { binary += String.fromCharCode(b); });
+      return btoa(binary);
+    }
+
+    function base64ToUtf8(b64) {
+      const clean = b64.replace(/\s+/g, '');
+      const binary = atob(clean);
+      const bytes = new Uint8Array(binary.length);
+      for (let i = 0; i < binary.length; i++) bytes[i] = binary.charCodeAt(i);
+      return new TextDecoder().decode(bytes);
+    }
+
+    function setGhButtonsBusy(busy) {
+      ['btn-gh-push', 'btn-gh-merge', 'btn-gh-replace'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.disabled = busy;
+      });
+    }
+
+    async function githubPushData() {
+      const cfg = getGithubConfig();
+      if (!cfg.user || !cfg.repo || !cfg.token) {
+        showToast('Salve primeiro usuário, repositório e token.', 'error');
+        return;
+      }
+      const apiUrl = `https://api.github.com/repos/${cfg.user}/${cfg.repo}/contents/${GH_DATA_FILE}`;
+      const headers = {
+        'Authorization': `Bearer ${cfg.token}`,
+        'Accept': 'application/vnd.github+json',
+        'Content-Type': 'application/json'
+      };
+
+      setGhButtonsBusy(true);
+      window.setSyncStatus('syncing', 'Enviando para GitHub...');
+      try {
+        // Verifica se o arquivo já existe para obter o SHA
+        let sha = undefined;
+        const getRes = await fetch(apiUrl, { headers });
+        if (getRes.ok) {
+          const existing = await getRes.json();
+          sha = existing.sha;
+        }
+
+        const body = {
+          message: `sync: atualiza ${GH_DATA_FILE} (${new Date().toLocaleString('pt-BR')})`,
+          content: utf8ToBase64(JSON.stringify(state, null, 2))
+        };
+        if (sha) body.sha = sha;
+
+        const putRes = await fetch(apiUrl, {
+          method: 'PUT',
+          headers,
+          body: JSON.stringify(body)
+        });
+
+        if (!putRes.ok) {
+          const errData = await putRes.json().catch(() => ({}));
+          throw new Error(errData.message || `HTTP ${putRes.status}`);
+        }
+
+        window.setSyncStatus('synced', `GitHub: ${cfg.repo}`);
+        showToast('Questões enviadas para o GitHub!');
+      } catch (err) {
+        console.error('Erro GitHub Push:', err);
+        window.setSyncStatus('error', 'Erro no envio GitHub');
+        showToast(`Erro ao enviar: ${err.message}`, 'error');
+      } finally {
+        setGhButtonsBusy(false);
+      }
+    }
+
+    async function githubPullData(mode) {
+      const cfg = getGithubConfig();
+      if (!cfg.user || !cfg.repo || !cfg.token) {
+        showToast('Salve primeiro usuário, repositório e token.', 'error');
+        return;
+      }
+      const apiUrl = `https://api.github.com/repos/${cfg.user}/${cfg.repo}/contents/${GH_DATA_FILE}`;
+      const headers = {
+        'Authorization': `Bearer ${cfg.token}`,
+        'Accept': 'application/vnd.github+json'
+      };
+
+      setGhButtonsBusy(true);
+      window.setSyncStatus('syncing', 'Baixando do GitHub...');
+      try {
+        const res = await fetch(apiUrl + `?t=${Date.now()}`, { headers });
+        if (!res.ok) {
+          if (res.status === 404) throw new Error(`Arquivo ${GH_DATA_FILE} ainda não existe no repositório.`);
+          const errData = await res.json().catch(() => ({}));
+          throw new Error(errData.message || `HTTP ${res.status}`);
+        }
+        const fileData = await res.json();
+        const remote = JSON.parse(base64ToUtf8(fileData.content || ''));
+
+        if (mode === 'replace') {
+          window.applyCloudState(remote);
+          saveState();
+          showToast('Banco substituído pelos dados do GitHub!');
+        } else {
+          // Mesclar mantendo o progresso local (selected / eliminated) intacto
+          const subjMap = new Map(state.subjects.map(s => [s.id, s]));
+          (remote.subjects || []).forEach(s => { if (!subjMap.has(s.id)) state.subjects.push(s); });
+
+          const chapMap = new Map(state.chapters.map(c => [c.id, c]));
+          (remote.chapters || []).forEach(c => { if (!chapMap.has(c.id)) state.chapters.push(c); });
+
+          const localQMap = new Map(state.questions.map(q => [q.id, q]));
+          let added = 0;
+          (remote.questions || []).forEach(rq => {
+            if (!localQMap.has(rq.id)) {
+              state.questions.push(rq);
+              added++;
+            } else {
+              const lq = localQMap.get(rq.id);
+              // Atualiza conteúdo mantendo progresso local
+              lq.stem = rq.stem;
+              lq.options = rq.options;
+              lq.answer = rq.answer;
+              lq.comment = rq.comment;
+              lq.reference = rq.reference;
+              lq.image = rq.image;
+              lq.type = rq.type;
+              lq.areaId = rq.areaId;
+              lq.subjectId = rq.subjectId;
+              lq.chapterId = rq.chapterId;
+            }
+          });
+          saveState();
+          renderAll();
+          showToast(`Mesclado! ${added} nova(s) questão(ões) adicionada(s).`);
+        }
+
+        window.setSyncStatus('synced', `GitHub: ${cfg.repo}`);
+      } catch (err) {
+        console.error('Erro GitHub Pull:', err);
+        window.setSyncStatus('error', 'Erro ao baixar GitHub');
+        showToast(`Erro ao baixar: ${err.message}`, 'error');
+      } finally {
+        setGhButtonsBusy(false);
       }
     }
 
@@ -946,6 +1262,9 @@
                   <span class="text-[10px] font-bold opacity-70 ml-1 group-hover/item:hidden">${subjCount}</span>
                 </button>
                 <div class="hidden group-hover/item:flex items-center gap-0.5 shrink-0">
+                  <button onclick="openChapterModal('${subj.id}')" title="Adicionar capítulo / seção" class="p-0.5 rounded text-emerald-500 hover:text-emerald-600 hover:bg-emerald-50 dark:hover:bg-emerald-950/40">
+                    <i data-lucide="plus" class="w-3 h-3"></i>
+                  </button>
                   <button onclick="moveSubject('${subj.id}', -1)" ${areaSubjects.indexOf(subj) === 0 ? 'disabled' : ''} title="Mover para cima" class="p-0.5 rounded text-slate-400 hover:text-indigo-600 disabled:opacity-25">
                     <i data-lucide="arrow-up" class="w-3 h-3"></i>
                   </button>
@@ -960,7 +1279,13 @@
                   </button>
                 </div>
               </div>
-              ${sExpanded ? `<div class="ml-3 border-l border-slate-200 dark:border-slate-800 pl-1.5 space-y-0.5">${chaptersHtml || '<div class="pl-4 py-1 text-[10px] text-slate-400 italic">Sem capítulos</div>'}</div>` : ''}
+              ${sExpanded ? `<div class="ml-3 border-l border-slate-200 dark:border-slate-800 pl-1.5 space-y-0.5">
+                ${chaptersHtml || '<div class="pl-4 py-1 text-[10px] text-slate-400 italic">Sem capítulos</div>'}
+                <button onclick="openChapterModal('${subj.id}')" class="w-full flex items-center gap-1.5 pl-4 pr-2 py-1 rounded-lg text-[10.5px] font-semibold text-indigo-600 dark:text-indigo-400 hover:bg-indigo-50 dark:hover:bg-indigo-500/10 transition-colors">
+                  <i data-lucide="plus" class="w-3 h-3"></i>
+                  <span>Adicionar capítulo / seção</span>
+                </button>
+              </div>` : ''}
             </div>
           `;
         }).join('');
@@ -1932,8 +2257,10 @@
 
     // ==================== INICIALIZAÇÃO ====================
     window.onload = () => {
+      loadLocalState();
       applyTheme();
       renderAll();
+      updateGithubBadge();
     };
   </script>
 
