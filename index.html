@@ -1024,7 +1024,9 @@
     }
 
     function formatText(str) {
-      return esc(str).replace(/\n/g, '<br>');
+      return esc(str)
+        .replace(/\\n/g, '<br>')
+        .replace(/\r?\n/g, '<br>');
     }
 
     function renderMathIn(el) {
