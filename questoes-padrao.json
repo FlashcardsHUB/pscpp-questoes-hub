@@ -10,19 +10,19 @@
     {
       "id": "subj-an-1",
       "areaId": "area-2",
-      "name": "Nomenclatura do Navio"
+      "name": "Arte Naval"
     }
   ],
   "chapters": [
     {
       "id": "chap-an-1",
       "subjectId": "subj-an-1",
-      "name": "Cap. 1 - Obras Vivas e Carena"
+      "name": "Cap. 1 - Nomenclatura do Navio"
     },
     {
       "id": "chap-an-2",
       "subjectId": "subj-an-1",
-      "name": "Cap. 2 - Dimensões e Deslocamento"
+      "name": "Cap. 2 - Geometria do Navio"
     }
   ],
   "questions": [
