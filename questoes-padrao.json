@@ -1,0 +1,72 @@
+{
+  "theme": "light",
+  "expandedAreas": [
+    "area-2"
+  ],
+  "expandedSubjects": [
+    "subj-an-1"
+  ],
+  "subjects": [
+    {
+      "id": "subj-an-1",
+      "areaId": "area-2",
+      "name": "Nomenclatura do Navio"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "chap-an-1",
+      "subjectId": "subj-an-1",
+      "name": "Cap. 1 - Obras Vivas e Carena"
+    },
+    {
+      "id": "chap-an-2",
+      "subjectId": "subj-an-1",
+      "name": "Cap. 2 - Dimensões e Deslocamento"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-demo-1",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "correta",
+      "stem": "De acordo com a Arte Naval, sendo $V$ o volume da carena e $\\rho$ a densidade da água do mar, o deslocamento $\\Delta$ é corretamente expresso por:",
+      "options": {
+        "A": "$\\Delta = V \\cdot \\rho$",
+        "B": "$\\Delta = \\frac{V}{\\rho}$",
+        "C": "$\\Delta = \\frac{\\rho}{V}$",
+        "D": "$\\Delta = V + \\rho$",
+        "E": "$\\Delta = V - \\rho$"
+      },
+      "answer": "A",
+      "comment": "Pelo princípio de Arquimedes, o deslocamento equivale ao peso do volume de água deslocado pela carena: $\\Delta = V \\cdot \\rho$.",
+      "reference": "Arte Naval • Cap. 1",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q-demo-2",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-2",
+      "type": "ce",
+      "stem": "Julgue as assertivas sobre nomenclatura do casco:\nI. Boreste fica à direita de quem olha para a proa.\nII. Obras mortas ficam abaixo da linha d'água.\nIII. O resbordo é a primeira fiada junto à quilha.\nIV. A meia-nau é um ponto geométrico fixo.\nV. O cintado é a fiada mais resistente junto ao convés principal.",
+      "options": {
+        "A": "C – E – C – E – C",
+        "B": "C – C – E – E – C",
+        "C": "E – E – C – C – E",
+        "D": "C – E – E – C – C",
+        "E": "E – C – C – E – C"
+      },
+      "answer": "A",
+      "comment": "I (C), II (E - obras mortas ficam acima da flutuação), III (C), IV (E - meia-nau é uma região), V (C).",
+      "reference": "Arte Naval • Cap. 1",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    }
+  ]
+}
