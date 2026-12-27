@@ -2280,7 +2280,18 @@
     const firebaseConfig = typeof __firebase_config !== 'undefined' ? JSON.parse(__firebase_config) : null;
 
     if (!firebaseConfig) {
-      updateSyncStatus('error', 'Modo offline (sem nuvem)');
+      // No GitHub Pages não há Firebase embutido; preserva o status do GitHub Sync
+      try {
+        const ghRaw = localStorage.getItem('pscpp_questoes_hub_gh_config_v1');
+        const gh = ghRaw ? JSON.parse(ghRaw) : null;
+        if (gh && gh.user && gh.repo && gh.token) {
+          updateSyncStatus('synced', `GitHub: ${gh.repo}`);
+        } else {
+          updateSyncStatus('idle', 'Sincronizar via GitHub');
+        }
+      } catch (e) {
+        updateSyncStatus('idle', 'Sincronizar via GitHub');
+      }
     } else {
       const app = initializeApp(firebaseConfig);
       const auth = getAuth(app);
