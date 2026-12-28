@@ -33,6 +33,11 @@
       "id": "chap_1798366703785_sqkba",
       "subjectId": "subj-an-1",
       "name": "Cap. 8 - Trabalhos do Marinheiro"
+    },
+    {
+      "id": "chap_1798460487367_csywt",
+      "subjectId": "subj-an-1",
+      "name": "Cap. 9 - Poleame, Aparelhos de Laborar e Acessórios"
     }
   ],
   "questions": [
@@ -54,7 +59,7 @@
       "comment": "Correta: C (Art. 8.164), pois em um estropo de duas pernadas a carga com as pernadas a $30^{\\circ}$ sobre a horizontal é duas vezes maior (e perto de $0^{\\circ}$ torna-se quatro vezes maior). Incorretas: A - estropos de corrente devem ser recozidos depois de um ano de uso ininterrupto (Art. 8.161); B - o estropo braçalote é um pedaço de cabo com uma alça em cada chicote (Art. 8.158b); D - o estropo de anel de fibra usa cordão com tamanho pouco maior que três vezes a circunferência do estropo (Art. 8.162); E - o estropo trincafiado é para alcear poleame ou estropos pequenos e é pouco usado atualmente (Art. 8.163).",
       "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 8",
       "image": "",
-      "selected": null,
+      "selected": "C",
       "eliminated": []
     },
     {
@@ -75,7 +80,7 @@
       "comment": "Correta: E (E - C - C - E - C). I é Errada, pois a primeira volta que a espia dá é no segundo cabeço a contar da direção de onde ela vem (Art. 8.141). II é Certa (Art. 8.142). III é Certa (Art. 8.150d). IV é Errada, pois a lona de maior numeração é mais leve, sendo uma lona 8 mais leve que uma lona 4 (Art. 8.155). V é Certa (Art. 8.157j).",
       "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 8",
       "image": "",
-      "selected": null,
+      "selected": "E",
       "eliminated": []
     },
     {
@@ -96,7 +101,7 @@
       "comment": "Incorreta (gabarito): B, pois na lança improvisada o ângulo de inclinação máximo permitido em relação à vertical é de $30^{\\circ}$, devendo trabalhar o mais próximo possível da vertical (Art. 8.134d). Corretas: A (Art. 8.131d); C (Art. 8.131e); D (Art. 8.135a); E (Art. 8.133).",
       "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 8",
       "image": "",
-      "selected": null,
+      "selected": "B",
       "eliminated": []
     },
     {
@@ -117,7 +122,7 @@
       "comment": "Correta: D (Art. 8.127), pois o coxim turco inicia formando uma meia-volta com os chicotes, duas alças e uma torção para frente em cada alça, colocando a da esquerda por cima da direita. Incorretas: A - a gaxeta simples de três cordões básicos difere da variante de três cordões dobrados (Art. 8.106 e 8.113); B - o coxim russo usa nós de pinha singela, passando de trás para frente, e não nós de porco (Art. 8.124); C - o embotijo de defensa é feito com um só cordão (Art. 8.98); E - no embotijo de canal de três ou mais cordões, os cotes ficam sempre em sentidos alternados (Art. 8.92).",
       "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 8",
       "image": "",
-      "selected": null,
+      "selected": "D",
       "eliminated": []
     },
     {
@@ -138,7 +143,7 @@
       "comment": "Correta: A (C - C - E - C - E). I é Certa (Art. 8.77a). II é Certa (Art. 8.77b). III é Errada, pois forra-se um cabo no sentido contrário ao da cocha (Art. 8.77d). IV é Certa (Art. 8.78a). V é Errada, pois o corte final da alma reduzida é feito em ângulo de $45^{\\circ}$, enquanto $90^{\\circ}$ é o giro dado na 4ª etapa da costura de fechamento (Art. 8.83.1).",
       "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 8",
       "image": "",
-      "selected": null,
+      "selected": "D",
       "eliminated": []
     },
     {
@@ -159,7 +164,7 @@
       "comment": "Incorreta (gabarito): C, pois no botão redondo coberto e esganado dão-se inicialmente um número ímpar de voltas (sete ou nove), sendo as voltas de cobertura em número par inferior de uma unidade (seis ou oito) (Art. 8.67). Corretas: A (Art. 8.66); B (Art. 8.68); D (Art. 8.75); E (Art. 8.76).",
       "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 8",
       "image": "",
-      "selected": null,
+      "selected": "B",
       "eliminated": []
     },
     {
@@ -180,7 +185,7 @@
       "comment": "Correta: E (Art. 8.62), pois na pinha cruzada ou em cruz (pinha de retinida) coloca-se um pandulho em seu interior para que o arremesso atinja um ponto distante. Incorretas: A - a largura da falcaça deve ser igual ao diâmetro do cabo (Art. 8.46); B - na pinha de colhedor singela cada cordão passa por fora dos outros dois (Art. 8.54); C - a pinha de abacaxi é um entrelaçamento de tamanho ilimitado (Art. 8.63); D - o pandulho é colocado na pinha cruzada/retinida (Art. 8.62), enquanto a de lambaz confecciona lambazes (Art. 8.61).",
       "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 8",
       "image": "",
-      "selected": null,
+      "selected": "A",
       "eliminated": []
     },
     {
@@ -201,8 +206,12 @@
       "comment": "Correta: B (C - E - C - C - E). I é Certa (Art. 8.37). II é Errada, pois o nó torto tem as duas meias-voltas no mesmo sentido e não é usado a bordo porque recorre (Art. 8.38). III é Certa (Art. 8.40). IV é Certa (Art. 8.35). V é Errada, pois o nó de moringa serve como alça permanente (como para lambaz) ou enfeite (Art. 8.36).",
       "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 8",
       "image": "",
-      "selected": null,
-      "eliminated": []
+      "selected": "A",
+      "eliminated": [],
+      "history": {
+        "correct": 0,
+        "wrong": 1
+      }
     },
     {
       "id": "q_1798366878472_wn8ao",
@@ -222,8 +231,12 @@
       "comment": "Incorreta (gabarito): D, pois o lais de guia forma uma alça que não corre como um laço (quem forma alça corrediça é o balso de correr, Art. 8.24 e 8.30). Corretas: A (Art. 8.8); B (Art. 8.11); C (Art. 8.15); E (Art. 8.16).",
       "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 8",
       "image": "",
-      "selected": null,
-      "eliminated": []
+      "selected": "D",
+      "eliminated": [],
+      "history": {
+        "correct": 1,
+        "wrong": 0
+      }
     },
     {
       "id": "q_1798366878472_sf3og",
@@ -243,8 +256,12 @@
       "comment": "Correta: A (Art. 8.1), pois nós e voltas dados corretamente aumentam de resistência ao portar pelo cabo e podem ser desfeitos com facilidade. Incorretas: B - a meia-volta conserva apenas 45% da resistência, fazendo o cabo perder mais da metade de sua força (Art. 8.2 e 8.4); C - na tabela da Columbian Rope Company, a costura de mão conserva 100% e a costura redonda 85% (Art. 8.2); D - o nó direito conserva 45%, inferior aos 60% do lais de guia (Art. 8.2); E - a volta singela consiste em uma só volta sem morder o cabo (Art. 8.1).",
       "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 8",
       "image": "",
-      "selected": null,
-      "eliminated": []
+      "selected": "E",
+      "eliminated": [],
+      "history": {
+        "correct": 0,
+        "wrong": 1
+      }
     },
     {
       "id": "q_1798366770584_56m2p",
@@ -264,7 +281,7 @@
       "comment": "Correta: C (Art. 3.33), pois os aerobarcos conhecidos no Brasil utilizam hidrofólios com estabilização natural por equilíbrio de área imersa (surface piercing foils). Incorretas: A - a cavitação é o fenômeno que dificulta aos aerobarcos ultrapassar cerca de 60 nós (Art. 3.33); B - o NES aplica o conceito de VCA de sustentação aerostática em embarcação de casco duplo, tipo catamarã (Art. 3.34); D - as EDCA penetram em 70% dos litorais e podem operar inclusive em praias com fundo de coral (Art. 3.34); E - ondas maiores reduzem a velocidade do VCA, como observado na Classe Mountbatten (Art. 3.34).",
       "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 3",
       "image": "",
-      "selected": null,
+      "selected": "C",
       "eliminated": []
     },
     {
@@ -285,7 +302,7 @@
       "comment": "Correta: D (E - C - C - E - C). I é Errada, pois nos navios modernos os motores de propulsão usam corrente alternada e os motores auxiliares usam corrente contínua (Art. 3.28.2c). II é Certa (Art. 3.28.3). III é Certa (Art. 3.29b). IV é Errada, pois no Sea Wolf foi substituído o reator de sódio líquido por um de água pressurizada similar ao do Nautilus (Art. 3.29f). V é Certa (Art. 3.30c).",
       "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 3",
       "image": "",
-      "selected": null,
+      "selected": "D",
       "eliminated": []
     },
     {
@@ -306,7 +323,7 @@
       "comment": "Incorreta (gabarito): E, pois na atualidade pouquíssimas embarcações são construídas em ferro cimento justamente em função do peso e da baixa qualidade de acabamento (Art. 3.26). Corretas: A (Art. 3.22); B (Art. 3.24); C (Art. 3.24); D (Art. 3.25).",
       "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 3",
       "image": "",
-      "selected": null,
+      "selected": "E",
       "eliminated": []
     },
     {
@@ -327,7 +344,7 @@
       "comment": "Correta: A (Art. 3.20), pois as embarcações de recreio classificam-se em embarcações de cruzeiro (conforto) e de regatas (grande velocidade). Incorretas: B - lameiros são batelões com ou sem propulsão que acompanham dragas para transportar material escavado (Art. 3.21c); C - o manual destaca que não há embarcações quebra-gelos no Brasil (Art. 3.21e); D - dragas de sucção operam em fundos de areia ou lama, havendo um tipo especial para pedra quebrada por explosivo ou martelos (Art. 3.21c); E - barcas transportam de uma a outra margem de rio ou baía, enquanto navios de cabo submarino instalam e reparam cabos (Art. 3.21b e 3.21f).",
       "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 3",
       "image": "",
-      "selected": null,
+      "selected": "D",
       "eliminated": []
     },
     {
@@ -348,8 +365,12 @@
       "comment": "Correta: B (C - E - C - C - E). I é Certa (Art. 3.18). II é Errada, pois os navios graneleiros transportam carga seca a granel (carvão, minérios, cereais), enquanto os granéis líquidos são transportados por navios-tanques (Art. 3.19a). III é Certa (Art. 3.19a). IV é Certa (Art. 3.19). V é Errada, pois os navios hidroceanográficos atuam na coleta de dados para a Carta Náutica, apoio à sinalização náutica e ao PROANTAR (Art. 3.18).",
       "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 3",
       "image": "",
-      "selected": null,
-      "eliminated": []
+      "selected": "B",
+      "eliminated": [
+        "A",
+        "D",
+        "C"
+      ]
     },
     {
       "id": "q_1798366770584_7nzh5",
@@ -369,7 +390,7 @@
       "comment": "Incorreta (gabarito): C, pois o NSS Felinto Perry é equipado com um veículo não tripulado controlado remotamente (ROV) para operações de até 600 metros, e não 200 metros (Art. 3.13). Corretas: A (Art. 3.11.2); B (Art. 3.12); D (Art. 3.14.2); E (Art. 3.16b).",
       "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 3",
       "image": "",
-      "selected": null,
+      "selected": "B",
       "eliminated": []
     },
     {
@@ -390,7 +411,7 @@
       "comment": "Correta: E (Art. 3.10.3), pois o NDCC possui propulsor lateral (bow thruster) capaz de manter o navio em posição quando abicado na praia. Incorretas: A - modernamente empregam-se viaturas anfíbias e hovercrafts nas primeiras vagas por serem as embarcações vulneráveis quando abicadas (Art. 3.10a); B - o NDC Classe Blue Ridge desloca 18.000 toneladas, enquanto o NDAA vai de 15.000 a 40.000 toneladas (Art. 3.10.1 e 3.10.2); C - o NDD opera helicópteros e reabastece navios de pequeno porte (Art. 3.10.4); D - são os CLAnf que têm a vantagem da propulsão hidrojato no mar sobre os CCAnf (Art. 3.10.13).",
       "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 3",
       "image": "",
-      "selected": null,
+      "selected": "B",
       "eliminated": []
     },
     {
@@ -399,7 +420,7 @@
       "subjectId": "subj-an-1",
       "chapterId": "chap_1798366622345_otw75",
       "type": "ce",
-      "stem": "Analise as assertivas a seguir sobre cruzadores, contratorpedeiros, fragatas e corvetas (Seção B do Capítulo 3) e assinale a sequência correta de Certa (C) ou Errada (E):\\nI. O cruzador nuclear Long Beach foi o primeiro navio de guerra de superfície com propulsão nuclear no mundo.\\nII. Os contratorpedeiros são os navios de guerra mais numerosos do mundo e podem desenvolver mais de 30 nós.\\nIII. Em regra rígida e absoluta, as fragatas possuem sempre maior deslocamento e mais armamento que os contratorpedeiros.\\nIV. A Corveta Barroso, evoluída da Classe Inhaúma, foi construída no exterior e apresenta menor consciência situacional que suas antecessoras.\\nV. Os cruzadores da Classe Ticonderoga contam com boa capacidade de defesa contra ataque nuclear, químico e biológico.",
+      "stem": "Analise as assertivas a seguir sobre cruzadores, contratorpedeiros, fragatas e corvetas (Seção B do Capítulo 3) e assinale a sequência correta de Certa (C) ou Errada (E):\\nI. O cruzador nuclear Long Beach foi o primeiro navio de guerra de superfície com propulsão nuclear no mundo.\\nII. Os contratorpedeiros são os navios de guerra mais numerosos do mundo e podem desenvolver mais de 30 nós.\\nIII. As fragatas possuem sempre maior deslocamento e mais armamento que os contratorpedeiros.\\nIV. A Corveta Barroso, evoluída da Classe Inhaúma, foi construída no exterior e apresenta menor consciência situacional que suas antecessoras.\\nV. Os cruzadores da Classe Ticonderoga contam com boa capacidade de defesa contra ataque nuclear, químico e biológico.",
       "options": {
         "A": "C - C - E - E - C",
         "B": "C - E - C - E - C",
@@ -411,8 +432,12 @@
       "comment": "Correta: A (C - C - E - E - C). I é Certa (Art. 3.6). II é Certa (Art. 3.7a). III é Errada, pois em geral as fragatas têm menor deslocamento, menor velocidade e menor quantidade de armamento que os contratorpedeiros, embora não seja regra rígida (Art. 3.8a). IV é Errada, pois a Corveta Barroso foi construída pelo Arsenal de Marinha do Rio de Janeiro e proporciona melhor consciência situacional (Art. 3.9). V é Certa (Art. 3.6).",
       "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 3",
       "image": "",
-      "selected": null,
-      "eliminated": []
+      "selected": "E",
+      "eliminated": [
+        "B",
+        "D",
+        "C"
+      ]
     },
     {
       "id": "q_1798366770584_4165i",
@@ -432,7 +457,7 @@
       "comment": "Incorreta (gabarito): D, pois os submarinos convencionais com propulsão independente do ar (AIP) utilizam o sistema para carregar as baterias sem o esnórquel por autonomia limitada a algumas semanas, voltando depois a operar como submarino convencional com baterias alimentadas por diesel-gerador (Art. 3.5b). Corretas: A (Art. 3.4); B (Art. 3.5b); C - o tubo de descarga é mais curto para evitar aspirar gases novamente com o ar puro (Art. 3.5b); E (Art. 3.5c).",
       "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 3",
       "image": "",
-      "selected": null,
+      "selected": "D",
       "eliminated": []
     },
     {
@@ -453,7 +478,7 @@
       "comment": "Correta: B (Art. 3.2), pois o tênder é um navio auxiliar que serve como base a determinada classe de navios, dispondo de oficinas, paióis de sobressalentes, suprimentos e alojamentos. Incorretas: A - quanto à propulsão, as embarcações classificam-se em a vela, a remos, propulsão mecânica e sem propulsão (Art. 3.1c); C - navios auxiliares destinam-se a suprimento, manutenção, reparo e apoio, enquanto os de combate executam ações ofensivas (Art. 3.2); D - navios hidroceanográficos e de serviços especiais são categorias distintas quanto ao fim (Art. 3.1a); E - nos navios modernos, a bateria principal é constituída por mísseis, e não grandes canhões (Art. 3.2).",
       "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 3",
       "image": "",
-      "selected": null,
+      "selected": "D",
       "eliminated": []
     },
     {
@@ -474,7 +499,7 @@
       "comment": "Correta: C (Art. 2.88), pois nos navios de guerra o centro da flutuação normal fica aproximadamente a $0{,}04\\cdot L$ por ante a ré do meio de $L$ ($0{,}54$ a partir da PP-AV). Incorretas: A - as regras de Baistrocchi variam conforme faixas de $C_B$ (Art. 2.86a); B - ao passar para água doce o calado aumenta para deslocar maior volume (Art. 2.89); D - nos navios mercantes o momento de trim costuma ser 30% a 40% superior ao dado pela regra (Art. 2.90b); E - para pesos menores que 2% do deslocamento, calcula-se primeiro a imersão paralela usando as toneladas por centímetro (Art. 2.90c).",
       "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 2 (Lote 2)",
       "image": "",
-      "selected": null,
+      "selected": "E",
       "eliminated": []
     },
     {
@@ -483,7 +508,7 @@
       "subjectId": "subj-an-1",
       "chapterId": "chap-an-2",
       "type": "ce",
-      "stem": "Analise as assertivas a seguir sobre trim, banda, lastro e curvas hidrostáticas (Seção D do Capítulo 2) e assinale a sequência correta de Certa (C) ou Errada (E):\\nI. Quando um navio tem trim, é preferível que esteja abicado para facilitar o governo e o rendimento dos propulsores.\\nII. A banda ou adernamento é a inclinação transversal para um dos bordos, medida em graus.\\nIII. Lastrar um navio é colocar certo peso no fundo do casco para aumentar a estabilidade ou trazê-lo à flutuação direita.\\nIV. Na curva 3 das curvas hidrostáticas, lê-se a posição vertical do centro de carena acima da quilha.\\nV. Na escala de deslocamento, o zero do expoente de carga corresponde ao deslocamento em plena carga.",
+      "stem": "Analise as assertivas a seguir sobre trim, banda, lastro e curvas hidrostáticas (Seção D do Capítulo 2) e assinale a sequência correta de Certa (C) ou Errada (E): I. Quando um navio tem trim, é preferível que esteja abicado para facilitar o governo e o rendimento dos propulsores. II. A banda ou adernamento é a inclinação transversal para um dos bordos, medida em graus. III. Lastrar um navio é colocar certo peso no fundo do casco para aumentar a estabilidade ou trazê-lo à flutuação direita. IV. Na curva 3 das curvas hidrostáticas, lê-se a posição vertical do centro de carena acima da quilha. V. Na escala de deslocamento, o zero do expoente de carga corresponde ao deslocamento em plena carga.",
       "options": {
         "A": "E - C - C - C - E",
         "B": "C - C - C - E - E",
@@ -495,8 +520,12 @@
       "comment": "Correta: A (E - C - C - C - E). I é Errada, pois é preferível que o navio esteja apopado, já que o navio abicado embarca água pela proa, prejudica os propulsores e governa pior (Art. 2.82). II é Certa (Art. 2.82). III é Certa (Art. 2.83). IV é Certa (Art. 2.84). V é Errada, pois na escala de deslocamento o zero do expoente de carga corresponde ao deslocamento leve (Art. 2.85).",
       "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 2 (Lote 2)",
       "image": "",
-      "selected": null,
-      "eliminated": []
+      "selected": "B",
+      "eliminated": [
+        "C",
+        "D",
+        "E"
+      ]
     },
     {
       "id": "q_1798366652113_tc537",
@@ -516,7 +545,7 @@
       "comment": "Incorreta (gabarito): D, pois nos navios de carga geral adota-se na prática um fator de estiva médio de $1{,}39\\text{ m}^3/\\text{t}$, e não de dois metros cúbicos (Art. 2.81). Corretas: A ($AB = K_1 \\cdot V_T$, Art. 2.80a); B (Art. 2.80); C (Art. 2.80b); E (Art. 2.81).",
       "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 2 (Lote 2)",
       "image": "",
-      "selected": null,
+      "selected": "C",
       "eliminated": []
     },
     {
@@ -537,7 +566,7 @@
       "comment": "Correta: E (Art. 2.69), devido ao peso das tintas, novos aparelhos e acessórios colocados ao longo do tempo. Incorretas: A - o deslocamento padrão exclui combustível e água de alimentação de reserva (Art. 2.74); B - o deslocamento leve exclui tripulantes e água potável (Art. 2.73); C - em plena carga não há água nos tanques de lastro, exceto reserva das caldeiras (Art. 2.71); D - o porte útil varia conforme a duração da viagem e os consumíveis necessários (Art. 2.77).",
       "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 2 (Lote 2)",
       "image": "",
-      "selected": null,
+      "selected": "E",
       "eliminated": []
     },
     {
@@ -546,7 +575,7 @@
       "subjectId": "subj-an-1",
       "chapterId": "chap-an-2",
       "type": "ce",
-      "stem": "Analise as assertivas a seguir sobre relações entre dimensões principais e cálculo do deslocamento (Seções C e D do Capítulo 2) e assinale a sequência correta de Certa (C) ou Errada (E):\\nI. Em navios de proporções normais, a relação $L/B$ varia aproximadamente de 4 a 10.\\nII. A relação $B/C$ varia aproximadamente de 10 a 30 para navios dentro das regras.\\nIII. Os limites das proporções dos navios mercantes são estabelecidos pelas Sociedades Classificadoras.\\nIV. No sistema imperial, obtém-se o deslocamento na água salgada dividindo o volume em pés cúbicos por 35.\\nV. O deslocamento de um navio de madeira soma o deslocamento moldado ao do chapeamento.",
+      "stem": "Analise as assertivas a seguir sobre relações entre dimensões principais e cálculo do deslocamento (Seções C e D do Capítulo 2) e assinale a sequência correta de Certa (C) ou Errada (E): I. Em navios de proporções normais, a relação L/B varia aproximadamente de 4 a 10. II. A relação B/C varia aproximadamente de 10 a 30 para navios dentro das regras. III. Os limites das proporções dos navios mercantes são estabelecidos pelas Sociedades Classificadoras. IV. No sistema imperial, obtém-se o deslocamento na água salgada dividindo o volume em pés cúbicos por 35. V. O deslocamento de um navio de madeira soma o deslocamento moldado ao do chapeamento.",
       "options": {
         "A": "C - C - E - C - E",
         "B": "C - E - C - C - E",
@@ -558,7 +587,7 @@
       "comment": "Correta: B (C - E - C - C - E). I é Certa (Art. 2.67a). II é Errada, pois 10 a 30 corresponde à relação $L/C$, enquanto $B/C$ varia de 1,8 a 4 (Art. 2.67b e 2.67c). III é Certa (Art. 2.67). IV é Certa (Art. 2.70b). V é Errada, pois o navio de madeira soma o deslocamento referido ao forro exterior ao dos apêndices (Art. 2.69).",
       "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 2 (Lote 2)",
       "image": "",
-      "selected": null,
+      "selected": "A",
       "eliminated": []
     },
     {
@@ -579,7 +608,7 @@
       "comment": "Incorreta (gabarito): C, pois o coeficiente da área de flutuação ($C_{WL}$) é a relação entre a área de flutuação ($A_F$) e a área do retângulo circunscrito $L \\cdot B$, e não a área imersa da seção mestra (Art. 2.66d). Corretas: A (Art. 2.61); B (Art. 2.65); D (Art. 2.66b); E (Art. 2.66).",
       "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 2 (Lote 2)",
       "image": "",
-      "selected": null,
+      "selected": "B",
       "eliminated": []
     },
     {
@@ -600,7 +629,7 @@
       "comment": "Correta: A (Art. 2.48), pois a PP-AV é a vertical tirada na interseção da linha-d'água no calado de projeto com o contorno da roda de proa. Incorretas: B - o CEP é usado pelo construtor naval em geral nos navios metálicos e de madeira (Art. 2.49 e 2.50); C - comprimento no convés e comprimento de arqueação têm definições distintas (Art. 2.53 e 2.54); D - o comprimento de regra deve situar-se entre 96% e 97% da linha-d'água no calado de escantilhão (Art. 2.52); E - o comprimento de roda a roda exclui apêndices, os quais integram o comprimento total (Art. 2.55).",
       "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 2 (Lote 2)",
       "image": "",
-      "selected": null,
+      "selected": "E",
       "eliminated": []
     },
     {
@@ -621,7 +650,7 @@
       "comment": "Correta: E (C - C - E - E - C). I é Certa (Art. 2.40a). II é Certa (Art. 2.40b). III é Errada, pois as linhas do alto aparecem em verdadeira grandeza no plano de perfil e como retas no plano das linhas-d'água (Art. 2.42b e 2.44). IV é Errada, pois as linhas das balizas aparecem em verdadeira grandeza no plano das balizas e como retas no plano de perfil (Art. 2.44). V é Certa (Art. 2.45b).",
       "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 2 (Lote 2)",
       "image": "",
-      "selected": null,
+      "selected": "A",
       "eliminated": []
     },
     {
@@ -642,7 +671,7 @@
       "comment": "Incorreta (gabarito): B, pois em um submarino em deslocamento normal a reserva de flutuabilidade é de cerca de 30%, e não 70% (Art. 2.27). Corretas: A (Art. 2.26); C (Art. 2.25); D (Art. 2.36); E (Art. 2.38).",
       "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 2 (Lote 2)",
       "image": "",
-      "selected": null,
+      "selected": "A",
       "eliminated": []
     },
     {
@@ -663,7 +692,7 @@
       "comment": "Correta: D (Art. 2.4), pois flutuações isocarenas são aquelas cujos planos limitam volumes iguais de água deslocada. Incorretas: A - quando o navio está aprumado, o plano diametral é perpendicular ao plano de flutuação (Art. 2.1); B - quem mede a maior altura da curvatura do vau é a flecha do vau, enquanto a linha reta do vau une as interseções do vau com a caverna (Art. 2.16 e 2.17); C - o volume da forma moldada exclui chapeamento e apêndices (Art. 2.13); E - a superfície da carena não inclui os apêndices, diferentemente da superfície molhada (Art. 2.11 e 2.12).",
       "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 2 (Lote 2)",
       "image": "",
-      "selected": null,
+      "selected": "D",
       "eliminated": []
     },
     {
@@ -978,8 +1007,12 @@
       "comment": "Correta: D (E - C - C - E - C). I é Errada, pois o tubo da madre do leme é o tubulão do leme, e o telescópico é do eixo propulsor (Art. 1.99 e 1.100). II é Certa (Art. 1.98). III é Certa (Art. 1.103). IV é Errada, pois os zincos protetores devem ser laminados e nunca fundidos (Art. 1.104). V é Certa (Art. 1.105). As opções A, B, C e E apresentam combinações incorretas para I, II, III ou IV.",
       "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 1",
       "image": "",
-      "selected": null,
-      "eliminated": []
+      "selected": "E",
+      "eliminated": [
+        "D",
+        "C",
+        "A"
+      ]
     },
     {
       "id": "q_1798337324834_l8p8v",
@@ -999,7 +1032,7 @@
       "comment": "Incorreta (gabarito): C, pois as gateiras são aberturas no convés para passagem das amarras ao paiol, enquanto os tubos que levam a amarra do convés para o costado são os tubos do escovém (Art. 1.88 e 1.89). Corretas: A (Art. 1.80); B (Art. 1.87); D (Art. 1.91); E (Art. 1.92).",
       "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 1",
       "image": "",
-      "selected": null,
+      "selected": "E",
       "eliminated": []
     },
     {
@@ -1020,7 +1053,7 @@
       "comment": "Correta: E (Art. 1.63), definindo exatamente a função isolante do coferdam. Incorretas: A - os compartimentos ou tanques de colisão devem permanecer vazios (Art. 1.64); B - o espaço vertical entre escotilhas é o túnel de escotilha, enquanto o túnel do eixo aloja a linha de eixo (Art. 1.65 e 1.66); C - o paiol de poleame e massame é o paiol do Mestre, e a escoteria guarda armamento portátil (Art. 1.69); D - o formato horizontal ideal do paiol da amarra é circular (Art. 1.68).",
       "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 1",
       "image": "",
-      "selected": null,
+      "selected": "E",
       "eliminated": []
     },
     {
@@ -1041,7 +1074,7 @@
       "comment": "Correta: A (C - C - E - E - C). I é Certa (Art. 1.56a). II é Certa (Art. 1.56b e 1.56c). III é Errada, pois abaixo do convés principal os conveses e cobertas são contados de cima para baixo (Art. 1.56f e 1.56g). IV é Errada, pois o convés mais elevado é o tijupá e o imediatamente abaixo é o passadiço (Art. 1.56l). V é Certa (Art. 1.56g). As alternativas B, C, D e E falham ao inverter o julgamento dessas assertivas.",
       "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 1",
       "image": "",
-      "selected": null,
+      "selected": "B",
       "eliminated": []
     },
     {
@@ -1062,7 +1095,7 @@
       "comment": "Incorreta (gabarito): D, pois as hastilhas são chapas colocadas verticalmente no sentido transversal no fundo do navio, em cada caverna, e não vigas longitudinais nos conveses (Art. 1.53d). Corretas: A (Art. 1.52c); B (Art. 1.52d); C (Art. 1.53c); E (Art. 1.54g).",
       "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 1",
       "image": "",
-      "selected": null,
+      "selected": "A",
       "eliminated": []
     },
     {
@@ -1083,7 +1116,7 @@
       "comment": "Correta: B (Art. 1.29), pois o cintado é a fiada contínua mais espessa do costado na altura do convés resistente. Incorretas: A - obras vivas ficam abaixo do plano de flutuação, enquanto acima ficam as obras mortas (Art. 1.11 e 1.12); C - resbordo é a primeira fiada de chapas do fundo junto à quilha (Art. 1.30); D - bochechas ficam junto à roda de proa (Art. 1.19); E - alhetas ficam no costado junto à popa, e as partes afiladas da carena são os delgados (Art. 1.24 e 1.28).",
       "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 1",
       "image": "",
-      "selected": null,
+      "selected": "E",
       "eliminated": []
     },
     {
@@ -1104,7 +1137,7 @@
       "comment": "Pelo princípio de Arquimedes, o deslocamento equivale ao peso do volume de água deslocado pela carena: $\\Delta = V \\cdot \\rho$.",
       "reference": "Arte Naval • Cap. 1",
       "image": "",
-      "selected": null,
+      "selected": "A",
       "eliminated": []
     },
     {
