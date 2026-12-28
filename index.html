@@ -1943,6 +1943,110 @@
       renderAll();
     }
 
+    // ==================== CONFIGURAÇÃO DE SIMULADO / PDF ====================
+    function openSimConfigModal() {
+      const container = document.getElementById('sim-tree-container');
+      const areasWithContent = AREAS.filter(a => state.questions.some(q => q.areaId === a.id));
+
+      if (areasWithContent.length === 0) {
+        container.innerHTML = '<div class="text-xs text-slate-400 italic py-2">Nenhuma questão cadastrada ainda.</div>';
+      } else {
+        container.innerHTML = areasWithContent.map(area => {
+          const areaQs = state.questions.filter(q => q.areaId === area.id);
+          const areaSubjects = state.subjects.filter(s => s.areaId === area.id && state.questions.some(q => q.subjectId === s.id));
+          const subjsHtml = areaSubjects.map(s => {
+            const sCount = state.questions.filter(q => q.subjectId === s.id).length;
+            return `
+              <label class="flex items-center justify-between gap-2 pl-5 pr-1 py-1 rounded-lg hover:bg-slate-200/50 dark:hover:bg-slate-700/40 cursor-pointer text-[11px]">
+                <span class="flex items-center gap-2 min-w-0">
+                  <input type="checkbox" class="sim-subj-cb rounded border-slate-300 text-indigo-600" data-area="${area.id}" value="${s.id}" checked />
+                  <span class="truncate">${esc(s.name)}</span>
+                </span>
+                <span class="text-[10px] font-bold text-slate-400">${sCount}</span>
+              </label>
+            `;
+          }).join('');
+
+          return `
+            <div class="space-y-1">
+              <label class="flex items-center justify-between gap-2 px-1 py-1 rounded-lg hover:bg-slate-200/50 dark:hover:bg-slate-700/40 cursor-pointer text-xs font-bold">
+                <span class="flex items-center gap-2 min-w-0">
+                  <input type="checkbox" class="sim-area-cb rounded border-slate-300 text-indigo-600" value="${area.id}" checked onchange="document.querySelectorAll('.sim-subj-cb[data-area=\\'${area.id}\\']').forEach(cb => cb.checked = this.checked)" />
+                  <span class="truncate">${esc(area.name)}</span>
+                </span>
+                <span class="text-[10px] font-bold text-slate-400">${areaQs.length}</span>
+              </label>
+              <div class="space-y-0.5">${subjsHtml}</div>
+            </div>
+          `;
+        }).join('');
+      }
+
+      openModal('modal-sim-config');
+    }
+
+    function toggleAllSimCheckboxes(checked) {
+      document.querySelectorAll('.sim-area-cb, .sim-subj-cb').forEach(cb => {
+        cb.checked = checked;
+      });
+    }
+
+    function setSimQty(val) {
+      const input = document.getElementById('sim-qty');
+      if (val === 'all') {
+        const total = state.questions.length;
+        input.value = Math.max(1, total);
+      } else {
+        input.value = val;
+      }
+    }
+
+    function collectConfiguredQuestions() {
+      const selectedSubjs = Array.from(document.querySelectorAll('.sim-subj-cb:checked')).map(cb => cb.value);
+      const selectedAreas = Array.from(document.querySelectorAll('.sim-area-cb:checked')).map(cb => cb.value);
+      const filter = document.getElementById('sim-filter').value;
+      const shuffle = document.getElementById('sim-shuffle').checked;
+      sessionIncludePdfKey = document.getElementById('sim-pdf-key').checked;
+
+      let pool = state.questions.filter(q => {
+        if (q.subjectId && selectedSubjs.includes(q.subjectId)) return true;
+        if (!q.subjectId && selectedAreas.includes(q.areaId)) return true;
+        return false;
+      });
+
+      if (filter === 'unanswered') pool = pool.filter(q => !q.selected);
+      if (filter === 'wrong') pool = pool.filter(q => q.selected && q.selected !== q.answer);
+
+      if (shuffle) {
+        pool = [...pool];
+        for (let i = pool.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [pool[i], pool[j]] = [pool[j], pool[i]];
+        }
+      }
+
+      const qty = Math.max(1, parseInt(document.getElementById('sim-qty').value, 10) || 10);
+      return pool.slice(0, qty);
+    }
+
+    function startConfiguredSim() {
+      const pool = collectConfiguredQuestions();
+      if (pool.length === 0) {
+        showToast('Nenhuma questão encontrada para os filtros selecionados.', 'error');
+        return;
+      }
+      sessionQueue = pool;
+      sessionIndex = 0;
+      sessionActive = true;
+      sessionFinished = false;
+      simSeconds = 0;
+      simPaused = false;
+      closeModal('modal-sim-config');
+      toggleSidebar(false);
+      startSimTimer();
+      renderAll();
+    }
+
     function startSimTimer() {
       clearInterval(simTimerInterval);
       simTimerInterval = setInterval(() => {
@@ -2274,13 +2378,29 @@
               }
             },
             (err) => {
-              console.error('Erro no listener de sincronização:', err);
-              updateSyncStatus('error', 'Erro na sincronização');
+              console.warn('Listener de nuvem desativado:', err.message);
+              fallbackToGithubStatus();
             }
           );
         } catch (err) {
-          console.error('Erro ao inicializar nuvem:', err);
-          updateSyncStatus('error', 'Offline / Erro de rede');
+          // Sem permissão no Firestore ou offline: usa o status local/GitHub sem erro no console
+          console.warn('Nuvem Firebase indisponível, usando modo local/GitHub:', err.message);
+          window.cloudSync = null;
+          fallbackToGithubStatus();
+        }
+      }
+
+      function fallbackToGithubStatus() {
+        try {
+          const ghRaw = localStorage.getItem('pscpp_questoes_hub_gh_config_v1');
+          const gh = ghRaw ? JSON.parse(ghRaw) : null;
+          if (gh && gh.user && gh.repo && gh.token) {
+            updateSyncStatus('synced', `GitHub: ${gh.repo}`);
+          } else {
+            updateSyncStatus('idle', 'Sincronizar via GitHub');
+          }
+        } catch (e) {
+          updateSyncStatus('idle', 'Sincronizar via GitHub');
         }
       }
 
