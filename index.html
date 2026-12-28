@@ -228,6 +228,10 @@
           <div id="filters-bar" class="flex flex-wrap items-center justify-between gap-2 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-2.5">
             <div class="flex flex-wrap items-center gap-1.5" id="status-filter-pills"></div>
             <div class="flex items-center gap-2">
+              <button id="btn-reset-scope" onclick="resetScopeQuestions()" class="hidden items-center gap-1 px-2.5 py-1.5 rounded-xl text-xs font-semibold text-amber-700 dark:text-amber-300 bg-amber-50 hover:bg-amber-100 dark:bg-amber-500/15 dark:hover:bg-amber-500/25 border border-amber-200 dark:border-amber-500/30 transition-colors" title="Limpa as respostas na tela para refazer o bloco, mantendo seu histórico de acertos e erros">
+                <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
+                <span>Limpar respostas</span>
+              </button>
               <select id="type-filter-select" onchange="setTypeFilter(this.value)" class="px-2.5 py-1.5 rounded-xl text-xs font-medium bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 focus:outline-none focus:ring-2 focus:ring-indigo-500">
                 <option value="all">Todos os tipos</option>
                 <option value="correta">Tipo: Correta</option>
@@ -1339,9 +1343,18 @@
 
       const qs = getScopeQuestions();
       const total = qs.length;
-      const answered = qs.filter(q => q.selected).length;
-      const correct = qs.filter(q => q.selected && q.selected === q.answer).length;
-      const wrong = answered - correct;
+      let correct = 0;
+      let wrong = 0;
+      qs.forEach(q => {
+        if (q.history && (q.history.correct > 0 || q.history.wrong > 0)) {
+          correct += q.history.correct || 0;
+          wrong += q.history.wrong || 0;
+        } else if (q.selected) {
+          if (q.selected === q.answer) correct++;
+          else wrong++;
+        }
+      });
+      const answered = correct + wrong;
       const pct = answered > 0 ? Math.round((correct / answered) * 100) : 0;
 
       document.getElementById('dashboard-stats').innerHTML = `
@@ -1396,8 +1409,17 @@
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
             ${chapters.map(chap => {
               const cqs = state.questions.filter(q => q.chapterId === chap.id);
-              const cOk = cqs.filter(q => q.selected && q.selected === q.answer).length;
-              const cErr = cqs.filter(q => q.selected && q.selected !== q.answer).length;
+              let cOk = 0;
+              let cErr = 0;
+              cqs.forEach(q => {
+                if (q.history && (q.history.correct > 0 || q.history.wrong > 0)) {
+                  cOk += q.history.correct || 0;
+                  cErr += q.history.wrong || 0;
+                } else if (q.selected) {
+                  if (q.selected === q.answer) cOk++;
+                  else cErr++;
+                }
+              });
               return `
                 <div class="flex items-center justify-between gap-2 p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/70">
                   <button onclick="setScope('chapter', '${chap.id}')" class="flex-1 min-w-0 text-left">
@@ -1440,6 +1462,13 @@
       `).join('');
 
       document.getElementById('type-filter-select').value = typeFilter;
+
+      const btnResetScope = document.getElementById('btn-reset-scope');
+      if (btnResetScope) {
+        const hasAnsweredOrElim = getScopeQuestions().some(q => q.selected || (Array.isArray(q.eliminated) && q.eliminated.length > 0));
+        btnResetScope.classList.toggle('hidden', !hasAnsweredOrElim);
+        btnResetScope.classList.toggle('flex', hasAnsweredOrElim);
+      }
 
       const listEl = document.getElementById('questions-list-view');
       const filtered = getFilteredQuestions();
@@ -1564,6 +1593,22 @@
     function selectOption(qId, letter) {
       const q = state.questions.find(x => x.id === qId);
       if (!q) return;
+      if (!q.history) {
+        q.history = { correct: 0, wrong: 0 };
+        if (q.selected) {
+          if (q.selected === q.answer) q.history.correct++;
+          else q.history.wrong++;
+        }
+      }
+      if (!q.selected) {
+        if (letter === q.answer) q.history.correct++;
+        else q.history.wrong++;
+      } else if (q.selected !== letter) {
+        if (q.selected === q.answer) q.history.correct = Math.max(0, q.history.correct - 1);
+        else q.history.wrong = Math.max(0, q.history.wrong - 1);
+        if (letter === q.answer) q.history.correct++;
+        else q.history.wrong++;
+      }
       q.selected = letter;
       saveState();
       if (sessionActive) {
@@ -1592,6 +1637,12 @@
     function resetQuestion(qId) {
       const q = state.questions.find(x => x.id === qId);
       if (!q) return;
+      if (q.selected && !q.history) {
+        q.history = {
+          correct: q.selected === q.answer ? 1 : 0,
+          wrong: q.selected !== q.answer ? 1 : 0
+        };
+      }
       q.selected = null;
       q.eliminated = [];
       saveState();
@@ -1602,6 +1653,31 @@
         renderFiltersAndList();
       }
       if (window.lucide) lucide.createIcons();
+    }
+
+    function resetScopeQuestions() {
+      const qs = getScopeQuestions();
+      let count = 0;
+      qs.forEach(q => {
+        if (q.selected || (Array.isArray(q.eliminated) && q.eliminated.length > 0)) {
+          if (q.selected && !q.history) {
+            q.history = {
+              correct: q.selected === q.answer ? 1 : 0,
+              wrong: q.selected !== q.answer ? 1 : 0
+            };
+          }
+          q.selected = null;
+          q.eliminated = [];
+          count++;
+        }
+      });
+      if (count === 0) return;
+      saveState();
+      renderHeaderAndStats();
+      renderSubjectChaptersBar();
+      renderFiltersAndList();
+      if (window.lucide) lucide.createIcons();
+      showToast(`${count} resposta(s) limpa(s)! Histórico mantido.`, 'info');
     }
 
     function deleteQuestion(qId) {
