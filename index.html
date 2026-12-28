@@ -2019,6 +2019,149 @@
       renderAll();
     }
 
+    // ==================== IMPORTAÇÃO JSON (NOTEBOOKLM / LOTE) ====================
+    function openImportModal() {
+      let defArea = 'area-2';
+      let defSubj = '';
+      let defChap = '';
+      if (activeScope.type === 'area') defArea = activeScope.id;
+      if (activeScope.type === 'subject') {
+        const s = state.subjects.find(x => x.id === activeScope.id);
+        if (s) { defArea = s.areaId; defSubj = s.id; }
+      }
+      if (activeScope.type === 'chapter') {
+        const c = state.chapters.find(x => x.id === activeScope.id);
+        const s = c ? state.subjects.find(x => x.id === c.subjectId) : null;
+        if (s) { defArea = s.areaId; defSubj = s.id; defChap = c.id; }
+      }
+      populateAreaSelect('imp-area', defArea);
+      populateSubjectSelect('imp-subject', defArea, 'imp-chapter');
+      if (defSubj) {
+        document.getElementById('imp-subject').value = defSubj;
+        populateChapterSelect('imp-chapter', defSubj);
+      }
+      if (defChap) document.getElementById('imp-chapter').value = defChap;
+      document.getElementById('imp-new-chapter').value = '';
+      document.getElementById('imp-json').value = '';
+      openModal('modal-import');
+    }
+
+    function loadJsonFileToTextarea(input) {
+      const file = input.files && input.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        document.getElementById('imp-json').value = e.target.result || '';
+        showToast('Arquivo carregado! Clique em Importar Questões.', 'info');
+      };
+      reader.readAsText(file, 'utf-8');
+    }
+
+    function normalizeImportedType(rawType) {
+      const t = String(rawType || '').toLowerCase();
+      if (t.includes('incorret')) return 'incorreta';
+      if (t.includes('c/e') || t.includes('múltipl') || t.includes('multipl') || t === 'ce') return 'ce';
+      return 'correta';
+    }
+
+    function importJsonQuestions() {
+      const areaId = document.getElementById('imp-area').value;
+      const subjectId = document.getElementById('imp-subject').value;
+      let chapterId = document.getElementById('imp-chapter').value;
+      const newChapterName = document.getElementById('imp-new-chapter').value.trim();
+      let raw = document.getElementById('imp-json').value.trim();
+
+      if (!raw) {
+        showToast('Cole o JSON ou carregue um arquivo .json primeiro.', 'error');
+        return;
+      }
+
+      // Remove cercas markdown ```json ... ``` se existirem
+      raw = raw.replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/i, '').trim();
+
+      let parsed;
+      try {
+        parsed = JSON.parse(raw);
+      } catch (err) {
+        showToast(`JSON inválido: ${err.message}`, 'error');
+        return;
+      }
+
+      const defaultRef = (!Array.isArray(parsed) && parsed && (parsed.quiz || parsed.referencia || parsed.reference)) || '';
+      const list = Array.isArray(parsed)
+        ? parsed
+        : (parsed.questions || parsed.questoes || []);
+
+      if (!Array.isArray(list) || list.length === 0) {
+        showToast('Nenhuma questão encontrada no JSON.', 'error');
+        return;
+      }
+
+      // Cria capítulo novo se preenchido
+      if (newChapterName && subjectId) {
+        const newChapId = uid('chap');
+        state.chapters.push({ id: newChapId, subjectId, name: newChapterName });
+        if (!state.expandedSubjects.includes(subjectId)) state.expandedSubjects.push(subjectId);
+        chapterId = newChapId;
+      }
+
+      let added = 0;
+      list.forEach(item => {
+        if (!item || typeof item !== 'object') return;
+        const stem = String(item.enunciado ?? item.question ?? '').trim();
+        if (!stem) return;
+
+        const rawOpts = item.alternativas || item.options || {};
+        const options = {
+          A: String(rawOpts.A ?? rawOpts.a ?? '').trim(),
+          B: String(rawOpts.B ?? rawOpts.b ?? '').trim(),
+          C: String(rawOpts.C ?? rawOpts.c ?? '').trim(),
+          D: String(rawOpts.D ?? rawOpts.d ?? '').trim(),
+          E: String(rawOpts.E ?? rawOpts.e ?? '').trim()
+        };
+
+        const answer = String(item.gabarito ?? item.answer ?? 'A').trim().toUpperCase().charAt(0) || 'A';
+        const comment = String(item.comentario ?? item.explanation ?? '').trim();
+        const reference = String(item.referencia ?? item.reference ?? defaultRef ?? '').trim();
+        const image = String(item.imagem ?? item.image ?? '').trim();
+        const type = normalizeImportedType(item.tipo ?? item.type);
+
+        state.questions.push({
+          id: uid('q'),
+          areaId,
+          subjectId,
+          chapterId,
+          type,
+          stem,
+          options,
+          answer,
+          comment,
+          reference,
+          image,
+          selected: null,
+          eliminated: []
+        });
+        added++;
+      });
+
+      if (added === 0) {
+        showToast('Nenhuma questão válida encontrada (verifique enunciado/question).', 'error');
+        return;
+      }
+
+      // Navega automaticamente para onde as questões foram importadas
+      statusFilter = 'all';
+      typeFilter = 'all';
+      if (chapterId) activeScope = { type: 'chapter', id: chapterId };
+      else if (subjectId) activeScope = { type: 'subject', id: subjectId };
+      else activeScope = { type: 'area', id: areaId };
+
+      saveState();
+      closeModal('modal-import');
+      renderAll();
+      showToast(`${added} questão(ões) importada(s) com sucesso!`);
+    }
+
     // ==================== CONFIGURAÇÃO DE SIMULADO / PDF ====================
     function openSimConfigModal() {
       const container = document.getElementById('sim-tree-container');
