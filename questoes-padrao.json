@@ -1,16 +1,24 @@
 {
   "theme": "light",
   "expandedAreas": [
-    "area-2"
+    "area-2",
+    "area-1",
+    "area-3"
   ],
   "expandedSubjects": [
-    "subj-an-1"
+    "subj-an-1",
+    "subj_1798538130172_wxw0j"
   ],
   "subjects": [
     {
       "id": "subj-an-1",
       "areaId": "area-2",
       "name": "Arte Naval"
+    },
+    {
+      "id": "subj_1798538130172_wxw0j",
+      "areaId": "area-1",
+      "name": "Naval Shiphandling - Forces Affecting the Ship"
     }
   ],
   "chapters": [
@@ -43,6 +51,11 @@
       "id": "chap_1798499968799_av1o3",
       "subjectId": "subj-an-1",
       "name": "Cap. 10  - Aparelho de Fundear e Suspender"
+    },
+    {
+      "id": "chap_1798538130172_w77v2",
+      "subjectId": "subj_1798538130172_wxw0j",
+      "name": "Cap. 2"
     }
   ],
   "questions": [
@@ -1028,8 +1041,9 @@
       "eliminated": [],
       "history": {
         "correct": 0,
-        "wrong": 1
-      }
+        "wrong": 2
+      },
+      "lastResult": "wrong"
     },
     {
       "id": "q_1798337324834_na5vv",
@@ -1053,8 +1067,9 @@
       "eliminated": [],
       "history": {
         "correct": 0,
-        "wrong": 1
-      }
+        "wrong": 2
+      },
+      "lastResult": "wrong"
     },
     {
       "id": "q_1798337324834_2x1tx",
@@ -1077,9 +1092,10 @@
       "selected": null,
       "eliminated": [],
       "history": {
-        "correct": 0,
+        "correct": 1,
         "wrong": 1
-      }
+      },
+      "lastResult": "correct"
     },
     {
       "id": "q_1798337324834_ucld2",
@@ -1102,9 +1118,10 @@
       "selected": null,
       "eliminated": [],
       "history": {
-        "correct": 1,
+        "correct": 2,
         "wrong": 0
-      }
+      },
+      "lastResult": "correct"
     },
     {
       "id": "q_1798337324834_y5gbz",
@@ -1128,8 +1145,9 @@
       "eliminated": [],
       "history": {
         "correct": 0,
-        "wrong": 1
-      }
+        "wrong": 2
+      },
+      "lastResult": "wrong"
     },
     {
       "id": "q_1798337324834_l8p8v",
