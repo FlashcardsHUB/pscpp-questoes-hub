@@ -1993,6 +1993,111 @@
       "image": "",
       "selected": null,
       "eliminated": []
+    },
+    {
+      "id": "q_1798538158540_l35jk",
+      "areaId": "area-1",
+      "subjectId": "subj_1798538130172_wxw0j",
+      "chapterId": "chap_1798538130172_w77v2",
+      "type": "correta",
+      "stem": "Based on the basic principles of forces affecting a ship in Chapter 2 of Naval Shiphandling, select the CORRECT statement.",
+      "options": {
+        "A": "Wind and current are the two forces directly controllable from the ship.",
+        "B": "Salt water is roughly eighty times denser than standard moist air.",
+        "C": "A thirty-knot wind produces roughly the dynamic pressure of one-knot current.",
+        "D": "A rudder mounted astern of a propeller produces zero force when stationary.",
+        "E": "Bilge keels are flat plates aligned vertically along the ship's main centerline."
+      },
+      "answer": "C",
+      "comment": "Correct: C, because dynamic pressure is given by $P = \\frac{pV^{2}}{2g}$ and air velocity must be roughly 30 times water velocity to produce the same dynamic pressure (30 knots of wind equals 1 knot of current). Incorrect: A - wind and current are not controllable, whereas propellers, rudders, mooring lines, and ground tackle are controllable from the ship; B - salt water ($64.4~lbs/ft^{3}$) is 855 times denser than standard moist air ($0.0752~lbs/ft^{3}$), not eighty times; D - a rudder directly astern of a propeller obtains a large force from the screw current even before the ship moves appreciably; E - bilge keels ('rolling chocks') are curved fins conforming to flowlines on the bilge, whereas normal keels and skegs align with the centerline.",
+      "reference": "PSCPP - Naval Shiphandling - Chapter 2",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798538158540_21biu",
+      "areaId": "area-1",
+      "subjectId": "subj_1798538130172_wxw0j",
+      "chapterId": "chap_1798538130172_w77v2",
+      "type": "incorreta",
+      "stem": "Sobre o comportamento do hélice e as forças laterais (side forces) em navios de um ou dois hélices no Capítulo 2 de Naval Shiphandling, assinale a alternativa INCORRETA.",
+      "options": {
+        "A": "Um hélice operando a ré apresenta menor eficiência que a vante.",
+        "B": "O rastro de fricção (frictional wake) aumenta de espessura rumo à popa.",
+        "C": "Navios de um só hélice geralmente tendem a guinar para bombordo avante.",
+        "D": "Com dois hélices, as pás giram para fora na parte superior.",
+        "E": "Dando atrás com um hélice direito, a popa tende para boreste."
+      },
+      "answer": "E",
+      "comment": "Incorreta (gabarito): E, pois um navio de um só hélice de passo direito (righthand screw) dando atrás possui forte tendência de deslocar a popa para bombordo (back to port), e não para boreste. Corretas: A - a seção da pá fica invertida a ré, exigindo mais potência para a mesma rotação; B - o frictional wake parte de espessura zero na proa e cresce até a popa; C - a maioria dos navios de um só hélice tende a guinar para a esquerda (bombordo) quando avante; D - na instalação convencional de dois hélices, eles giram em sentidos opostos com as pontas das pás movendo-se para fora (outboard) na metade superior ao dar avante.",
+      "reference": "PSCPP - Naval Shiphandling - Chapter 2",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798538158540_veaor",
+      "areaId": "area-1",
+      "subjectId": "subj_1798538130172_wxw0j",
+      "chapterId": "chap_1798538130172_w77v2",
+      "type": "ce",
+      "stem": "Evaluate the following statements regarding squat, shallow water effects, wind, and current in Chapter 2 of Naval Shiphandling, and select the correct sequence of True (T) or False (F):\\nI. At the critical speed (speed-length ratio around 1.2), the bow begins to rise and the stern begins to sink as the ship 'squats'.\\nII. Severe wave reinforcements and squatting occur at higher speeds in shallow water than in deep water because shallow-water waves are shorter.\\nIII. When steaming into a relative wind, maximum resistance to motion ahead may occur when the relative wind is on one bow rather than dead ahead.\\nIV. To force a ship to turn into a beam wind, the stern must be moved downwind faster than the wind moves the bow downwind.\\nV. Under steady current conditions, a shiphandler can predict ship behavior relative to stationary objects by treating the water as still and moving the objects at current speed in the same direction.",
+      "options": {
+        "A": "T - T - T - F - F",
+        "B": "T - F - T - T - F",
+        "C": "F - F - T - T - F",
+        "D": "T - F - F - T - T",
+        "E": "T - F - T - F - T"
+      },
+      "answer": "B",
+      "comment": "Correct: B (T - F - T - T - F). I is True: at critical speed (speed-length ratio about 1.2), the bow rises and the stern sinks into the bow wave hollow as the ship squats. II is False: shallow-water waves have longer wavelengths at a given speed, so severe reinforcements and squatting occur at lower speeds in shallow water than in deep water. III is True: maximum resistance to motion ahead may occur with relative wind on one bow rather than dead ahead. IV is True: since propellers and rudders act at the stern, turning into a beam wind requires moving the stern downwind faster than the wind pushes the bow downwind. V is False: stationary objects must be treated as moving at the speed of the current in the opposite direction, not the same direction.",
+      "reference": "PSCPP - Naval Shiphandling - Chapter 2",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798539265647_n77dw",
+      "areaId": "area-1",
+      "subjectId": "subj_1798538130172_wxw0j",
+      "chapterId": "chap_1798538130172_w77v2",
+      "type": "correta",
+      "stem": "Based on the concepts of separation, cavitation, hydrofoils, and propeller action in Chapter 2 of Naval Shiphandling, select the INCORRECT statement.",
+      "options": {
+        "A": "Separation occurs when water cannot accelerate fast enough into gaps.",
+        "B": "Cavitation happens when low stream pressure reaches water vaporization point.",
+        "C": "Rudder force depends on area, dynamic pressure, and attack angle.",
+        "D": "Actual ship speed through water exceeds ideal pitch times rpm.",
+        "E": "Maximum flow disturbance occurs when steaming opposite to propeller thrust."
+      },
+      "answer": "D",
+      "comment": "Incorrect (answer key): D, because the actual speed of the ship through the water is always less than the ideal speed ($pitch \\times rpm$), since the propeller blade must be inclined to the relative water flow to exert force and drive the ship. Correct: A - separation occurs on the back side of a blade when water is moved away so quickly that pressure differences cannot accelerate water in fast enough; B - cavitation occurs when high velocity drops stream pressure to the vaporization point of water, forming vapor bubbles similar to boiling; C - the lateral force produced by a rudder is proportional to its area, dynamic pressure, and angle of attack; E - maximum disturbance of parallel flow through the propeller occurs when the ship moves in one direction while the propellers turn at maximum power in the opposite direction.",
+      "reference": "PSCPP - Naval Shiphandling - Chapter 2 (Batch 2)",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798539265648_p0cy0",
+      "areaId": "area-1",
+      "subjectId": "subj_1798538130172_wxw0j",
+      "chapterId": "chap_1798538130172_w77v2",
+      "type": "ce",
+      "stem": "Analise as assertivas a seguir sobre forças laterais do hélice, resistência dos fluidos e observação ambiental no Capítulo 2 de Naval Shiphandling, e assinale a sequência correta de Certa (C) ou Errada (E):\\nI. O efeito de inclinação do fluxo em um único hélice decorre do movimento ascendente da água sob a popa, gerando um torque que tende a guinar o navio para bombordo.\\nII. Nos navios de dois hélices, o efeito de esteira acompanhante (following wake effect) é bastante reduzido em comparação aos navios de um só hélice.\\nIII. A resistência de atrito decorre da camada limite (boundary layer), cuja espessura permanece constante da proa até a popa do navio.\\nIV. Por ficarem profundos e bem carenados, os apêndices submersos contribuem principalmente com resistência de atrito, proporcional à sua superfície molhada e ao quadrado da velocidade do fluxo.\\nV. Para estimar as forças ambientais, o manobrista observa a superfície da água para determinar o vento relativo e observa as bandeiras e o aparelho para determinar o vento verdadeiro.",
+      "options": {
+        "A": "C - E - E - C - E",
+        "B": "C - C - E - C - E",
+        "C": "E - C - E - C - E",
+        "D": "C - C - C - E - E",
+        "E": "E - C - C - C - E"
+      },
+      "answer": "B",
+      "comment": "Correta: B (C - C - E - C - E). I é Certa: o movimento ascendente da água sob a popa aumenta a velocidade relativa e o ângulo de ataque na pá que desce a boreste, gerando um torque que tende a guinar o navio para a esquerda (bombordo). II é Certa: no projeto de dois hélices, o efeito oposto da esteira acompanhante é diminuído, tornando a força lateral alinhada ao sentido de rotação de cada hélice. III é Errada: a espessura da camada limite varia de poucas moléculas na proa até vários pés próximo à popa. IV é Certa: como os apêndices ficam bem abaixo da superfície e são carenados, geram pouca resistência de onda ou turbilhonamento, predominando a resistência de atrito proporcional à superfície molhada e ao quadrado da velocidade do fluxo. V é Errada: o manobrista observa as bandeiras e o aparelho (bunting and rigging) para determinar o vento relativo, e observa a superfície da água para determinar o vento verdadeiro e a corrente.",
+      "reference": "PSCPP - Naval Shiphandling - Chapter 2 (Batch 2)",
+      "image": "",
+      "selected": null,
+      "eliminated": []
     }
   ]
 }
