@@ -38,6 +38,11 @@
       "id": "chap_1798460487367_csywt",
       "subjectId": "subj-an-1",
       "name": "Cap. 9 - Poleame, Aparelhos de Laborar e Acessórios"
+    },
+    {
+      "id": "chap_1798499968799_av1o3",
+      "subjectId": "subj-an-1",
+      "name": "Cap. 10  - Aparelho de Fundear e Suspender"
     }
   ],
   "questions": [
@@ -1315,8 +1320,12 @@
       "comment": "Correta: B (Art. 9.2a), pois as bigotas trabalham sempre aos pares, com três olhos por onde gurnem os colhedores para dar tensão aos ovéns das enxárcias, brandais e estais. Incorretas: A - o poleame surdo não possui roldanas, não reduzindo o esforço (Art. 9.1 e 9.2); C - a sapata tem um só olho bastante largo com caneluras (Art. 9.2b); D - o caçoilo cilíndrico tem goivado em seu contorno, rebaixo e furos longitudinais que guiam os cabos (Art. 9.2c); E - quem direciona cabos fixos é o poleame surdo, enquanto o de laborar reduz o esforço nos cabos de laborar (Art. 9.1).",
       "reference": "PSCPP - Arte Naval Vol. 2 - Capítulo 9",
       "image": "",
-      "selected": null,
-      "eliminated": []
+      "selected": "E",
+      "eliminated": [],
+      "history": {
+        "correct": 0,
+        "wrong": 1
+      }
     },
     {
       "id": "q_1798460783215_cc4ms",
@@ -1336,8 +1345,12 @@
       "comment": "Incorreta (gabarito): D, pois a polé é uma patesca aberta (sem charneira para fechar a caixa), ainda empregada em veleiros e para suspender toldos, e não uma patesca fechada para grandes pesos (Art. 9.3d). Corretas: A (Art. 9.3a); B (Art. 9.3b); C (Art. 9.3c); E (Art. 9.3e).",
       "reference": "PSCPP - Arte Naval Vol. 2 - Capítulo 9",
       "image": "",
-      "selected": null,
-      "eliminated": []
+      "selected": "C",
+      "eliminated": [],
+      "history": {
+        "correct": 0,
+        "wrong": 1
+      }
     },
     {
       "id": "q_1798460783215_kyopj",
@@ -1357,8 +1370,16 @@
       "comment": "Correta: A (C - E - C - C - E). I é Certa (Art. 9.5.1b). II é Errada, pois não se deve usar óleo de lubrificação comum nas roldanas de bucha autolubrificada (Art. 9.5.1c). III é Certa (Art. 9.7). IV é Certa (Art. 9.11). V é Errada, pois um cabo de maior bitola pode ser coçado pelas arestas da caixa e fazer curva muito pronunciada na roldana (Art. 9.12).",
       "reference": "PSCPP - Arte Naval Vol. 2 - Capítulo 9",
       "image": "",
-      "selected": null,
-      "eliminated": []
+      "selected": "D",
+      "eliminated": [
+        "B",
+        "C",
+        "A"
+      ],
+      "history": {
+        "correct": 0,
+        "wrong": 1
+      }
     },
     {
       "id": "q_1798460783215_8c8yr",
@@ -1378,8 +1399,12 @@
       "comment": "Correta: E (Art. 9.14e), pois a estralheira dobrada é formada por um par de cadernais de três gornes. Incorretas: A - o teque é formado por um par de moitões (Art. 9.14a); B - a talha singela é constituída por um cadernal de dois gornes e um moitão (Art. 9.14b); C - a estralheira singela tem multiplicação teórica de 5 ou 6 vezes (Art. 9.14d); D - a talha dobrada é formada por um par de cadernais de dois gornes (Art. 9.14c).",
       "reference": "PSCPP - Arte Naval Vol. 2 - Capítulo 9",
       "image": "",
-      "selected": null,
-      "eliminated": []
+      "selected": "B",
+      "eliminated": [],
+      "history": {
+        "correct": 0,
+        "wrong": 1
+      }
     },
     {
       "id": "q_1798460783215_q4d0w",
@@ -1399,8 +1424,12 @@
       "comment": "Incorreta (gabarito): C, pois para um cabo usado e seco as resistências passivas são avaliadas em 8% por roldana, podendo chegar a 20% apenas em cabo novo de grande bitola sob esforço relativamente fraco (Art. 9.16). Corretas: A (Art. 9.15a); B e D (Art. 9.15); E (Art. 9.16).",
       "reference": "PSCPP - Arte Naval Vol. 2 - Capítulo 9",
       "image": "",
-      "selected": null,
-      "eliminated": []
+      "selected": "C",
+      "eliminated": [],
+      "history": {
+        "correct": 1,
+        "wrong": 0
+      }
     },
     {
       "id": "q_1798460783215_uposk",
@@ -1420,8 +1449,12 @@
       "comment": "Correta: B (C - E - C - C - E). I é Certa (Art. 9.18). II é Errada, pois na estralheira dobrada começa-se pelo gorne central do cadernal A, e se o tirador gurnir em gorne lateral pode virar ou quebrar a caixa (Art. 9.19). III é Certa (Art. 9.19). IV é Certa (Art. 9.19). V é Errada, pois a carga de trabalho do aparelho baseia-se na carga de trabalho do cabo nele empregado (Art. 9.20).",
       "reference": "PSCPP - Arte Naval Vol. 2 - Capítulo 9",
       "image": "",
-      "selected": null,
-      "eliminated": []
+      "selected": "A",
+      "eliminated": [],
+      "history": {
+        "correct": 0,
+        "wrong": 1
+      }
     },
     {
       "id": "q_1798460783215_24ldo",
@@ -1441,8 +1474,12 @@
       "comment": "Correta: D (Art. 9.23.3 e 9.27), pois a talha de engrenagens (epicíclica) é içada ou arriada mais rapidamente que as demais. Incorretas: A - talhas mecânicas são pesadas, lentas e têm pequeno curso do gato (Art. 9.23c); B - a talha diferencial usa duas roldanas superiores de raios diferentes e uma inferior com corrente sem fim (Art. 9.23.1); C - a talha de parafuso sem fim é mais leve que a de engrenagens e trabalha bem em qualquer posição, mas a mais rápida é a de engrenagens (Art. 9.27); E - todas as talhas patentes mantêm os pesos suspensos ao cessar o esforço no tirador (Art. 9.23b e 9.23.1).",
       "reference": "PSCPP - Arte Naval Vol. 2 - Capítulo 9",
       "image": "",
-      "selected": null,
-      "eliminated": []
+      "selected": "D",
+      "eliminated": [],
+      "history": {
+        "correct": 1,
+        "wrong": 0
+      }
     },
     {
       "id": "q_1798460783215_js1sa",
@@ -1462,8 +1499,12 @@
       "comment": "Incorreta (gabarito): A, pois os sapatilhos redondos são empregados para os cabos de fibra, enquanto os sapatilhos de bico destinam-se aos cabos de aço (Art. 9.26). Corretas: B (Art. 9.26); C e D (Art. 9.27); E (Art. 9.25).",
       "reference": "PSCPP - Arte Naval Vol. 2 - Capítulo 9",
       "image": "",
-      "selected": null,
-      "eliminated": []
+      "selected": "E",
+      "eliminated": [],
+      "history": {
+        "correct": 0,
+        "wrong": 1
+      }
     },
     {
       "id": "q_1798460783215_wtgno",
@@ -1483,8 +1524,12 @@
       "comment": "Correta: E (C - E - E - C - C). I é Certa (Art. 9.28). II é Errada, pois o cavirão de rosca só deve ser empregado no aparelho fixo, devendo ser usado com reserva onde haja esforços repetidos ou alternados (Art. 9.28c). III é Errada, pois as manilhas curvas são as mais empregadas no aparelho do navio (Art. 9.28). IV é Certa (Art. 9.29). V é Certa (Art. 9.29).",
       "reference": "PSCPP - Arte Naval Vol. 2 - Capítulo 9",
       "image": "",
-      "selected": null,
-      "eliminated": []
+      "selected": "B",
+      "eliminated": [],
+      "history": {
+        "correct": 0,
+        "wrong": 1
+      }
     },
     {
       "id": "q_1798460783215_7i3j7",
@@ -1503,6 +1548,430 @@
       "answer": "C",
       "comment": "Correta: C (Art. 9.30), pois o terminal fixado por zinco fundido conserva 100% da carga de ruptura do próprio cabo de aço. Incorretas: A - não se podem dar nós em cabos de aço, pois as dobras acentuadas rompem os fios (Art. 9.30); B - a prensa de três parafusos conserva 75% (Art. 9.30); D - a mão com sapatilho feita com grampos conserva 85% (Art. 9.30); E - a mão com sapatilho feita com 4 ou 5 costuras conserva 90% (Art. 9.30).",
       "reference": "PSCPP - Arte Naval Vol. 2 - Capítulo 9",
+      "image": "",
+      "selected": "A",
+      "eliminated": [],
+      "history": {
+        "correct": 0,
+        "wrong": 1
+      }
+    },
+    {
+      "id": "q_1798500000608_cpbid",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap_1798499968799_av1o3",
+      "type": "correta",
+      "stem": "Com base na nomenclatura das âncoras apresentada na Seção A do Capítulo 10, assinale a alternativa CORRETA.",
+      "options": {
+        "A": "As unhas são os vértices exteriores de cada pata.",
+        "B": "A palma liga a haste aos braços na Almirantado.",
+        "C": "As orelhas ficam na extremidade superior da própria haste.",
+        "D": "O noz recebe o cavirão que prende o anete.",
+        "E": "O cepo possui dobra de quarenta e cinco graus."
+      },
+      "answer": "A",
+      "comment": "Correta: A (Art. 10.2), pois as unhas correspondem aos vértices exteriores da pata. Incorretas: B - o lugar de união da haste com os braços é a cruz, enquanto a palma é uma aresta saliente nas âncoras tipo patente (Art. 10.2); C - as orelhas são os dois outros vértices da pata, além da unha (Art. 10.2); D - no noz é enfiado o cepo, enquanto o cavirão do anete passa pelo furo na extremidade superior da haste (Art. 10.2); E - o cepo possui um cotovelo com dobra de $90^{\\circ}$ (Art. 10.2).",
+      "reference": "PSCPP - Arte Naval Vol. 2 - Capítulo 10",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798500000608_jfc7f",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap_1798499968799_av1o3",
+      "type": "incorreta",
+      "stem": "Sobre os diferentes tipos de âncoras descritos na Seção A do Capítulo 10, assinale a alternativa INCORRETA.",
+      "options": {
+        "A": "A busca-vida possui quatro ou cinco braços sem patas.",
+        "B": "A fateixa é um ancorote sem cepo com quatro braços.",
+        "C": "A gata possui um só braço e um cepo pequeno.",
+        "D": "A âncora Danforth tem poder de unhar menor que patente.",
+        "E": "A âncora Almirantado tem cepo igual ao comprimento da haste."
+      },
+      "answer": "D",
+      "comment": "Incorreta (gabarito): D, pois admite-se que o poder de unhar da âncora Danforth seja igual a 10 vezes o das âncoras tipo patente e a 3 vezes o da âncora Almirantado de mesmo peso (Art. 10.3c). Corretas: A (Art. 10.3d); B (Art. 10.3d); C (Art. 10.3d); E (Art. 10.3a).",
+      "reference": "PSCPP - Arte Naval Vol. 2 - Capítulo 10",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798500000608_mcnkq",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap_1798499968799_av1o3",
+      "type": "ce",
+      "stem": "Analise as assertivas a seguir sobre a ação das âncoras no fundo do mar e sua denominação a bordo (Seção A do Capítulo 10) e assinale a sequência correta de Certa (C) ou Errada (E):\\nI. Para que o esforço da amarra sobre a âncora seja aproximadamente horizontal, um ferro sem cepo precisa de maior filame que uma âncora tipo Almirantado.\\nII. Quando uma âncora sem cepo é içada em direção inclinada sobre o anete, ela tende a enterrar mais a pata, ao contrário da Almirantado.\\nIII. As âncoras de leva são as âncoras de serviço do navio na proa, geralmente conhecidas como ferro de BE e ferro de BB.\\nIV. A âncora de roça era usada apenas em emergências, quando as âncoras de leva garravam ou eram perdidas, estando atualmente em desuso.\\nV. A âncora da roda fica instalada na popa dos navios modernos, sendo proibida para fundeios em ocasiões de mau tempo.",
+      "options": {
+        "A": "C - C - E - C - E",
+        "B": "C - E - C - C - E",
+        "C": "E - E - C - C - E",
+        "D": "C - E - E - C - C",
+        "E": "C - E - C - E - C"
+      },
+      "answer": "B",
+      "comment": "Correta: B (C - E - C - C - E). I é Certa (Art. 10.5b). II é Errada, pois um esforço inclinado sobre o anete tende a fazer desprender a âncora sem cepo, enquanto na Almirantado tende a fazer penetrar mais a pata (Art. 10.5b). III é Certa (Art. 10.6a). IV é Certa (Art. 10.6b). V é Errada, pois a âncora da roda fica na linha de centro sobre a roda de proa e constitui a melhor âncora para fundear em mau tempo (Art. 10.6c).",
+      "reference": "PSCPP - Arte Naval Vol. 2 - Capítulo 10",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798500000608_y8s7n",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap_1798499968799_av1o3",
+      "type": "correta",
+      "stem": "A respeito das manilhas e dos elos patentes empregados nas amarras (Seção B do Capítulo 10), assinale a alternativa CORRETA.",
+      "options": {
+        "A": "O manilhão prende-se sempre com a parte curva no anete.",
+        "B": "O elo Kenter tem duas partes iguais unidas por porca.",
+        "C": "As manilhas dos quartéis têm cavirão voltado para a proa.",
+        "D": "Os elos patentes exigem elos extremos maiores em cada quartel.",
+        "E": "A cabeça do tufo recebe proteção por disco de chumbo."
+      },
+      "answer": "E",
+      "comment": "Correta: E (Art. 10.11a), pois a cabeça do tufo é protegida por um disco de chumbo colocado a martelo no alojamento por cima dela. Incorretas: A - o manilhão é colocado com a parte curva no elo da amarra e o cavirão no anete (Art. 10.11a); B - as duas partes iguais do elo Kenter são mantidas no lugar por um malhete e um pino cônico com batoque de chumbo (Art. 10.11c); C - nas manilhas dos quartéis, a parte curva fica voltada para a proa e o cavirão para ré (Art. 10.11b); D - os elos patentes justamente eliminam a necessidade de usar elos de dimensões diferentes nos extremos dos quartéis (Art. 10.11c).",
+      "reference": "PSCPP - Arte Naval Vol. 2 - Capítulo 10",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798500000608_jxyqx",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap_1798499968799_av1o3",
+      "type": "incorreta",
+      "stem": "Com relação à constituição e às dimensões das amarras descritas na Seção B do Capítulo 10, assinale a alternativa INCORRETA.",
+      "options": {
+        "A": "O quartel do tornel mede cinco braças nos navios de guerra.",
+        "B": "O quartel longo mede quarenta braças após o quartel do tornel.",
+        "C": "No padrão comercial americano, o elo comum mede cinco bitolas.",
+        "D": "O comprimento total da amarra varia de seis a doze quartéis.",
+        "E": "A bitola refere-se ao diâmetro nominal do vergalhão do elo."
+      },
+      "answer": "C",
+      "comment": "Incorreta (gabarito): C, pois no padrão comercial americano adotado, o comprimento do elo comum é igual a $6d$ (seis bitolas), enquanto no antigo padrão naval americano era $5{,}7d$ (Art. 10.13c). Corretas: A (Art. 10.12a: 5 braças = 9,15 m); B (Art. 10.12b: 40 braças = 73,2 m); D (Art. 10.13a: 6 a 12 quartéis); E (Art. 10.13b).",
+      "reference": "PSCPP - Arte Naval Vol. 2 - Capítulo 10",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798500000608_ed6g0",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap_1798499968799_av1o3",
+      "type": "ce",
+      "stem": "Analise as assertivas a seguir sobre identificação, inspeção e cálculos das amarras (Seção B do Capítulo 10) e assinale a sequência correta de Certa (C) ou Errada (E):\\nI. Na marcação para identificação dos quartéis, o quartel do tornel é considerado como parte integrante do primeiro quartel em ambos os métodos.\\nII. Durante a conservação da amarra, um único elo defeituoso condena todo o quartel correspondente.\\nIII. As amarras são consideradas insatisfatórias quando a bitola de qualquer elo ficar reduzida a $90\\%$ do seu valor nominal.\\nIV. A melhor pintura para proteção das amarras após limpeza e raspagem é a tinta acrílica branca comum.\\nV. O peso aproximado por metro de amarra em kg é dado por $P = 0{,}0216 d^2$, com a bitola $d$ em centímetros.",
+      "options": {
+        "A": "C - C - C - E - E",
+        "B": "C - C - E - E - C",
+        "C": "C - E - C - E - E",
+        "D": "E - C - C - E - E",
+        "E": "C - C - C - C - E"
+      },
+      "answer": "A",
+      "comment": "Correta: A (C - C - C - E - E). I é Certa (Art. 10.14). II é Certa (Art. 10.17a). III é Certa (Art. 10.17b). IV é Errada, pois a melhor pintura para as amarras é o piche (Art. 10.17a). V é Errada, pois na fórmula $P = 0{,}0216 d^2$ a bitola $d$ é expressa em milímetros, não em centímetros (Art. 10.19a).",
+      "reference": "PSCPP - Arte Naval Vol. 2 - Capítulo 10",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798500000608_7gyy8",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap_1798499968799_av1o3",
+      "type": "correta",
+      "stem": "Sobre buzina, boças, mordente e abita abordados na Seção B do Capítulo 10, assinale a alternativa CORRETA.",
+      "options": {
+        "A": "A buzina tem diâmetro interno igual a quatro bitolas.",
+        "B": "No mordente comum, o dado é levantado para prender.",
+        "C": "Os navios modernos exigem abitas duplas em toda amarra.",
+        "D": "As boças aguentam a amarra aliviando o freio do cabrestante.",
+        "E": "A bucha da gateira facilita o alagamento controlado no paiol."
+      },
+      "answer": "D",
+      "comment": "Correta: D (Art. 10.21a), pois as boças aguentam a amarra pelo seio, evitando que o esforço recaia diretamente sobre o freio do cabrestante quando fundeado ou alojado no escovém. Incorretas: A - a buzina tem diâmetro igual a 7 ou 8 vezes a bitola da amarra (Art. 10.20); B - quando levantado o dado permite passagem livre, e quando abaixado prende a amarra por um elo (Art. 10.22); C - o equipamento dos navios modernos dispensa o uso de abitas (Art. 10.24); E - a bucha tem por fim impedir a entrada de água no paiol pelos golpes de mar (Art. 10.20).",
+      "reference": "PSCPP - Arte Naval Vol. 2 - Capítulo 10",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798500000608_4mcx4",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap_1798499968799_av1o3",
+      "type": "incorreta",
+      "stem": "Com relação ao escovém, ao paiol da amarra e à boia de arinque (Seção B do Capítulo 10), assinale a alternativa INCORRETA.",
+      "options": {
+        "A": "O escovém curto tem inclinação aproximada de quarenta e cinco graus.",
+        "B": "A boia de arinque de boreste recebe pintura na cor encarnada.",
+        "C": "O tubo do escovém possui diâmetro mínimo equivalente a oito bitolas.",
+        "D": "A raposa é um recesso no costado junto à gola.",
+        "E": "A braga fixa a amarra ao paiol com resistência bem superior."
+      },
+      "answer": "B",
+      "comment": "Incorreta (gabarito): B, pois geralmente a boia de arinque do ferro de boreste é pintada de verde, enquanto a do ferro de bombordo é pintada de encarnado (Art. 10.27a). Corretas: A (Art. 10.25c); C (Art. 10.25e); D (Art. 10.25e); E (Art. 10.26b).",
+      "reference": "PSCPP - Arte Naval Vol. 2 - Capítulo 10",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798500000608_btan6",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap_1798499968799_av1o3",
+      "type": "ce",
+      "stem": "Analise as assertivas a seguir sobre máquinas de suspender, cabrestantes, molinetes e seus requisitos (Seção C do Capítulo 10) e assinale a sequência correta de Certa (C) ou Errada (E):\\nI. A máquina de suspender com eixo da coroa vertical denomina-se molinete, enquanto a de eixo horizontal denomina-se cabrestante.\\nII. A saia é um tambor geralmente adjacente à coroa de Barbotin, rigidamente ligado ao eixo e usado para alar espias.\\nIII. Na manobra manual do cabrestante, os linguetes na gola da coroa evitam a inversão brusca de movimento sob esforço da amarra.\\nIV. Na segunda fase da operação de suspender (arrancar a âncora do fundo), a força necessária é de 5 a 10 vezes o peso da âncora.\\nV. Os cabrestantes são mais empregados nos navios mercantes, enquanto os molinetes predominam nos navios de guerra pela menor obstrução à linha de tiro.",
+      "options": {
+        "A": "E - C - C - E - E",
+        "B": "C - C - C - E - E",
+        "C": "E - C - C - C - E",
+        "D": "E - E - C - C - E",
+        "E": "E - C - E - C - C"
+      },
+      "answer": "C",
+      "comment": "Correta: C (E - C - C - C - E). I é Errada, pois o eixo vertical caracteriza o cabrestante e o eixo horizontal caracteriza o molinete (Art. 10.28). II é Certa (Art. 10.28). III é Certa (Art. 10.29g e 10.30a). IV é Certa (Art. 10.31). V é Errada, pois os cabrestantes são mais empregados nos navios de guerra e os molinetes nos navios mercantes (Art. 10.28 e 10.30a).",
+      "reference": "PSCPP - Arte Naval Vol. 2 - Capítulo 10",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798500000608_yjq4c",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap_1798499968799_av1o3",
+      "type": "correta",
+      "stem": "Sobre as vozes de manobra e os procedimentos para largar e suspender o ferro (Seção C do Capítulo 10), assinale a alternativa CORRETA.",
+      "options": {
+        "A": "A amarra está a pique quando fica paralela ao estai.",
+        "B": "Larga-se o ferro com embreagem ligada quando usa o freio.",
+        "C": "Em formatura, larga-se o ferro sempre pelo freio da máquina.",
+        "D": "Ao suspender o ferro, desliga-se imediatamente a embreagem da coroa.",
+        "E": "A voz de informar saída de quartéis integra as informações."
+      },
+      "answer": "E",
+      "comment": "Correta: E (Art. 10.34c), pois informar quantos quartéis saíram ou entraram pertence às vozes de informação do filame. Incorretas: A - paralela ao estai de vante é 'amarra a pique de estai', enquanto 'a pique' indica direção perpendicular à superfície das águas (Art. 10.34c); B - ao largar pelo freio mecânico, aperta-se bem o freio e desliga-se a embreagem da coroa (Art. 10.35a); C - para fundear em formatura ou ponto rigoroso com movimento instantâneo, larga-se o ferro por uma das boças da amarra (Art. 10.35b); D - para preparar para suspender, liga-se a embreagem da coroa (Art. 10.36).",
+      "reference": "PSCPP - Arte Naval Vol. 2 - Capítulo 10",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798533836515_o56xw",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "correta",
+      "stem": "Com base na nomenclatura geral do casco apresentada na Seção A do Capítulo 1, assinale a alternativa CORRETA.",
+      "options": {
+        "A": "O termo embarcação designa apenas grandes navios de guerra.",
+        "B": "A quina é a solda contínua entre chapas do convés.",
+        "C": "O calcanhar fica na proa junto à roda de proa.",
+        "D": "O talhamar existe somente nos navios modernos de casco metálico.",
+        "E": "A casaria tem laterais distando mais de 4% da boca."
+      },
+      "answer": "E",
+      "comment": "Correta: E (Art. 1.37), pois quando as laterais da construção sobre o convés principal distam do costado mais de 4% da boca do navio, ela passa a se chamar casaria. Incorretas: A - embarcação é termo geral para construções flutuantes e, na Marinha, designa embarcações transportáveis ou de serviço de porto (Art. 1.1); B - a solda entre duas chapas é a bainha, enquanto quina é qualquer mudança brusca de direção na superfície (Art. 1.32 e 1.33); C - o calcanhar fica na popa, formado pelo pé de cadaste e parte posterior da quilha (Art. 1.31); D - o talhamar existe principalmente nos veleiros e em alguns navios a hélice, inclusive de madeira (Art. 1.48).",
+      "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 1 (Lote 2)",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798533836515_412ao",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "incorreta",
+      "stem": "Sobre as peças principais da estrutura dos cascos metálicos descritas na Seção B do Capítulo 1, assinale a alternativa INCORRETA.",
+      "options": {
+        "A": "A quilha vertical constitui a espinha dorsal na parte baixa.",
+        "B": "As borboletas são cantoneiras contínuas que contornam tubos e túneis.",
+        "C": "A chapa colar veda a passagem de perfil num chapeamento.",
+        "D": "O alefriz é um rebaixo feito na roda de proa.",
+        "E": "Os prumos são reforços verticais dispostos nas anteparas do navio."
+      },
+      "answer": "B",
+      "comment": "Incorreta (gabarito): B, pois as borboletas são pedaços de chapa em forma de esquadro que conectam perfis ou superfícies mantendo o ângulo entre si, enquanto quem contorna tubos, túneis ou escotilhas para manter a estanqueidade é a cantoneira de contorno (Art. 1.54j e 1.54p). Corretas: A (Art. 1.52a); C (Art. 1.54o); D (Art. 1.54a); E (Art. 1.54h).",
+      "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 1 (Lote 2)",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798533836515_i34kh",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "ce",
+      "stem": "Analise as assertivas a seguir sobre anteparas e classificação dos conveses (Seções B e C do Capítulo 1) e assinale a sequência correta de Certa (C) ou Errada (E):\nI. A antepara parcial ou diafragma estende-se apenas em parte de um compartimento ou tanque, podendo ter várias aberturas.\nII. O convés corrido é um convés principal sem estruturas que se estendam de um a outro bordo e sem tosamento.\nIII. O convés resistente é sempre o convés mais baixo do navio por situar-se próximo à quilha vertical.\nIV. Um convés estanque ao tempo é também necessariamente estanque à água que invadir o casco de baixo para cima.\nV. Nos navios e plataformas com área homologada para pouso e decolagem de helicópteros, o convoo é chamado de helideck.",
+      "options": {
+        "A": "C - E - C - E - C",
+        "B": "E - C - E - C - C",
+        "C": "C - C - C - E - E",
+        "D": "C - C - E - E - C",
+        "E": "C - E - E - C - C"
+      },
+      "answer": "D",
+      "comment": "Correta: D (C - C - E - E - C). I é Certa (Art. 1.55d). II é Certa (Art. 1.56p). III é Errada, pois o convés resistente é o convés principal ou outro suficientemente afastado do eixo neutro do navio (Art. 1.56q). IV é Errada, pois o convés estanque ao tempo é estanque de cima para baixo em condições normais, mas não necessariamente à água que invadir o casco de baixo para cima (Art. 1.56u). V é Certa (Art. 1.56v).",
+      "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 1 (Lote 2)",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798533836515_6lxg1",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "correta",
+      "stem": "No estudo da subdivisão do casco (Seção D do Capítulo 1), sobre tanques e compartimentos habitáveis, assinale a alternativa CORRETA.",
+      "options": {
+        "A": "Os tanques de óleo ligam-se à atmosfera pelos tubos suspiros.",
+        "B": "Os tanques fundos servem apenas para armazenar óleo combustível diário.",
+        "C": "O camarote destina-se a alojar mais de quatro tripulantes juntos.",
+        "D": "Os tanques de verão são muito comuns nos navios modernos.",
+        "E": "O fundo duplo nunca pode ser usado como tanque combustível."
+      },
+      "answer": "A",
+      "comment": "Correta: A (Art. 1.61), pois os tanques de óleo ligam-se à atmosfera por tubos chamados suspiros, que permitem a saída de gases e entrada de ar. Incorretas: B - os tanques fundos fornecem lastro líquido adicional e podem receber carga seca, não sendo de uso diário (Art. 1.62); C - o camarote aloja de um a quatro tripulantes ou passageiros, enquanto alojamentos abrigam mais de quatro (Art. 1.71 e 1.77); D - os tanques de verão estão em desuso nos modernos navios-tanques (Art. 1.61c); E - o fundo duplo pode ser subdividido em tanques de lastro, água potável ou óleo combustível (Art. 1.59).",
+      "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 1 (Lote 2)",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798533836515_7cgvm",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "incorreta",
+      "stem": "A respeito dos compartimentos internos do navio descritos na Seção D do Capítulo 1, assinale a alternativa INCORRETA.",
+      "options": {
+        "A": "A praça-d'armas é o refeitório dos Oficiais em navio militar.",
+        "B": "A câmara é o compartimento reservado ao Comandante do navio.",
+        "C": "A trincheira é o corredor estreito que liga dois conveses.",
+        "D": "O camarim de navegação fica situado no passadiço ou superestrutura.",
+        "E": "O Centro de Informações de Combate concentra dados dos sensores."
+      },
+      "answer": "C",
+      "comment": "Incorreta (gabarito): C, pois a trincheira é o local onde são guardadas as macas da guarnição, enquanto corredor é a passagem estreita que comunica compartimentos de um mesmo convés (Art. 1.78 e 1.79). Corretas: A (Art. 1.70); B (Art. 1.72); D (Art. 1.76); E (Art. 1.75).",
+      "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 1 (Lote 2)",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798533836515_9ru4u",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "ce",
+      "stem": "Analise as assertivas a seguir sobre aberturas no casco (Seção E do Capítulo 1) e assinale a sequência correta de Certa (C) ou Errada (E):\nI. A clara do hélice é o espaço onde trabalha o hélice nos navios de um só hélice, limitado a ré pelo cadaste exterior.\nII. O olho de boi é uma abertura no convés ou antepara fechada com vidro grosso para dar claridade a um compartimento.\nIII. O embornal serve exclusivamente para dar saída às grandes massas de água embarcadas no convés em mar grosso.\nIV. As aspirações ou caixas de mar são aberturas feitas na carena para admissão de água nas válvulas de tomada de mar.\nV. As seteiras são grandes aberturas no costado usadas exclusivamente para passagem de carga leve nos navios mercantes.",
+      "options": {
+        "A": "C - E - C - C - E",
+        "B": "C - C - E - C - E",
+        "C": "E - C - E - C - C",
+        "D": "C - C - E - E - C",
+        "E": "C - E - E - C - E"
+      },
+      "answer": "B",
+      "comment": "Correta: B (C - C - E - C - E). I é Certa (Art. 1.81). II é Certa (Art. 1.86). III é Errada, pois o embornal escoa águas de baldeação ou chuva, enquanto grandes massas de água embarcadas em mar grosso saem pelas saídas de água (Art. 1.90 e 1.91). IV é Certa (Art. 1.95). V é Errada, pois as seteiras são aberturas estreitas para observação do exterior (Art. 1.94).",
+      "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 1 (Lote 2)",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798533836515_cumd9",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "correta",
+      "stem": "Sobre os acessórios do casco na carena e no costado (Seções F e G do Capítulo 1), assinale a alternativa CORRETA.",
+      "options": {
+        "A": "O suplemento de válvula sustenta o eixo fora da carena.",
+        "B": "As quilhas de docagem servem para amortecer balanços no mar.",
+        "C": "As raposas são peças de proteção instaladas na popa externa.",
+        "D": "As quilhas de docagem melhoram o suporte sobre os blocos.",
+        "E": "O leme é o acessório exclusivo dos navios de aço."
+      },
+      "answer": "D",
+      "comment": "Correta: D (Art. 1.102), pois as quilhas de docagem são longarinas adicionais no fundo da carena dos navios de grande porte que proveem melhor suporte aos blocos de docagem. Incorretas: A - quem suporta o eixo fora da carena são os pés-de-galinha, enquanto o suplemento liga a carena à válvula Kingston (Art. 1.98 e 1.101); B - quem amortece balanços é a bolina ou quilha de balanço (Art. 1.103); C - as raposas ficam na proa junto ao escovém para apoio da âncora (Art. 1.115 e Fig. 1-12); E - o leme destina-se ao governo de qualquer embarcação (Art. 1.97).",
+      "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 1 (Lote 2)",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798533836515_vjh10",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "incorreta",
+      "stem": "Com relação aos acessórios na borda, nos compartimentos e no convés (Seções H, I e J do Capítulo 1), assinale a alternativa INCORRETA.",
+      "options": {
+        "A": "O corrimão da borda é peça de madeira sobre ela.",
+        "B": "A tamanca é peça metálica para passagem de cabos amarrados.",
+        "C": "Os jazentes são estruturas para assentar máquinas e equipamentos diversos.",
+        "D": "O xadrez é um tabuado usado como piso nos patins.",
+        "E": "Os cabeços no cais são sempre montados exatamente aos pares."
+      },
+      "answer": "E",
+      "comment": "Incorreta (gabarito): E, pois nos navios os cabeços são montados na maioria das vezes aos pares, mas no cais para amarração dos navios os cabeços não são montados aos pares (Art. 1.136). Corretas: A (Art. 1.119); B (Art. 1.121); C (Art. 1.123); D (Art. 1.125).",
+      "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 1 (Lote 2)",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798533836515_k0d60",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "ce",
+      "stem": "Analise as assertivas a seguir sobre acessórios de manobra no convés (Seção J do Capítulo 1) e assinale a sequência correta de Certa (C) ou Errada (E):\nI. Os reclamos são peças de metal curvas e abertas na parte de cima, onde o cabo é gurnido pelo seio.\nII. A malagueta é um pino de metal ou madeira preso verticalmente num mastro, antepara ou turco para dar volta aos cabos.\nIII. O retorno é qualquer peça que serve para mudar a direção de um cabo sem causar forte atrito.\nIV. Os picadeiros designam exclusivamente as peças de madeira fixadas no convés para dar volta às espias de amarração.\nV. O quebra-mar é uma estrutura colocada na popa para evitar que a água entre pelo painel de popa.",
+      "options": {
+        "A": "C - C - C - E - E",
+        "B": "C - E - C - E - E",
+        "C": "E - C - C - E - C",
+        "D": "C - C - E - E - C",
+        "E": "C - E - C - C - E"
+      },
+      "answer": "A",
+      "comment": "Correta: A (C - C - C - E - E). I é Certa (Art. 1.139). II é Certa (Art. 1.140). III é Certa (Art. 1.141). IV é Errada, pois os picadeiros são suportes onde assenta uma embarcação miúda ou os blocos de apoio em docagem (Art. 1.144). V é Errada, pois o quebra-mar é colocado sobre o convés na proa para diminuir o impacto das águas que embarcam pela proa (Art. 1.151).",
+      "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 1 (Lote 2)",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798533836515_e8h3l",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "correta",
+      "stem": "Sobre o aparelho do navio, mastros, paus de carga e bandeiras (Seção J do Capítulo 1), assinale a alternativa CORRETA.",
+      "options": {
+        "A": "O aparelho fixo reúne os cabos que gurnem em moitões.",
+        "B": "O pau do jeque fica na popa para bandeira nacional.",
+        "C": "O toco ou pescador sustenta o amante sem haver mastro.",
+        "D": "Os guindastes modernos operam apenas por força manual da tripulação.",
+        "E": "O mastro principal fica sempre posicionado na extremidade da proa."
+      },
+      "answer": "C",
+      "comment": "Correta: C (Art. 1.163), pois quando não há um mastro no local onde está situado o pau de carga, o amante fixa-se a uma coluna vertical chamada toco ou pescador. Incorretas: A - o aparelho fixo é o conjunto dos cabos fixos, enquanto os que gurnem pertencem ao aparelho de laborar (Art. 1.161); B - o pau do jeque (bandeira de cruzeiro) fica no bico de proa, enquanto o pau da bandeira fica na popa (Art. 1.165 e 1.166); D - os guindastes modernos são movidos por sistema hidráulico ou elétrico (Art. 1.164); E - nos navios mercantes, o mastro principal é o mastro de ré (Art. 1.162).",
+      "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 1 (Lote 2)",
       "image": "",
       "selected": null,
       "eliminated": []
