@@ -77,8 +77,13 @@
       "comment": "Resposta incorreta: a alternativa certa é (c).\nA opção C inverte o sentido da comparação: o texto diz \"The actual speed of the ship through the water is LESS than the ideal speed (pitch x rpm)\" — menor, não maior, e justamente porque a pá precisa estar inclinada em relação ao escoamento para gerar força; a diferença é o recuo. As demais são literais: \"The objective in designing a propeller is to produce the maximum thrust along the line of the shaft from a given rotational force or torque applied to the shaft itself\"; \"The cross-section of the blade is shaped to provide the greatest lift and the required strength, but at the same time to reduce separation and cavitation to a minimum\"; \"A fixed blade propeller is designed for optimum performance at one particular speed of the ship, usually the maximum speed, but it can be depended upon to operate efficiently at all normal speeds\"; e \"the speed varies nearly linearly with shaft rpm. This relation holds true until a speed is reached where separation and cavitation become pronounced\".",
       "reference": "Crenshaw, Naval Shiphandling — Cap. \"Forces affecting the ship\", seção \"The propeller\" (objetivo do projeto do hélice, velocidade ideal x velocidade real)",
       "image": "",
-      "selected": null,
-      "eliminated": []
+      "selected": "C",
+      "eliminated": [],
+      "history": {
+        "correct": 1,
+        "wrong": 0
+      },
+      "lastResult": "correct"
     },
     {
       "id": "q_1798622098588_42i6l",
@@ -2172,6 +2177,153 @@
         "wrong": 1
       },
       "lastResult": "wrong"
+    },
+    {
+      "id": "q_1798624585477_59eo8",
+      "areaId": "area-1",
+      "subjectId": "subj_1798538130172_wxw0j",
+      "chapterId": "chap_1798538130172_w77v2",
+      "type": "correta",
+      "stem": "Based on the basic principles of fluid forces and Bernoulli's Theorem in Chapter 2 of Naval Shiphandling, select the CORRECT statement.",
+      "options": {
+        "A": "Static pressure in open sea causes steady horizontal water movement.",
+        "B": "Dynamic pressure decreases linearly as fluid flow velocity increases steadily.",
+        "C": "Mooring lines and wind are forces uncontrollable from the ship.",
+        "D": "Static plus dynamic pressure remains constant at any sea depth.",
+        "E": "Thirty knots of current equals one knot of wind pressure."
+      },
+      "answer": "D",
+      "comment": "Correct: D, because Bernoulli's Theorem states that at any given depth in an open body of water like the sea, the sum of static pressure and dynamic pressure is always constant. Incorrect: A - static pressure does not cause motion because it is equal everywhere at any given depth level; B - dynamic pressure ($P = \\frac{pV^{2}}{2g}$) increases with the square of the flow velocity, not linearly; C - mooring lines are controllable from the ship, whereas wind and current are uncontrollable; E - 30 knots of wind is equivalent to 1 knot of current, not the reverse.",
+      "reference": "PSCPP - Naval Shiphandling - Chapter 2 (Batch 3)",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798624585477_sgtqy",
+      "areaId": "area-1",
+      "subjectId": "subj_1798538130172_wxw0j",
+      "chapterId": "chap_1798538130172_w77v2",
+      "type": "incorreta",
+      "stem": "Sobre o comportamento dos hidrofólios, do leme e do casco descritos no Capítulo 2 de Naval Shiphandling, assinale a alternativa INCORRETA.",
+      "options": {
+        "A": "O leme posicionado atrás do hélice gera força nula parado.",
+        "B": "A sustentação atua perpendicularmente ao fluxo livre relativo da água.",
+        "C": "O arrasto atua paralelamente ao fluxo livre relativo da água.",
+        "D": "As quilhas e pés-de-rodilha ficam alinhados ao plano diametral central.",
+        "E": "O casco inclinado ao fluxo sofre momento que busca alinhá-lo."
+      },
+      "answer": "A",
+      "comment": "Incorreta (gabarito): A, pois quando o leme é montado diretamente a ré de um hélice, pode-se obter uma grande força no leme a partir da corrente de descarga (screw current) ao girar o hélice avante, mesmo antes de o navio começar a se mover apreciavelmente. Corretas: B - a sustentação (lift) é a componente perpendicular ao fluxo livre relativo; C - o arrasto (drag) é a componente paralela ao fluxo livre relativo; D - quilhas normais e pés-de-rodilha (skegs) são alinhados ao plano diametral (centerline); E - o próprio casco atua como hidrofólio e sente um momento de giro que tende a alinhá-lo novamente ao fluxo da água.",
+      "reference": "PSCPP - Naval Shiphandling - Chapter 2 (Batch 3)",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798624585477_jg5hs",
+      "areaId": "area-1",
+      "subjectId": "subj_1798538130172_wxw0j",
+      "chapterId": "chap_1798538130172_w77v2",
+      "type": "ce",
+      "stem": "Evaluate the following statements regarding propeller design, blade forces, and flow patterns in Chapter 2 of Naval Shiphandling, and select the correct sequence of True (T) or False (F):\\nI. A fixed blade propeller is designed for optimum performance at one particular ship speed, usually the maximum speed.\\nII. A small nick or dent in a single propeller blade rarely causes vibration because radial forces remain balanced.\\nIII. External shafting and struts form a structure well designed to withstand large radial forces rather than axial thrust.\\nIV. In addition to backward thrust along the shaft, a rotating propeller imparts a tangential rotational motion creating a spiral discharge.\\nV. Because blades are disposed symmetrically around the shaft axis on an ideal propeller, radial force components cancel out.",
+      "options": {
+        "A": "T - T - F - T - F",
+        "B": "F - F - T - T - T",
+        "C": "T - F - F - T - T",
+        "D": "T - F - T - F - T",
+        "E": "F - T - F - T - T"
+      },
+      "answer": "C",
+      "comment": "Correct: C (T - F - F - T - T). I is True: a fixed blade propeller is designed for optimum performance at one particular speed, usually the maximum speed. II is False: a seemingly unimportant nick or dent in a single blade significantly alters the balance of radial forces and causes severe vibration or pounding. III is False: the propeller and shaft are well supported for axial thrust, whereas external shafting and struts are poorly designed to withstand large radial forces. IV is True: the propeller imparts a tangential rotational motion as well as backward motion, producing a spiral discharge. V is True: with multiple symmetrical blades around the axis, all radial force components cancel out.",
+      "reference": "PSCPP - Naval Shiphandling - Chapter 2 (Batch 3)",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798624585477_wmp3f",
+      "areaId": "area-1",
+      "subjectId": "subj_1798538130172_wxw0j",
+      "chapterId": "chap_1798538130172_w77v2",
+      "type": "correta",
+      "stem": "A respeito das forças laterais geradas pelo hélice no Capítulo 2 de Naval Shiphandling, assinale a alternativa CORRETA.",
+      "options": {
+        "A": "Um hélice isolado e profundamente submerso gera forte força lateral.",
+        "B": "O efeito de descarga helicoidal empurra o navio para boreste.",
+        "C": "Ao partir avante do repouso, a esteira acompanha com intensidade.",
+        "D": "Nos navios de dois hélices, o hélice direito puxa bombordo.",
+        "E": "O efeito de submersão rasa ocorre mesmo sem seguimento avante."
+      },
+      "answer": "E",
+      "comment": "Correta: E, pois apenas o efeito de submersão rasa (shallow submergence effect) independe da esteira, ocorrendo inclusive com o navio parado ao aspirar ar da superfície ('churning'). Incorretas: A - um hélice isolado e profundamente submerso não sofre força lateral apreciável; B - o efeito líquido da descarga helicoidal sobre o leme tende a guinar o navio para bombordo (esquerda); C - com o navio parado iniciando o movimento avante, o movimento do casco é desprezível e a esteira também é desprezível; D - nos navios de dois hélices, a força lateral de um hélice direito girando avante é nitidamente para boreste.",
+      "reference": "PSCPP - Naval Shiphandling - Chapter 2 (Batch 3)",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798624585477_eoy95",
+      "areaId": "area-1",
+      "subjectId": "subj_1798538130172_wxw0j",
+      "chapterId": "chap_1798538130172_w77v2",
+      "type": "correta",
+      "stem": "Regarding ship resistance components discussed in Chapter 2 of Naval Shiphandling, select the INCORRECT statement.",
+      "options": {
+        "A": "Frictional resistance arises from accelerating the hull's surrounding boundary layer.",
+        "B": "Wave-making resistance decreases whenever bow and stern wave crests coincide.",
+        "C": "Underwater streamlined appendages contribute mainly frictional rather than wave-making resistance.",
+        "D": "Simple still-air resistance to ship motion may safely be neglected.",
+        "E": "Beam winds require rudder angles that increase total ship drag."
+      },
+      "answer": "B",
+      "comment": "Incorrect (answer key): B, because when the bow and stern wave systems reinforce each other (crests coinciding), there is a consequent increase in wave-making resistance, not a decrease. Correct: A - frictional resistance results from the energy expended to impart motion to the boundary layer; C - deep, streamlined appendages contribute little wave-making or eddy resistance, so their main resistance is frictional; D - simple air resistance through still air may be neglected; E - wind with a beam component requires using rudder to hold course, appreciably increasing drag.",
+      "reference": "PSCPP - Naval Shiphandling - Chapter 2 (Batch 3)",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798624585477_jh9m3",
+      "areaId": "area-1",
+      "subjectId": "subj_1798538130172_wxw0j",
+      "chapterId": "chap_1798538130172_w77v2",
+      "type": "ce",
+      "stem": "Analise as assertivas a seguir sobre o fenômeno de squat, efeito de águas rasas e resistência total no Capítulo 2 de Naval Shiphandling, e assinale a sequência correta de Certa (C) ou Errada (E):\\nI. À medida que o navio aumenta a velocidade antes da velocidade crítica, ele afunda por igual na água.\\nII. Ao atingir a velocidade crítica (razão velocidade-comprimento em torno de 1,2), a proa afunda e a popa sobe.\\nIII. Ao entrar em águas rasas, uma onda gerada a dada velocidade possui comprimento de onda menor que em águas profundas.\\nIV. Certos navios de altíssima velocidade podem alcançar velocidade máxima maior em águas rasas do que em águas profundas.\\nV. Dois navios semelhantes operando na mesma razão velocidade-comprimento exigem potências proporcionais aos quadrados de seus comprimentos.",
+      "options": {
+        "A": "C - C - E - C - E",
+        "B": "E - E - C - C - C",
+        "C": "C - E - C - E - C",
+        "D": "C - E - E - C - C",
+        "E": "E - C - E - C - C"
+      },
+      "answer": "D",
+      "comment": "Correta: D (C - E - E - C - C). I é Certa: ao aumentar a velocidade, o navio inicialmente afunda por igual ('sinks bodily') na água. II é Errada: na velocidade crítica (razão velocidade-comprimento cerca de 1,2), a proa sobe e a popa afunda no cavado ('squats'). III é Errada: em águas rasas, a onda gerada a uma dada velocidade tem comprimento de onda maior do que em águas profundas. IV é Certa: navios de altíssima velocidade que operam além do pico da curva de resistência de onda podem atingir velocidade máxima maior em águas rasas. V é Certa: dois navios semelhantes na mesma razão velocidade-comprimento exigem potências proporcionais aos quadrados de seus comprimentos.",
+      "reference": "PSCPP - Naval Shiphandling - Chapter 2 (Batch 3)",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798624585477_x2yr6",
+      "areaId": "area-1",
+      "subjectId": "subj_1798538130172_wxw0j",
+      "chapterId": "chap_1798538130172_w77v2",
+      "type": "correta",
+      "stem": "Concerning wind, current, and environmental observation by the shiphandler in Chapter 2 of Naval Shiphandling, select the CORRECT statement.",
+      "options": {
+        "A": "Shiphandlers observe water surface to determine true wind and current.",
+        "B": "Propellers and rudders easily apply lateral force at the bow.",
+        "C": "Turning into a beam wind requires minimal headway with engines.",
+        "D": "Shiphandlers watch bunting and rigging to determine the true wind.",
+        "E": "Maximum wind resistance ahead always occurs with wind dead ahead."
+      },
+      "answer": "A",
+      "comment": "Correct: A, because the shiphandler must watch the surface of the water to determine the true wind and current. Incorrect: B - propellers and rudders provide means to apply force to the stern only, not the bow; C - when turning into a beam wind with a large bow 'sail' area, considerable headway is often needed so the rudder force can overcome the wind; D - bunting and rigging are watched to determine the relative wind, not the true wind; E - maximum resistance to motion ahead may occur when the relative wind is on one bow rather than dead ahead.",
+      "reference": "PSCPP - Naval Shiphandling - Chapter 2 (Batch 3)",
+      "image": "",
+      "selected": null,
+      "eliminated": []
     }
   ],
   "summaries": [
