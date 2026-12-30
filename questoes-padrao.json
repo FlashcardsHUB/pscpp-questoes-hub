@@ -60,6 +60,48 @@
   ],
   "questions": [
     {
+      "id": "q_1798622267092_gwls6",
+      "areaId": "area-1",
+      "subjectId": "subj_1798538130172_wxw0j",
+      "chapterId": "chap_1798538130172_w77v2",
+      "type": "incorreta",
+      "stem": "De acordo com CRENSHAW, Naval Shiphandling, sobre o que se pede da propulsão do navio e sobre a relação entre a rotação do hélice e a velocidade obtida, assinale a opção que CONTÉM INFORMAÇÃO INCORRETA.",
+      "options": {
+        "A": "O objetivo ao projetar um hélice é produzir o máximo empuxo ao longo da linha do eixo a partir de um dado esforço rotacional, ou torque, aplicado ao próprio eixo.",
+        "B": "A seção da pá é conformada para dar a maior sustentação e a resistência estrutural exigida e, ao mesmo tempo, reduzir ao mínimo a separação e a cavitação no escoamento.",
+        "C": "A velocidade real do navio na água é maior que a velocidade ideal (passo × rotação), porque a pá fica inclinada em relação ao escoamento para que a água exerça força sobre ela.",
+        "D": "O hélice de pás fixas é projetado para o desempenho ótimo numa dada velocidade, em geral a máxima, mas pode-se contar com ele para operar eficientemente em todas as velocidades normais.",
+        "E": "Num hélice bem projetado a velocidade varia quase linearmente com a rotação do eixo, e essa relação vale até que a separação e a cavitação se tornem pronunciadas."
+      },
+      "answer": "C",
+      "comment": "Resposta incorreta: a alternativa certa é (c).\nA opção C inverte o sentido da comparação: o texto diz \"The actual speed of the ship through the water is LESS than the ideal speed (pitch x rpm)\" — menor, não maior, e justamente porque a pá precisa estar inclinada em relação ao escoamento para gerar força; a diferença é o recuo. As demais são literais: \"The objective in designing a propeller is to produce the maximum thrust along the line of the shaft from a given rotational force or torque applied to the shaft itself\"; \"The cross-section of the blade is shaped to provide the greatest lift and the required strength, but at the same time to reduce separation and cavitation to a minimum\"; \"A fixed blade propeller is designed for optimum performance at one particular speed of the ship, usually the maximum speed, but it can be depended upon to operate efficiently at all normal speeds\"; e \"the speed varies nearly linearly with shaft rpm. This relation holds true until a speed is reached where separation and cavitation become pronounced\".",
+      "reference": "Crenshaw, Naval Shiphandling — Cap. \"Forces affecting the ship\", seção \"The propeller\" (objetivo do projeto do hélice, velocidade ideal x velocidade real)",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798622098588_42i6l",
+      "areaId": "area-1",
+      "subjectId": "subj_1798538130172_wxw0j",
+      "chapterId": "chap_1798538130172_w77v2",
+      "type": "correta",
+      "stem": "O Prático Bandeira assume o navio graneleiro \"Serra do Mar\" (monohélice, hélice de passo direito), LOA 190 m, boca 32 m, calado 11,5 m, parado na água no berço. Para desatracar, ordena máquina atrás (dead in the water). Segundo Crenshaw (cap. 2 — 'Backing'), a popa tenderá a cair para qual bordo, e por quê?",
+      "options": {
+        "A": "Para boreste, empurrada pela metade superior da descarga em espiral contra o cadaste (counter).",
+        "B": "Permanece praticamente alinhada, pois com o navio parado não há esteira de acompanhamento gerando força lateral.",
+        "C": "Para boreste, pelo efeito de submergência rasa, que independe da esteira e domina ao dar atrás.",
+        "D": "Para bombordo, pois tanto a força do hélice quanto a descarga contra a popa levam a popa a bombordo.",
+        "E": "Depende exclusivamente do ângulo de leme aplicado durante a manobra a ré."
+      },
+      "answer": "D",
+      "comment": "Resposta incorreta: a alternativa certa é (d).\nAo dar atrás com o navio parado, a força do próprio hélice sobre a popa é para bombordo e a descarga da hélice (metade superior batendo no boreste da popa, metade inferior sob a quilha) também leva a popa a bombordo; ambos os efeitos somam-se, dando a 'strong tendency to back to port'. (a) inverte o bordo; (c) descreve o efeito de partida ADIANTE (stern to starboard), não o de dar atrás.",
+      "reference": "CRENSHAW, Naval Shiphandling, cap. 2 (Forces Affecting the Ship) — seção 'Backing'",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
       "id": "q_1798366878472_87avi",
       "areaId": "area-2",
       "subjectId": "subj-an-1",
