@@ -2012,8 +2012,15 @@
       "comment": "Correct: C, because dynamic pressure is given by $P = \\frac{pV^{2}}{2g}$ and air velocity must be roughly 30 times water velocity to produce the same dynamic pressure (30 knots of wind equals 1 knot of current). Incorrect: A - wind and current are not controllable, whereas propellers, rudders, mooring lines, and ground tackle are controllable from the ship; B - salt water ($64.4~lbs/ft^{3}$) is 855 times denser than standard moist air ($0.0752~lbs/ft^{3}$), not eighty times; D - a rudder directly astern of a propeller obtains a large force from the screw current even before the ship moves appreciably; E - bilge keels ('rolling chocks') are curved fins conforming to flowlines on the bilge, whereas normal keels and skegs align with the centerline.",
       "reference": "PSCPP - Naval Shiphandling - Chapter 2",
       "image": "",
-      "selected": null,
-      "eliminated": []
+      "selected": "C",
+      "eliminated": [
+        "A"
+      ],
+      "history": {
+        "correct": 1,
+        "wrong": 0
+      },
+      "lastResult": "correct"
     },
     {
       "id": "q_1798538158540_21biu",
@@ -2033,8 +2040,13 @@
       "comment": "Incorreta (gabarito): E, pois um navio de um só hélice de passo direito (righthand screw) dando atrás possui forte tendência de deslocar a popa para bombordo (back to port), e não para boreste. Corretas: A - a seção da pá fica invertida a ré, exigindo mais potência para a mesma rotação; B - o frictional wake parte de espessura zero na proa e cresce até a popa; C - a maioria dos navios de um só hélice tende a guinar para a esquerda (bombordo) quando avante; D - na instalação convencional de dois hélices, eles giram em sentidos opostos com as pontas das pás movendo-se para fora (outboard) na metade superior ao dar avante.",
       "reference": "PSCPP - Naval Shiphandling - Chapter 2",
       "image": "",
-      "selected": null,
-      "eliminated": []
+      "selected": "A",
+      "eliminated": [],
+      "history": {
+        "correct": 0,
+        "wrong": 1
+      },
+      "lastResult": "wrong"
     },
     {
       "id": "q_1798538158540_veaor",
@@ -2054,8 +2066,15 @@
       "comment": "Correct: B (T - F - T - T - F). I is True: at critical speed (speed-length ratio about 1.2), the bow rises and the stern sinks into the bow wave hollow as the ship squats. II is False: shallow-water waves have longer wavelengths at a given speed, so severe reinforcements and squatting occur at lower speeds in shallow water than in deep water. III is True: maximum resistance to motion ahead may occur with relative wind on one bow rather than dead ahead. IV is True: since propellers and rudders act at the stern, turning into a beam wind requires moving the stern downwind faster than the wind pushes the bow downwind. V is False: stationary objects must be treated as moving at the speed of the current in the opposite direction, not the same direction.",
       "reference": "PSCPP - Naval Shiphandling - Chapter 2",
       "image": "",
-      "selected": null,
-      "eliminated": []
+      "selected": "B",
+      "eliminated": [
+        "C"
+      ],
+      "history": {
+        "correct": 1,
+        "wrong": 0
+      },
+      "lastResult": "correct"
     },
     {
       "id": "q_1798539265647_n77dw",
@@ -2075,8 +2094,13 @@
       "comment": "Incorrect (answer key): D, because the actual speed of the ship through the water is always less than the ideal speed ($pitch \\times rpm$), since the propeller blade must be inclined to the relative water flow to exert force and drive the ship. Correct: A - separation occurs on the back side of a blade when water is moved away so quickly that pressure differences cannot accelerate water in fast enough; B - cavitation occurs when high velocity drops stream pressure to the vaporization point of water, forming vapor bubbles similar to boiling; C - the lateral force produced by a rudder is proportional to its area, dynamic pressure, and angle of attack; E - maximum disturbance of parallel flow through the propeller occurs when the ship moves in one direction while the propellers turn at maximum power in the opposite direction.",
       "reference": "PSCPP - Naval Shiphandling - Chapter 2 (Batch 2)",
       "image": "",
-      "selected": null,
-      "eliminated": []
+      "selected": "C",
+      "eliminated": [],
+      "history": {
+        "correct": 0,
+        "wrong": 1
+      },
+      "lastResult": "wrong"
     },
     {
       "id": "q_1798539265648_p0cy0",
@@ -2096,8 +2120,16 @@
       "comment": "Correta: B (C - C - E - C - E). I é Certa: o movimento ascendente da água sob a popa aumenta a velocidade relativa e o ângulo de ataque na pá que desce a boreste, gerando um torque que tende a guinar o navio para a esquerda (bombordo). II é Certa: no projeto de dois hélices, o efeito oposto da esteira acompanhante é diminuído, tornando a força lateral alinhada ao sentido de rotação de cada hélice. III é Errada: a espessura da camada limite varia de poucas moléculas na proa até vários pés próximo à popa. IV é Certa: como os apêndices ficam bem abaixo da superfície e são carenados, geram pouca resistência de onda ou turbilhonamento, predominando a resistência de atrito proporcional à superfície molhada e ao quadrado da velocidade do fluxo. V é Errada: o manobrista observa as bandeiras e o aparelho (bunting and rigging) para determinar o vento relativo, e observa a superfície da água para determinar o vento verdadeiro e a corrente.",
       "reference": "PSCPP - Naval Shiphandling - Chapter 2 (Batch 2)",
       "image": "",
-      "selected": null,
-      "eliminated": []
+      "selected": "C",
+      "eliminated": [
+        "D",
+        "E"
+      ],
+      "history": {
+        "correct": 0,
+        "wrong": 1
+      },
+      "lastResult": "wrong"
     }
   ],
   "summaries": [
@@ -2107,6 +2139,22 @@
       "chapterId": "chap_1798538130172_w77v2",
       "title": "Resumo - Forces Affecting the Ship",
       "url": "https://drive.google.com/file/d/1bLSH0pfFZ-H9T79X-VNb3wrpaZI5U2JI/view?usp=sharing",
+      "tag": ""
+    },
+    {
+      "id": "sum_1798591418025_n562o",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-2",
+      "title": "Resumo - Arte Naval - Cap. 2",
+      "url": "https://drive.google.com/file/d/1e2SPKKJYDx0NB22FJC09VN1JtOxzqjId/view?usp=sharing",
+      "tag": ""
+    },
+    {
+      "id": "sum_1798591574200_z1xb7",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "title": "Resumo - Arte Naval - Cap.1",
+      "url": "https://drive.google.com/file/d/19bhoJKvs-_o50m49CmIVOhAorD9mPphh/view?usp=sharing",
       "tag": ""
     }
   ]
