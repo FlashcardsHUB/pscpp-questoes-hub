@@ -2767,7 +2767,7 @@
       "chapterId": "chap-an-2",
       "title": "Resumo - Arte Naval - Cap. 2",
       "url": "https://drive.google.com/file/d/1e2SPKKJYDx0NB22FJC09VN1JtOxzqjId/view?usp=sharing",
-      "tag": ""
+      "tag": "Resumo"
     },
     {
       "id": "sum_1798591574200_z1xb7",
@@ -2791,7 +2791,7 @@
       "chapterId": "chap_1798676731101_1lsfj",
       "title": "Miguens - Cap.1",
       "url": "https://drive.google.com/file/d/19WjzhNzL2l0tEZcvRPUXJNTvsyNXha02/view?usp=sharing",
-      "tag": ""
+      "tag": "Resumo"
     },
     {
       "id": "sum_1798706468638_h99dv",
@@ -2824,6 +2824,51 @@
       "title": "Aula - Cap. 1 - Seções H a J",
       "url": "https://notebooklm.link.google/wI9hPZECPEVj",
       "tag": "Site"
+    },
+    {
+      "id": "sum_1798733126357_lib8i",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-2",
+      "title": "Aula - Cap. 2 - Seções A e B",
+      "url": "https://notebooklm.link.google/uvMQGutq743d",
+      "tag": "Site"
+    },
+    {
+      "id": "sum_1798733690595_436fm",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-2",
+      "title": "Aula - Cap. 2 - Seção C e D",
+      "url": "https://notebooklm.link.google/UvxZbqYu61tk",
+      "tag": "Site"
+    }
+  ],
+  "trail": [
+    {
+      "id": "les-an-1",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "title": "Aula 1 — Arte Naval Cap. 1",
+      "status": "done",
+      "date": "",
+      "notes": "Ponto de partida da trilha."
+    },
+    {
+      "id": "les-an-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "title": "Aula 2 — Arte Naval Cap. 1",
+      "status": "done",
+      "date": "",
+      "notes": "Ponto de partida da trilha."
+    },
+    {
+      "id": "les-an-3",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "title": "Aula 3 — Arte Naval Cap. 1",
+      "status": "done",
+      "date": "",
+      "notes": "Ponto de partida da trilha."
     }
   ]
 }
