@@ -1,13 +1,16 @@
 {
   "theme": "light",
   "expandedAreas": [
-    "area-2",
     "area-1",
-    "area-3"
+    "area-3",
+    "area-2",
+    "area-4",
+    "area-6"
   ],
   "expandedSubjects": [
     "subj-an-1",
-    "subj_1798538130172_wxw0j"
+    "subj_1798538130172_wxw0j",
+    "subj_1798676731101_y6g5a"
   ],
   "subjects": [
     {
@@ -19,6 +22,11 @@
       "id": "subj_1798538130172_wxw0j",
       "areaId": "area-1",
       "name": "Naval Shiphandling - Forces Affecting the Ship"
+    },
+    {
+      "id": "subj_1798676731101_y6g5a",
+      "areaId": "area-3",
+      "name": "Navegação: a ciência e a arte"
     }
   ],
   "chapters": [
@@ -56,6 +64,11 @@
       "id": "chap_1798538130172_w77v2",
       "subjectId": "subj_1798538130172_wxw0j",
       "name": "Cap. 2"
+    },
+    {
+      "id": "chap_1798676731101_1lsfj",
+      "subjectId": "subj_1798676731101_y6g5a",
+      "name": "Cap. 1 - O Problema Geral da Navegação"
     }
   ],
   "questions": [
@@ -103,8 +116,13 @@
       "comment": "Resposta incorreta: a alternativa certa é (d).\nAo dar atrás com o navio parado, a força do próprio hélice sobre a popa é para bombordo e a descarga da hélice (metade superior batendo no boreste da popa, metade inferior sob a quilha) também leva a popa a bombordo; ambos os efeitos somam-se, dando a 'strong tendency to back to port'. (a) inverte o bordo; (c) descreve o efeito de partida ADIANTE (stern to starboard), não o de dar atrás.",
       "reference": "CRENSHAW, Naval Shiphandling, cap. 2 (Forces Affecting the Ship) — seção 'Backing'",
       "image": "",
-      "selected": null,
-      "eliminated": []
+      "selected": "D",
+      "eliminated": [],
+      "history": {
+        "correct": 1,
+        "wrong": 0
+      },
+      "lastResult": "correct"
     },
     {
       "id": "q_1798366878472_87avi",
@@ -2196,8 +2214,13 @@
       "comment": "Correct: D, because Bernoulli's Theorem states that at any given depth in an open body of water like the sea, the sum of static pressure and dynamic pressure is always constant. Incorrect: A - static pressure does not cause motion because it is equal everywhere at any given depth level; B - dynamic pressure ($P = \\frac{pV^{2}}{2g}$) increases with the square of the flow velocity, not linearly; C - mooring lines are controllable from the ship, whereas wind and current are uncontrollable; E - 30 knots of wind is equivalent to 1 knot of current, not the reverse.",
       "reference": "PSCPP - Naval Shiphandling - Chapter 2 (Batch 3)",
       "image": "",
-      "selected": null,
-      "eliminated": []
+      "selected": "C",
+      "eliminated": [],
+      "history": {
+        "correct": 0,
+        "wrong": 1
+      },
+      "lastResult": "wrong"
     },
     {
       "id": "q_1798624585477_sgtqy",
@@ -2217,8 +2240,13 @@
       "comment": "Incorreta (gabarito): A, pois quando o leme é montado diretamente a ré de um hélice, pode-se obter uma grande força no leme a partir da corrente de descarga (screw current) ao girar o hélice avante, mesmo antes de o navio começar a se mover apreciavelmente. Corretas: B - a sustentação (lift) é a componente perpendicular ao fluxo livre relativo; C - o arrasto (drag) é a componente paralela ao fluxo livre relativo; D - quilhas normais e pés-de-rodilha (skegs) são alinhados ao plano diametral (centerline); E - o próprio casco atua como hidrofólio e sente um momento de giro que tende a alinhá-lo novamente ao fluxo da água.",
       "reference": "PSCPP - Naval Shiphandling - Chapter 2 (Batch 3)",
       "image": "",
-      "selected": null,
-      "eliminated": []
+      "selected": "D",
+      "eliminated": [],
+      "history": {
+        "correct": 0,
+        "wrong": 1
+      },
+      "lastResult": "wrong"
     },
     {
       "id": "q_1798624585477_jg5hs",
@@ -2238,8 +2266,13 @@
       "comment": "Correct: C (T - F - F - T - T). I is True: a fixed blade propeller is designed for optimum performance at one particular speed, usually the maximum speed. II is False: a seemingly unimportant nick or dent in a single blade significantly alters the balance of radial forces and causes severe vibration or pounding. III is False: the propeller and shaft are well supported for axial thrust, whereas external shafting and struts are poorly designed to withstand large radial forces. IV is True: the propeller imparts a tangential rotational motion as well as backward motion, producing a spiral discharge. V is True: with multiple symmetrical blades around the axis, all radial force components cancel out.",
       "reference": "PSCPP - Naval Shiphandling - Chapter 2 (Batch 3)",
       "image": "",
-      "selected": null,
-      "eliminated": []
+      "selected": "B",
+      "eliminated": [],
+      "history": {
+        "correct": 0,
+        "wrong": 1
+      },
+      "lastResult": "wrong"
     },
     {
       "id": "q_1798624585477_wmp3f",
@@ -2259,8 +2292,13 @@
       "comment": "Correta: E, pois apenas o efeito de submersão rasa (shallow submergence effect) independe da esteira, ocorrendo inclusive com o navio parado ao aspirar ar da superfície ('churning'). Incorretas: A - um hélice isolado e profundamente submerso não sofre força lateral apreciável; B - o efeito líquido da descarga helicoidal sobre o leme tende a guinar o navio para bombordo (esquerda); C - com o navio parado iniciando o movimento avante, o movimento do casco é desprezível e a esteira também é desprezível; D - nos navios de dois hélices, a força lateral de um hélice direito girando avante é nitidamente para boreste.",
       "reference": "PSCPP - Naval Shiphandling - Chapter 2 (Batch 3)",
       "image": "",
-      "selected": null,
-      "eliminated": []
+      "selected": "E",
+      "eliminated": [],
+      "history": {
+        "correct": 1,
+        "wrong": 0
+      },
+      "lastResult": "correct"
     },
     {
       "id": "q_1798624585477_eoy95",
@@ -2324,6 +2362,239 @@
       "image": "",
       "selected": null,
       "eliminated": []
+    },
+    {
+      "id": "q_1798676755926_iaq4p",
+      "areaId": "area-3",
+      "subjectId": "subj_1798676731101_y6g5a",
+      "chapterId": "chap_1798676731101_1lsfj",
+      "type": "correta",
+      "stem": "Com base no planejamento da viagem e nos tipos de navegação definidos pela NORMAM 28/DHN (Seções 1.2 e 1.3 do Capítulo 1), assinale a alternativa CORRETA.",
+      "options": {
+        "A": "O plano de viagem fica guardado apenas no camarim do Comandante.",
+        "B": "A navegação em águas restritas ocorre abaixo de três milhas náuticas.",
+        "C": "A navegação em águas restritas dispensa registro formal de alterações planejadas.",
+        "D": "O monitoramento da viagem ocorre somente após a atracação no porto.",
+        "E": "As mudanças no plano dispensam divulgação aos oficiais do passadiço."
+      },
+      "answer": "B",
+      "comment": "Correta: B (Item 1.3a), pois a navegação em águas restritas é utilizada quando se navega à distância da costa ou do perigo mais próximo menor que 3 milhas, exigindo maior precisão. Incorretas: A - o plano de viagem deve estar disponível no Passadiço durante toda a derrota para acesso imediato dos Oficiais de Quarto (Item 1.2.4); C e E - quaisquer alterações feitas no plano devem ser formalmente registradas e amplamente disseminadas (Item 1.2.4); D - o monitoramento acompanha continuamente a execução durante toda a viagem (Item 1.2.4).",
+      "reference": "PSCPP - Miguens Vol. 1 - Capítulo 1",
+      "image": "",
+      "selected": "B",
+      "eliminated": [],
+      "history": {
+        "correct": 1,
+        "wrong": 0
+      },
+      "lastResult": "correct"
+    },
+    {
+      "id": "q_1798676755926_1nnmy",
+      "areaId": "area-3",
+      "subjectId": "subj_1798676731101_y6g5a",
+      "chapterId": "chap_1798676731101_1lsfj",
+      "type": "incorreta",
+      "stem": "Sobre as principais linhas, pontos, planos do globo terrestre e coordenadas geográficas (Seções 1.5 e 1.6 do Capítulo 1), assinale a alternativa INCORRETA.",
+      "options": {
+        "A": "O Equador é um círculo máximo perpendicular ao eixo terrestre.",
+        "B": "Os meridianos são círculos máximos que contêm os polos terrestres.",
+        "C": "A Latitude varia de zero a noventa graus Norte ou Sul.",
+        "D": "Os paralelos são círculos máximos que materializam a direção Norte-Sul.",
+        "E": "A Longitude conta-se do Primeiro Meridiano até cento e oitenta graus."
+      },
+      "answer": "D",
+      "comment": "Incorreta (gabarito): D (Item 1.5), pois os paralelos são círculos menores (não círculos máximos) paralelos ao Equador, e materializam a direção E-W (Leste-Oeste), enquanto a direção N-S é marcada pelos meridianos. Corretas: A - o Equador resulta da interseção do plano equatorial, perpendicular ao eixo de rotação da Terra (Item 1.5); B - meridianos são círculos máximos contendo os polos (Item 1.5); C - a Latitude conta-se de $0^{\\circ}$ a $90^{\\circ}$ para Norte ou Sul do Equador (Item 1.6); E - a Longitude conta-se de $0^{\\circ}$ a $180^{\\circ}$ para Leste ou Oeste a partir do Meridiano de Greenwich, o Primeiro Meridiano (Item 1.6).",
+      "reference": "PSCPP - Miguens Vol. 1 - Capítulo 1",
+      "image": "",
+      "selected": "D",
+      "eliminated": [],
+      "history": {
+        "correct": 1,
+        "wrong": 0
+      },
+      "lastResult": "correct"
+    },
+    {
+      "id": "q_1798676755926_a4mz0",
+      "areaId": "area-3",
+      "subjectId": "subj_1798676731101_y6g5a",
+      "chapterId": "chap_1798676731101_1lsfj",
+      "type": "ce",
+      "stem": "Analise as assertivas a seguir sobre distâncias na superfície da Terra, milha náutica, ortodromia e loxodromia (Seção 1.7 do Capítulo 1) e assinale a sequência correta de Certa (C) ou Errada (E):\\nI. A milha náutica foi fixada por acordo internacional de 1929 em 1.852 metros, correspondendo ao comprimento do arco de 1 minuto de meridiano.\\nII. Nas cartas de Mercator, as distâncias devem ser medidas sempre na escala das Longitudes, devido às deformações das Latitudes Crescidas.\\nIII. A ortodromia é qualquer segmento de um círculo máximo da esfera terrestre, representando a menor distância entre dois pontos na superfície da Terra.\\nIV. A loxodromia forma um ângulo constante com os sucessivos meridianos, razão pela qual aparece como linha reta na projeção de Mercator.\\nV. Toda loxodromia apresenta sempre menor comprimento que a ortodromia correspondente entre dois pontos situados em latitudes diferentes.",
+      "options": {
+        "A": "C - E - C - C - E",
+        "B": "C - C - E - C - E",
+        "C": "E - E - C - C - E",
+        "D": "C - E - C - E - C",
+        "E": "C - E - E - C - C"
+      },
+      "answer": "A",
+      "comment": "Correta: A (C - E - C - C - E). I é Certa (Item 1.7.1). II é Errada, pois nas cartas de Mercator as distâncias devem ser medidas sempre na escala das Latitudes, onde 1 minuto de Latitude equivale a 1 milha (Item 1.7.1). III é Certa (Item 1.7.2). IV é Certa (Item 1.7.2 e 2.4.1). V é Errada, pois a menor distância entre dois pontos na superfície da Terra é a ortodromia (arco de círculo máximo), e não a loxodromia (Item 1.7.2).",
+      "reference": "PSCPP - Miguens Vol. 1 - Capítulo 1",
+      "image": "",
+      "selected": "A",
+      "eliminated": [
+        "C",
+        "B"
+      ],
+      "history": {
+        "correct": 1,
+        "wrong": 0
+      },
+      "lastResult": "correct"
+    },
+    {
+      "id": "q_1798676755926_z6cr6",
+      "areaId": "area-3",
+      "subjectId": "subj_1798676731101_y6g5a",
+      "chapterId": "chap_1798676731101_1lsfj",
+      "type": "correta",
+      "stem": "A respeito de rumos, marcações, velocidade no mar e outras unidades de medida utilizadas em navegação (Seções 1.8, 1.9 e 1.10 do Capítulo 1), assinale a alternativa CORRETA.",
+      "options": {
+        "A": "Um rumo deve ser escrito com dois algarismos na parte inteira.",
+        "B": "A precisão adotada para rumos e marcações equivale a um grau.",
+        "C": "A velocidade de um nó equivale a uma jarda por hora.",
+        "D": "Uma amarra corresponde a cinquenta braças ou cem jardas de comprimento.",
+        "E": "O ponto angular corresponde a onze vírgula vinte e cinco graus."
+      },
+      "answer": "E",
+      "comment": "Correta: E (Item 1.10), pois o ponto (point) equivale à trigésima segunda parte do círculo, correspondendo a $11{,}25^{\\circ}$. Incorretas: A - rumos e marcações devem ser sempre escritos com três algarismos na parte inteira (Item 1.8); B - a precisão adotada para rumos e marcações é de $0{,}5^{\\circ}$ (Item 1.8); C - o nó corresponde à velocidade de 1 milha náutica por hora (Item 1.9); D - uma amarra (cable) equivale a 100 braças, 200 jardas ou 183 metros (Item 1.10).",
+      "reference": "PSCPP - Miguens Vol. 1 - Capítulo 1",
+      "image": "",
+      "selected": "E",
+      "eliminated": [],
+      "history": {
+        "correct": 1,
+        "wrong": 0
+      },
+      "lastResult": "correct"
+    },
+    {
+      "id": "q_1798704427766_q6zik",
+      "areaId": "area-3",
+      "subjectId": "subj_1798676731101_y6g5a",
+      "chapterId": "chap_1798676731101_1lsfj",
+      "type": "correta",
+      "stem": "Com base na definição de navegação e nas etapas do planejamento da viagem descritas nas Seções 1.1 e 1.2 do Capítulo 1, assinale a alternativa CORRETA.",
+      "options": {
+        "A": "A avaliação inicial dispensa verificar o calado permitido nos canais.",
+        "B": "O briefing do plano cabe exclusivamente aos oficiais de quarto.",
+        "C": "O plano de viagem exige aprovação prévia do próprio Comandante.",
+        "D": "A execução da viagem inicia antes de calcular o ETA.",
+        "E": "O planejamento da viagem aplica-se somente aos grandes navios mercantes."
+      },
+      "answer": "C",
+      "comment": "Correta: C (Item 1.2.2), pois o plano de viagem e seus detalhes devem ser aprovados pelo Comandante do navio antes do início da viagem. Incorretas: A - na avaliação inicial (Item 1.2.1a) deve-se considerar o calado permitido nos canais de acesso e nos portos; B - o briefing é realizado pelo Comandante ou pelo Encarregado de Navegação a todos os membros da tripulação envolvidos (Item 1.2.2); D - a viagem é executada assim que ETD e ETA possam ser determinados com razoável precisão (Item 1.2.3); E - a necessidade de planejamento da viagem aplica-se a todos os tipos de navios e embarcações (Item 1.2).",
+      "reference": "PSCPP - Miguens Vol. 1 - Capítulo 1 (Lote 2)",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798704427766_38gen",
+      "areaId": "area-3",
+      "subjectId": "subj_1798676731101_y6g5a",
+      "chapterId": "chap_1798676731101_1lsfj",
+      "type": "incorreta",
+      "stem": "Sobre os tipos e métodos de navegação e seus requisitos operacionais apresentados na Seção 1.3 do Capítulo 1, assinale a alternativa INCORRETA.",
+      "options": {
+        "A": "A navegação oceânica exige posições determinadas a cada trinta minutos.",
+        "B": "A navegação costeira ocorre entre três e cinquenta milhas náuticas.",
+        "C": "Águas restritas requerem precisão inferior a cem jardas nas posições.",
+        "D": "A navegação eletrônica utiliza equipamentos como radar ou sistema GNSS.",
+        "E": "A navegação estimada prevê posições futuras usando rumo e velocidade."
+      },
+      "answer": "A",
+      "comment": "Incorreta (gabarito): A (Item 1.3, Figura 1.1), pois na navegação oceânica a frequência mínima de determinação das posições é de 3 vezes ao dia, enquanto o intervalo de 10 a 30 minutos refere-se à navegação costeira. Corretas: B - a navegação costeira ocorre entre 3 e 50 milhas náuticas da costa ou em águas até 200 metros de profundidade, o que ocorrer primeiro (Item 1.3b); C - na navegação em águas restritas a precisão requerida para as posições é menor que 100 jardas (Figura 1.1); D - a navegação eletrônica determina a posição por equipamentos como radar ou satélite GNSS (Item 1.3); E - a navegação estimada prevê a posição futura a partir de uma posição conhecida usando rumo, velocidade na superfície, tempo e corrente conhecida (Item 1.3).",
+      "reference": "PSCPP - Miguens Vol. 1 - Capítulo 1 (Lote 2)",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798704427766_bpk4l",
+      "areaId": "area-3",
+      "subjectId": "subj_1798676731101_y6g5a",
+      "chapterId": "chap_1798676731101_1lsfj",
+      "type": "ce",
+      "stem": "Analise as assertivas a seguir sobre a forma da Terra e as principais linhas, pontos e planos do globo terrestre (Seções 1.4 e 1.5 do Capítulo 1) e assinale a sequência correta de Certa (C) ou Errada (E):\\nI. O geoide é uma superfície equipotencial coincidente com o nível médio dos mares prolongado através dos continentes, possuindo representação matemática exata.\\nII. O Polo Norte terrestre situa-se na direção da Estrela Polar ($\\alpha$ Ursa Minoris).\\nIII. O Círculo Máximo resulta da interseção com a superfície terrestre de um plano que contém o centro da Terra.\\nIV. O Trópico de Câncer corresponde ao paralelo de $23{,}5^{\\circ}$ de Latitude Sul, e o Círculo Polar Antártico ao paralelo de $66{,}5^{\\circ}$ de Latitude Sul.\\nV. O Equador divide a Terra em Hemisfério Norte e Hemisfério Sul, enquanto os paralelos são círculos menores paralelos ao Equador.",
+      "options": {
+        "A": "C - C - E - E - C",
+        "B": "E - C - E - C - C",
+        "C": "E - E - C - E - C",
+        "D": "E - C - C - E - C",
+        "E": "C - E - C - E - C"
+      },
+      "answer": "D",
+      "comment": "Correta: D (E - C - C - E - C). I é Errada, pois dada a heterogeneidade da crosta terrestre, o geoide ainda é uma superfície irregular sem representação matemática (Item 1.4). II é Certa (Item 1.5). III é Certa (Item 1.5). IV é Errada, pois o Trópico de Câncer é o paralelo de $23{,}5^{\\circ}$ de Latitude Norte, sendo $23{,}5^{\\circ}$ de Latitude Sul o Trópico de Capricórnio (Item 1.5). V é Certa (Item 1.5).",
+      "reference": "PSCPP - Miguens Vol. 1 - Capítulo 1 (Lote 2)",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798704427766_sqm8e",
+      "areaId": "area-3",
+      "subjectId": "subj_1798676731101_y6g5a",
+      "chapterId": "chap_1798676731101_1lsfj",
+      "type": "correta",
+      "stem": "A respeito do sistema de coordenadas geográficas e das linhas na superfície terrestre (Seções 1.6 e 1.7 do Capítulo 1), assinale a alternativa CORRETA.",
+      "options": {
+        "A": "A diferença de latitude soma latitudes situadas no mesmo hemisfério.",
+        "B": "A loxodromia corta todos os meridianos segundo um ângulo constante.",
+        "C": "A longitude varia de zero até noventa graus em Greenwich.",
+        "D": "A ortodromia sempre acompanha um ângulo constante com os meridianos.",
+        "E": "A diferença de longitude mede-se sobre o meridiano do lugar."
+      },
+      "answer": "B",
+      "comment": "Correta: B (Item 1.7.2), pois a loxodromia (ou linha de rumo) é a linha que intercepta os vários meridianos segundo um ângulo constante. Incorretas: A - para obter a diferença de latitude ($\\Delta\\varphi$), subtraem-se os valores quando as latitudes são de mesmo nome (mesmo hemisfério) e somam-se quando são de nomes contrários (Item 1.6); C - a longitude conta-se de $0^{\\circ}$ a $180^{\\circ}$ para Leste ou Oeste a partir de Greenwich (Item 1.6); D - a ortodromia forma ângulos variáveis com os sucessivos meridianos (Item 1.7.2 e 2.4.1); E - a diferença de longitude ($\\Delta\\lambda$) é o arco do Equador compreendido entre os meridianos que passam pelos dois lugares (Item 1.6).",
+      "reference": "PSCPP - Miguens Vol. 1 - Capítulo 1 (Lote 2)",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798704427766_bpqax",
+      "areaId": "area-3",
+      "subjectId": "subj_1798676731101_y6g5a",
+      "chapterId": "chap_1798676731101_1lsfj",
+      "type": "incorreta",
+      "stem": "Com relação às direções no mar, rumos e marcações definidos na Seção 1.8 do Capítulo 1, assinale a alternativa INCORRETA.",
+      "options": {
+        "A": "As direções laterais ou inter-cardeais compreendem NE, SE, NW e SW.",
+        "B": "Os rumos práticos orientam-se por referências visuais existentes em terra.",
+        "C": "A marcação relativa mede-se no sentido horário a partir da proa.",
+        "D": "O rumo no fundo combina o rumo superficial e a corrente.",
+        "E": "A marcação polar varia até trezentos e sessenta graus horários."
+      },
+      "answer": "E",
+      "comment": "Incorreta (gabarito): E (Item 1.8), pois a Marcação Polar (Mp) é medida a partir da proa para Boreste (BE) ou para Bombordo (BB) apenas de $000^{\\circ}$ a $180^{\\circ}$, recebendo sempre a designação BE ou BB; quem varia de $000^{\\circ}$ a $360^{\\circ}$ no sentido horário a partir da proa é a Marcação Relativa (Mr). Corretas: A (Figura 1.10); B (Item 1.8); C (Item 1.8); D (Item 1.8).",
+      "reference": "PSCPP - Miguens Vol. 1 - Capítulo 1 (Lote 2)",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798704427766_8m1gb",
+      "areaId": "area-3",
+      "subjectId": "subj_1798676731101_y6g5a",
+      "chapterId": "chap_1798676731101_1lsfj",
+      "type": "ce",
+      "stem": "Analise as assertivas a seguir sobre velocidade no mar e outras unidades de medida utilizadas em navegação (Seções 1.9 e 1.10 do Capítulo 1) e assinale a sequência correta de Certa (C) ou Errada (E):\\nI. A Velocidade de Avanço (SOA) indica a velocidade pretendida ao longo da derrota planejada, servindo de base para calcular ETD e ETA.\\nII. A Velocidade no Fundo (vel fd) designa a velocidade do navio apenas em relação à superfície da água, desconsiderando a corrente.\\nIII. De modo aproximado, costuma-se considerar em navegação que 1 milha náutica equivale a 2.000 jardas.\\nIV. Uma amarra (cable) corresponde a 100 braças, ou 200 jardas, equivalendo a 183 metros.\\nV. Nas medidas de profundidade, 1 braça equivale a 2 jardas, ou 6 pés, correspondendo a 1,83 metro.",
+      "options": {
+        "A": "C - C - E - C - C",
+        "B": "E - E - C - C - C",
+        "C": "C - E - C - C - C",
+        "D": "C - E - C - E - C",
+        "E": "C - E - E - C - C"
+      },
+      "answer": "C",
+      "comment": "Correta: C (C - E - C - C - C). I é Certa (Item 1.9). II é Errada, pois a Velocidade no Fundo (vel fd) designa a velocidade ao longo da derrota realmente seguida, em relação ao fundo do mar (Item 1.9). III é Certa (Item 1.10). IV é Certa (Item 1.10). V é Certa (Item 1.10).",
+      "reference": "PSCPP - Miguens Vol. 1 - Capítulo 1 (Lote 2)",
+      "image": "",
+      "selected": null,
+      "eliminated": []
     }
   ],
   "summaries": [
@@ -2349,6 +2620,14 @@
       "chapterId": "chap-an-1",
       "title": "Resumo - Arte Naval - Cap.1",
       "url": "https://drive.google.com/file/d/19bhoJKvs-_o50m49CmIVOhAorD9mPphh/view?usp=sharing",
+      "tag": ""
+    },
+    {
+      "id": "sum_1798674713252_rf8k7",
+      "subjectId": "subj_1798538130172_wxw0j",
+      "chapterId": "chap_1798538130172_w77v2",
+      "title": "Forces Affecting the Ship - Português",
+      "url": "https://drive.google.com/file/d/1JTLu874I0GLWlaIF3z7fG9nLCGHuOmEB/view?usp=sharing",
       "tag": ""
     }
   ]
