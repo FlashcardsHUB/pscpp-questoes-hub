@@ -4,7 +4,8 @@
     "area-3",
     "area-4",
     "area-6",
-    "area-2"
+    "area-2",
+    "area-1"
   ],
   "expandedSubjects": [
     "subj-an-1",
@@ -2839,6 +2840,14 @@
       "chapterId": "chap-an-2",
       "title": "Aula - Cap. 2 - Seção C e D",
       "url": "https://notebooklm.link.google/UvxZbqYu61tk",
+      "tag": "Site"
+    },
+    {
+      "id": "sum_1798734597288_ud6qg",
+      "subjectId": "subj_1798538130172_wxw0j",
+      "chapterId": "chap_1798538130172_w77v2",
+      "title": "Aula - Forces Affecting the Ship",
+      "url": "https://notebooklm.link.google/LvcwtdU5avFF",
       "tag": "Site"
     }
   ],
