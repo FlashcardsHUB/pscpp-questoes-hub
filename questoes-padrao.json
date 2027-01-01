@@ -95,7 +95,7 @@
       "comment": "Resposta incorreta: a alternativa certa é (c).\nA opção C inverte o sentido da comparação: o texto diz \"The actual speed of the ship through the water is LESS than the ideal speed (pitch x rpm)\" — menor, não maior, e justamente porque a pá precisa estar inclinada em relação ao escoamento para gerar força; a diferença é o recuo. As demais são literais: \"The objective in designing a propeller is to produce the maximum thrust along the line of the shaft from a given rotational force or torque applied to the shaft itself\"; \"The cross-section of the blade is shaped to provide the greatest lift and the required strength, but at the same time to reduce separation and cavitation to a minimum\"; \"A fixed blade propeller is designed for optimum performance at one particular speed of the ship, usually the maximum speed, but it can be depended upon to operate efficiently at all normal speeds\"; e \"the speed varies nearly linearly with shaft rpm. This relation holds true until a speed is reached where separation and cavitation become pronounced\".",
       "reference": "Crenshaw, Naval Shiphandling — Cap. \"Forces affecting the ship\", seção \"The propeller\" (objetivo do projeto do hélice, velocidade ideal x velocidade real)",
       "image": "",
-      "selected": "C",
+      "selected": null,
       "eliminated": [],
       "history": {
         "correct": 1,
@@ -121,7 +121,7 @@
       "comment": "Resposta incorreta: a alternativa certa é (d).\nAo dar atrás com o navio parado, a força do próprio hélice sobre a popa é para bombordo e a descarga da hélice (metade superior batendo no boreste da popa, metade inferior sob a quilha) também leva a popa a bombordo; ambos os efeitos somam-se, dando a 'strong tendency to back to port'. (a) inverte o bordo; (c) descreve o efeito de partida ADIANTE (stern to starboard), não o de dar atrás.",
       "reference": "CRENSHAW, Naval Shiphandling, cap. 2 (Forces Affecting the Ship) — seção 'Backing'",
       "image": "",
-      "selected": "D",
+      "selected": null,
       "eliminated": [],
       "history": {
         "correct": 1,
@@ -1408,12 +1408,13 @@
       "comment": "Correta: B (Art. 9.2a), pois as bigotas trabalham sempre aos pares, com três olhos por onde gurnem os colhedores para dar tensão aos ovéns das enxárcias, brandais e estais. Incorretas: A - o poleame surdo não possui roldanas, não reduzindo o esforço (Art. 9.1 e 9.2); C - a sapata tem um só olho bastante largo com caneluras (Art. 9.2b); D - o caçoilo cilíndrico tem goivado em seu contorno, rebaixo e furos longitudinais que guiam os cabos (Art. 9.2c); E - quem direciona cabos fixos é o poleame surdo, enquanto o de laborar reduz o esforço nos cabos de laborar (Art. 9.1).",
       "reference": "PSCPP - Arte Naval Vol. 2 - Capítulo 9",
       "image": "",
-      "selected": "E",
+      "selected": null,
       "eliminated": [],
       "history": {
         "correct": 0,
         "wrong": 1
-      }
+      },
+      "lastResult": "wrong"
     },
     {
       "id": "q_1798460783215_cc4ms",
@@ -1433,12 +1434,13 @@
       "comment": "Incorreta (gabarito): D, pois a polé é uma patesca aberta (sem charneira para fechar a caixa), ainda empregada em veleiros e para suspender toldos, e não uma patesca fechada para grandes pesos (Art. 9.3d). Corretas: A (Art. 9.3a); B (Art. 9.3b); C (Art. 9.3c); E (Art. 9.3e).",
       "reference": "PSCPP - Arte Naval Vol. 2 - Capítulo 9",
       "image": "",
-      "selected": "C",
+      "selected": null,
       "eliminated": [],
       "history": {
         "correct": 0,
         "wrong": 1
-      }
+      },
+      "lastResult": "wrong"
     },
     {
       "id": "q_1798460783215_kyopj",
@@ -1458,16 +1460,13 @@
       "comment": "Correta: A (C - E - C - C - E). I é Certa (Art. 9.5.1b). II é Errada, pois não se deve usar óleo de lubrificação comum nas roldanas de bucha autolubrificada (Art. 9.5.1c). III é Certa (Art. 9.7). IV é Certa (Art. 9.11). V é Errada, pois um cabo de maior bitola pode ser coçado pelas arestas da caixa e fazer curva muito pronunciada na roldana (Art. 9.12).",
       "reference": "PSCPP - Arte Naval Vol. 2 - Capítulo 9",
       "image": "",
-      "selected": "D",
-      "eliminated": [
-        "B",
-        "C",
-        "A"
-      ],
+      "selected": null,
+      "eliminated": [],
       "history": {
         "correct": 0,
         "wrong": 1
-      }
+      },
+      "lastResult": "wrong"
     },
     {
       "id": "q_1798460783215_8c8yr",
@@ -1487,12 +1486,13 @@
       "comment": "Correta: E (Art. 9.14e), pois a estralheira dobrada é formada por um par de cadernais de três gornes. Incorretas: A - o teque é formado por um par de moitões (Art. 9.14a); B - a talha singela é constituída por um cadernal de dois gornes e um moitão (Art. 9.14b); C - a estralheira singela tem multiplicação teórica de 5 ou 6 vezes (Art. 9.14d); D - a talha dobrada é formada por um par de cadernais de dois gornes (Art. 9.14c).",
       "reference": "PSCPP - Arte Naval Vol. 2 - Capítulo 9",
       "image": "",
-      "selected": "B",
+      "selected": null,
       "eliminated": [],
       "history": {
         "correct": 0,
         "wrong": 1
-      }
+      },
+      "lastResult": "wrong"
     },
     {
       "id": "q_1798460783215_q4d0w",
@@ -1512,12 +1512,13 @@
       "comment": "Incorreta (gabarito): C, pois para um cabo usado e seco as resistências passivas são avaliadas em 8% por roldana, podendo chegar a 20% apenas em cabo novo de grande bitola sob esforço relativamente fraco (Art. 9.16). Corretas: A (Art. 9.15a); B e D (Art. 9.15); E (Art. 9.16).",
       "reference": "PSCPP - Arte Naval Vol. 2 - Capítulo 9",
       "image": "",
-      "selected": "C",
+      "selected": null,
       "eliminated": [],
       "history": {
         "correct": 1,
         "wrong": 0
-      }
+      },
+      "lastResult": "correct"
     },
     {
       "id": "q_1798460783215_uposk",
@@ -1537,12 +1538,13 @@
       "comment": "Correta: B (C - E - C - C - E). I é Certa (Art. 9.18). II é Errada, pois na estralheira dobrada começa-se pelo gorne central do cadernal A, e se o tirador gurnir em gorne lateral pode virar ou quebrar a caixa (Art. 9.19). III é Certa (Art. 9.19). IV é Certa (Art. 9.19). V é Errada, pois a carga de trabalho do aparelho baseia-se na carga de trabalho do cabo nele empregado (Art. 9.20).",
       "reference": "PSCPP - Arte Naval Vol. 2 - Capítulo 9",
       "image": "",
-      "selected": "A",
+      "selected": null,
       "eliminated": [],
       "history": {
         "correct": 0,
         "wrong": 1
-      }
+      },
+      "lastResult": "wrong"
     },
     {
       "id": "q_1798460783215_24ldo",
@@ -1562,12 +1564,13 @@
       "comment": "Correta: D (Art. 9.23.3 e 9.27), pois a talha de engrenagens (epicíclica) é içada ou arriada mais rapidamente que as demais. Incorretas: A - talhas mecânicas são pesadas, lentas e têm pequeno curso do gato (Art. 9.23c); B - a talha diferencial usa duas roldanas superiores de raios diferentes e uma inferior com corrente sem fim (Art. 9.23.1); C - a talha de parafuso sem fim é mais leve que a de engrenagens e trabalha bem em qualquer posição, mas a mais rápida é a de engrenagens (Art. 9.27); E - todas as talhas patentes mantêm os pesos suspensos ao cessar o esforço no tirador (Art. 9.23b e 9.23.1).",
       "reference": "PSCPP - Arte Naval Vol. 2 - Capítulo 9",
       "image": "",
-      "selected": "D",
+      "selected": null,
       "eliminated": [],
       "history": {
         "correct": 1,
         "wrong": 0
-      }
+      },
+      "lastResult": "correct"
     },
     {
       "id": "q_1798460783215_js1sa",
@@ -1587,12 +1590,13 @@
       "comment": "Incorreta (gabarito): A, pois os sapatilhos redondos são empregados para os cabos de fibra, enquanto os sapatilhos de bico destinam-se aos cabos de aço (Art. 9.26). Corretas: B (Art. 9.26); C e D (Art. 9.27); E (Art. 9.25).",
       "reference": "PSCPP - Arte Naval Vol. 2 - Capítulo 9",
       "image": "",
-      "selected": "E",
+      "selected": null,
       "eliminated": [],
       "history": {
         "correct": 0,
         "wrong": 1
-      }
+      },
+      "lastResult": "wrong"
     },
     {
       "id": "q_1798460783215_wtgno",
@@ -1612,12 +1616,13 @@
       "comment": "Correta: E (C - E - E - C - C). I é Certa (Art. 9.28). II é Errada, pois o cavirão de rosca só deve ser empregado no aparelho fixo, devendo ser usado com reserva onde haja esforços repetidos ou alternados (Art. 9.28c). III é Errada, pois as manilhas curvas são as mais empregadas no aparelho do navio (Art. 9.28). IV é Certa (Art. 9.29). V é Certa (Art. 9.29).",
       "reference": "PSCPP - Arte Naval Vol. 2 - Capítulo 9",
       "image": "",
-      "selected": "B",
+      "selected": null,
       "eliminated": [],
       "history": {
         "correct": 0,
         "wrong": 1
-      }
+      },
+      "lastResult": "wrong"
     },
     {
       "id": "q_1798460783215_7i3j7",
@@ -1637,12 +1642,13 @@
       "comment": "Correta: C (Art. 9.30), pois o terminal fixado por zinco fundido conserva 100% da carga de ruptura do próprio cabo de aço. Incorretas: A - não se podem dar nós em cabos de aço, pois as dobras acentuadas rompem os fios (Art. 9.30); B - a prensa de três parafusos conserva 75% (Art. 9.30); D - a mão com sapatilho feita com grampos conserva 85% (Art. 9.30); E - a mão com sapatilho feita com 4 ou 5 costuras conserva 90% (Art. 9.30).",
       "reference": "PSCPP - Arte Naval Vol. 2 - Capítulo 9",
       "image": "",
-      "selected": "A",
+      "selected": null,
       "eliminated": [],
       "history": {
         "correct": 0,
         "wrong": 1
-      }
+      },
+      "lastResult": "wrong"
     },
     {
       "id": "q_1798500000608_cpbid",
@@ -2082,10 +2088,8 @@
       "comment": "Correct: C, because dynamic pressure is given by $P = \\frac{pV^{2}}{2g}$ and air velocity must be roughly 30 times water velocity to produce the same dynamic pressure (30 knots of wind equals 1 knot of current). Incorrect: A - wind and current are not controllable, whereas propellers, rudders, mooring lines, and ground tackle are controllable from the ship; B - salt water ($64.4~lbs/ft^{3}$) is 855 times denser than standard moist air ($0.0752~lbs/ft^{3}$), not eighty times; D - a rudder directly astern of a propeller obtains a large force from the screw current even before the ship moves appreciably; E - bilge keels ('rolling chocks') are curved fins conforming to flowlines on the bilge, whereas normal keels and skegs align with the centerline.",
       "reference": "PSCPP - Naval Shiphandling - Chapter 2",
       "image": "",
-      "selected": "C",
-      "eliminated": [
-        "A"
-      ],
+      "selected": null,
+      "eliminated": [],
       "history": {
         "correct": 1,
         "wrong": 0
@@ -2110,7 +2114,7 @@
       "comment": "Incorreta (gabarito): E, pois um navio de um só hélice de passo direito (righthand screw) dando atrás possui forte tendência de deslocar a popa para bombordo (back to port), e não para boreste. Corretas: A - a seção da pá fica invertida a ré, exigindo mais potência para a mesma rotação; B - o frictional wake parte de espessura zero na proa e cresce até a popa; C - a maioria dos navios de um só hélice tende a guinar para a esquerda (bombordo) quando avante; D - na instalação convencional de dois hélices, eles giram em sentidos opostos com as pontas das pás movendo-se para fora (outboard) na metade superior ao dar avante.",
       "reference": "PSCPP - Naval Shiphandling - Chapter 2",
       "image": "",
-      "selected": "A",
+      "selected": null,
       "eliminated": [],
       "history": {
         "correct": 0,
@@ -2136,10 +2140,8 @@
       "comment": "Correct: B (T - F - T - T - F). I is True: at critical speed (speed-length ratio about 1.2), the bow rises and the stern sinks into the bow wave hollow as the ship squats. II is False: shallow-water waves have longer wavelengths at a given speed, so severe reinforcements and squatting occur at lower speeds in shallow water than in deep water. III is True: maximum resistance to motion ahead may occur with relative wind on one bow rather than dead ahead. IV is True: since propellers and rudders act at the stern, turning into a beam wind requires moving the stern downwind faster than the wind pushes the bow downwind. V is False: stationary objects must be treated as moving at the speed of the current in the opposite direction, not the same direction.",
       "reference": "PSCPP - Naval Shiphandling - Chapter 2",
       "image": "",
-      "selected": "B",
-      "eliminated": [
-        "C"
-      ],
+      "selected": null,
+      "eliminated": [],
       "history": {
         "correct": 1,
         "wrong": 0
@@ -2164,7 +2166,7 @@
       "comment": "Incorrect (answer key): D, because the actual speed of the ship through the water is always less than the ideal speed ($pitch \\times rpm$), since the propeller blade must be inclined to the relative water flow to exert force and drive the ship. Correct: A - separation occurs on the back side of a blade when water is moved away so quickly that pressure differences cannot accelerate water in fast enough; B - cavitation occurs when high velocity drops stream pressure to the vaporization point of water, forming vapor bubbles similar to boiling; C - the lateral force produced by a rudder is proportional to its area, dynamic pressure, and angle of attack; E - maximum disturbance of parallel flow through the propeller occurs when the ship moves in one direction while the propellers turn at maximum power in the opposite direction.",
       "reference": "PSCPP - Naval Shiphandling - Chapter 2 (Batch 2)",
       "image": "",
-      "selected": "C",
+      "selected": null,
       "eliminated": [],
       "history": {
         "correct": 0,
@@ -2190,11 +2192,8 @@
       "comment": "Correta: B (C - C - E - C - E). I é Certa: o movimento ascendente da água sob a popa aumenta a velocidade relativa e o ângulo de ataque na pá que desce a boreste, gerando um torque que tende a guinar o navio para a esquerda (bombordo). II é Certa: no projeto de dois hélices, o efeito oposto da esteira acompanhante é diminuído, tornando a força lateral alinhada ao sentido de rotação de cada hélice. III é Errada: a espessura da camada limite varia de poucas moléculas na proa até vários pés próximo à popa. IV é Certa: como os apêndices ficam bem abaixo da superfície e são carenados, geram pouca resistência de onda ou turbilhonamento, predominando a resistência de atrito proporcional à superfície molhada e ao quadrado da velocidade do fluxo. V é Errada: o manobrista observa as bandeiras e o aparelho (bunting and rigging) para determinar o vento relativo, e observa a superfície da água para determinar o vento verdadeiro e a corrente.",
       "reference": "PSCPP - Naval Shiphandling - Chapter 2 (Batch 2)",
       "image": "",
-      "selected": "C",
-      "eliminated": [
-        "D",
-        "E"
-      ],
+      "selected": null,
+      "eliminated": [],
       "history": {
         "correct": 0,
         "wrong": 1
@@ -2219,7 +2218,7 @@
       "comment": "Correct: D, because Bernoulli's Theorem states that at any given depth in an open body of water like the sea, the sum of static pressure and dynamic pressure is always constant. Incorrect: A - static pressure does not cause motion because it is equal everywhere at any given depth level; B - dynamic pressure ($P = \\frac{pV^{2}}{2g}$) increases with the square of the flow velocity, not linearly; C - mooring lines are controllable from the ship, whereas wind and current are uncontrollable; E - 30 knots of wind is equivalent to 1 knot of current, not the reverse.",
       "reference": "PSCPP - Naval Shiphandling - Chapter 2 (Batch 3)",
       "image": "",
-      "selected": "C",
+      "selected": null,
       "eliminated": [],
       "history": {
         "correct": 0,
@@ -2245,7 +2244,7 @@
       "comment": "Incorreta (gabarito): A, pois quando o leme é montado diretamente a ré de um hélice, pode-se obter uma grande força no leme a partir da corrente de descarga (screw current) ao girar o hélice avante, mesmo antes de o navio começar a se mover apreciavelmente. Corretas: B - a sustentação (lift) é a componente perpendicular ao fluxo livre relativo; C - o arrasto (drag) é a componente paralela ao fluxo livre relativo; D - quilhas normais e pés-de-rodilha (skegs) são alinhados ao plano diametral (centerline); E - o próprio casco atua como hidrofólio e sente um momento de giro que tende a alinhá-lo novamente ao fluxo da água.",
       "reference": "PSCPP - Naval Shiphandling - Chapter 2 (Batch 3)",
       "image": "",
-      "selected": "D",
+      "selected": null,
       "eliminated": [],
       "history": {
         "correct": 0,
@@ -2271,7 +2270,7 @@
       "comment": "Correct: C (T - F - F - T - T). I is True: a fixed blade propeller is designed for optimum performance at one particular speed, usually the maximum speed. II is False: a seemingly unimportant nick or dent in a single blade significantly alters the balance of radial forces and causes severe vibration or pounding. III is False: the propeller and shaft are well supported for axial thrust, whereas external shafting and struts are poorly designed to withstand large radial forces. IV is True: the propeller imparts a tangential rotational motion as well as backward motion, producing a spiral discharge. V is True: with multiple symmetrical blades around the axis, all radial force components cancel out.",
       "reference": "PSCPP - Naval Shiphandling - Chapter 2 (Batch 3)",
       "image": "",
-      "selected": "B",
+      "selected": null,
       "eliminated": [],
       "history": {
         "correct": 0,
@@ -2297,7 +2296,7 @@
       "comment": "Correta: E, pois apenas o efeito de submersão rasa (shallow submergence effect) independe da esteira, ocorrendo inclusive com o navio parado ao aspirar ar da superfície ('churning'). Incorretas: A - um hélice isolado e profundamente submerso não sofre força lateral apreciável; B - o efeito líquido da descarga helicoidal sobre o leme tende a guinar o navio para bombordo (esquerda); C - com o navio parado iniciando o movimento avante, o movimento do casco é desprezível e a esteira também é desprezível; D - nos navios de dois hélices, a força lateral de um hélice direito girando avante é nitidamente para boreste.",
       "reference": "PSCPP - Naval Shiphandling - Chapter 2 (Batch 3)",
       "image": "",
-      "selected": "E",
+      "selected": null,
       "eliminated": [],
       "history": {
         "correct": 1,
@@ -2386,7 +2385,7 @@
       "comment": "Correta: B (Item 1.3a), pois a navegação em águas restritas é utilizada quando se navega à distância da costa ou do perigo mais próximo menor que 3 milhas, exigindo maior precisão. Incorretas: A - o plano de viagem deve estar disponível no Passadiço durante toda a derrota para acesso imediato dos Oficiais de Quarto (Item 1.2.4); C e E - quaisquer alterações feitas no plano devem ser formalmente registradas e amplamente disseminadas (Item 1.2.4); D - o monitoramento acompanha continuamente a execução durante toda a viagem (Item 1.2.4).",
       "reference": "PSCPP - Miguens Vol. 1 - Capítulo 1",
       "image": "",
-      "selected": "B",
+      "selected": null,
       "eliminated": [],
       "history": {
         "correct": 1,
@@ -2412,7 +2411,7 @@
       "comment": "Incorreta (gabarito): D (Item 1.5), pois os paralelos são círculos menores (não círculos máximos) paralelos ao Equador, e materializam a direção E-W (Leste-Oeste), enquanto a direção N-S é marcada pelos meridianos. Corretas: A - o Equador resulta da interseção do plano equatorial, perpendicular ao eixo de rotação da Terra (Item 1.5); B - meridianos são círculos máximos contendo os polos (Item 1.5); C - a Latitude conta-se de $0^{\\circ}$ a $90^{\\circ}$ para Norte ou Sul do Equador (Item 1.6); E - a Longitude conta-se de $0^{\\circ}$ a $180^{\\circ}$ para Leste ou Oeste a partir do Meridiano de Greenwich, o Primeiro Meridiano (Item 1.6).",
       "reference": "PSCPP - Miguens Vol. 1 - Capítulo 1",
       "image": "",
-      "selected": "D",
+      "selected": null,
       "eliminated": [],
       "history": {
         "correct": 1,
@@ -2438,11 +2437,8 @@
       "comment": "Correta: A (C - E - C - C - E). I é Certa (Item 1.7.1). II é Errada, pois nas cartas de Mercator as distâncias devem ser medidas sempre na escala das Latitudes, onde 1 minuto de Latitude equivale a 1 milha (Item 1.7.1). III é Certa (Item 1.7.2). IV é Certa (Item 1.7.2 e 2.4.1). V é Errada, pois a menor distância entre dois pontos na superfície da Terra é a ortodromia (arco de círculo máximo), e não a loxodromia (Item 1.7.2).",
       "reference": "PSCPP - Miguens Vol. 1 - Capítulo 1",
       "image": "",
-      "selected": "A",
-      "eliminated": [
-        "C",
-        "B"
-      ],
+      "selected": null,
+      "eliminated": [],
       "history": {
         "correct": 1,
         "wrong": 0
@@ -2467,7 +2463,7 @@
       "comment": "Correta: E (Item 1.10), pois o ponto (point) equivale à trigésima segunda parte do círculo, correspondendo a $11{,}25^{\\circ}$. Incorretas: A - rumos e marcações devem ser sempre escritos com três algarismos na parte inteira (Item 1.8); B - a precisão adotada para rumos e marcações é de $0{,}5^{\\circ}$ (Item 1.8); C - o nó corresponde à velocidade de 1 milha náutica por hora (Item 1.9); D - uma amarra (cable) equivale a 100 braças, 200 jardas ou 183 metros (Item 1.10).",
       "reference": "PSCPP - Miguens Vol. 1 - Capítulo 1",
       "image": "",
-      "selected": "E",
+      "selected": null,
       "eliminated": [],
       "history": {
         "correct": 1,
@@ -2493,7 +2489,7 @@
       "comment": "Correta: C (Item 1.2.2), pois o plano de viagem e seus detalhes devem ser aprovados pelo Comandante do navio antes do início da viagem. Incorretas: A - na avaliação inicial (Item 1.2.1a) deve-se considerar o calado permitido nos canais de acesso e nos portos; B - o briefing é realizado pelo Comandante ou pelo Encarregado de Navegação a todos os membros da tripulação envolvidos (Item 1.2.2); D - a viagem é executada assim que ETD e ETA possam ser determinados com razoável precisão (Item 1.2.3); E - a necessidade de planejamento da viagem aplica-se a todos os tipos de navios e embarcações (Item 1.2).",
       "reference": "PSCPP - Miguens Vol. 1 - Capítulo 1 (Lote 2)",
       "image": "",
-      "selected": "C",
+      "selected": null,
       "eliminated": [],
       "history": {
         "correct": 1,
@@ -2519,7 +2515,7 @@
       "comment": "Incorreta (gabarito): A (Item 1.3, Figura 1.1), pois na navegação oceânica a frequência mínima de determinação das posições é de 3 vezes ao dia, enquanto o intervalo de 10 a 30 minutos refere-se à navegação costeira. Corretas: B - a navegação costeira ocorre entre 3 e 50 milhas náuticas da costa ou em águas até 200 metros de profundidade, o que ocorrer primeiro (Item 1.3b); C - na navegação em águas restritas a precisão requerida para as posições é menor que 100 jardas (Figura 1.1); D - a navegação eletrônica determina a posição por equipamentos como radar ou satélite GNSS (Item 1.3); E - a navegação estimada prevê a posição futura a partir de uma posição conhecida usando rumo, velocidade na superfície, tempo e corrente conhecida (Item 1.3).",
       "reference": "PSCPP - Miguens Vol. 1 - Capítulo 1 (Lote 2)",
       "image": "",
-      "selected": "A",
+      "selected": null,
       "eliminated": [],
       "history": {
         "correct": 1,
@@ -2545,11 +2541,8 @@
       "comment": "Correta: D (E - C - C - E - C). I é Errada, pois dada a heterogeneidade da crosta terrestre, o geoide ainda é uma superfície irregular sem representação matemática (Item 1.4). II é Certa (Item 1.5). III é Certa (Item 1.5). IV é Errada, pois o Trópico de Câncer é o paralelo de $23{,}5^{\\circ}$ de Latitude Norte, sendo $23{,}5^{\\circ}$ de Latitude Sul o Trópico de Capricórnio (Item 1.5). V é Certa (Item 1.5).",
       "reference": "PSCPP - Miguens Vol. 1 - Capítulo 1 (Lote 2)",
       "image": "",
-      "selected": "D",
-      "eliminated": [
-        "E",
-        "A"
-      ],
+      "selected": null,
+      "eliminated": [],
       "history": {
         "correct": 1,
         "wrong": 0
@@ -2574,7 +2567,7 @@
       "comment": "Correta: B (Item 1.7.2), pois a loxodromia (ou linha de rumo) é a linha que intercepta os vários meridianos segundo um ângulo constante. Incorretas: A - para obter a diferença de latitude ($\\Delta\\varphi$), subtraem-se os valores quando as latitudes são de mesmo nome (mesmo hemisfério) e somam-se quando são de nomes contrários (Item 1.6); C - a longitude conta-se de $0^{\\circ}$ a $180^{\\circ}$ para Leste ou Oeste a partir de Greenwich (Item 1.6); D - a ortodromia forma ângulos variáveis com os sucessivos meridianos (Item 1.7.2 e 2.4.1); E - a diferença de longitude ($\\Delta\\lambda$) é o arco do Equador compreendido entre os meridianos que passam pelos dois lugares (Item 1.6).",
       "reference": "PSCPP - Miguens Vol. 1 - Capítulo 1 (Lote 2)",
       "image": "",
-      "selected": "A",
+      "selected": null,
       "eliminated": [],
       "history": {
         "correct": 0,
@@ -2600,7 +2593,7 @@
       "comment": "Incorreta (gabarito): E (Item 1.8), pois a Marcação Polar (Mp) é medida a partir da proa para Boreste (BE) ou para Bombordo (BB) apenas de $000^{\\circ}$ a $180^{\\circ}$, recebendo sempre a designação BE ou BB; quem varia de $000^{\\circ}$ a $360^{\\circ}$ no sentido horário a partir da proa é a Marcação Relativa (Mr). Corretas: A (Figura 1.10); B (Item 1.8); C (Item 1.8); D (Item 1.8).",
       "reference": "PSCPP - Miguens Vol. 1 - Capítulo 1 (Lote 2)",
       "image": "",
-      "selected": "E",
+      "selected": null,
       "eliminated": [],
       "history": {
         "correct": 1,
@@ -2626,11 +2619,8 @@
       "comment": "Correta: C (C - E - C - C - C). I é Certa (Item 1.9). II é Errada, pois a Velocidade no Fundo (vel fd) designa a velocidade ao longo da derrota realmente seguida, em relação ao fundo do mar (Item 1.9). III é Certa (Item 1.10). IV é Certa (Item 1.10). V é Certa (Item 1.10).",
       "reference": "PSCPP - Miguens Vol. 1 - Capítulo 1 (Lote 2)",
       "image": "",
-      "selected": "E",
-      "eliminated": [
-        "B",
-        "A"
-      ],
+      "selected": null,
+      "eliminated": [],
       "history": {
         "correct": 0,
         "wrong": 1
@@ -2655,7 +2645,7 @@
       "comment": "Correta: C (Item 2.3), pois as projeções equidistantes não apresentam deformações lineares, mantendo os comprimentos em escala uniforme segundo determinada direção (meridianos, paralelos ou círculos máximos pelo ponto de tangência). Incorretas: A - projeções equivalentes não deformam as áreas, mas não conservam os ângulos; B - projeções conformes não deformam ângulos e pequenas áreas, porém a escala varia e grandes áreas sofrem distorção; D - projeções afiláticas não conservam comprimentos, áreas nem ângulos; E - nem todas as projeções azimutais são conformes em toda a sua extensão.",
       "reference": "PSCPP - Miguens Vol. 1 - Capítulo 2 (Lote 2)",
       "image": "",
-      "selected": "A",
+      "selected": null,
       "eliminated": [],
       "history": {
         "correct": 0,
@@ -2681,7 +2671,7 @@
       "comment": "Incorreta (gabarito): A (Item 2.5.4), pois a projeção azimutal equidistante não é conforme, nem equivalente, nem perspectiva. Corretas: B - a Projeção Conforme de Lambert usa um cone secante que intercepta a Terra em dois paralelos padrões (Item 2.5.5); C - o sistema UTM é uma grade quilométrica superposta ao reticulado da Projeção Transversa de Mercator (Item 2.5.6); D - na projeção azimutal equidistante determina-se facilmente a direção para orientar uma antena de transmissão rádio (Item 2.5.4); E - a Projeção Polar Estereográfica é conforme em toda a sua extensão (Item 2.5.7).",
       "reference": "PSCPP - Miguens Vol. 1 - Capítulo 2 (Lote 2)",
       "image": "",
-      "selected": "C",
+      "selected": null,
       "eliminated": [],
       "history": {
         "correct": 0,
@@ -2751,6 +2741,216 @@
       "image": "",
       "selected": null,
       "eliminated": []
+    },
+    {
+      "id": "q_1798812310138_40tvo",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "correta",
+      "stem": "Com base na nomenclatura geral do casco apresentada na Seção A do Capítulo 1, assinale a alternativa CORRETA.",
+      "options": {
+        "A": "As obras mortas compreendem a parte totalmente submersa do casco.",
+        "B": "O bordo de bombordo situa-se à direita olhando para proa.",
+        "C": "O resbordo forma a primeira fiada junto à própria quilha.",
+        "D": "As alhetas são as partes curvas situadas junto à proa.",
+        "E": "O fundo de prato indica fundo com acentuado ângulo agudo."
+      },
+      "answer": "C",
+      "comment": "Correta: C (Art. 1.30), pois o resbordo é a primeira fiada de chapas (ou tábuas, nos navios de madeira) do forro exterior do fundo, de um e de outro lado da quilha. Incorretas: A - as obras mortas ficam acima do plano de flutuação em plena carga e estão sempre emersas, enquanto as obras vivas ficam imersas (Art. 1.11 e 1.12); B - olhando para a proa, à direita fica Boreste (BE) e à esquerda fica Bombordo (BB) (Art. 1.5); D - as alhetas são as partes curvas do costado junto à popa, enquanto junto à proa ficam as bochechas (Art. 1.19 e 1.24); E - fundo de prato designa o navio que tem fundo chato (Art. 1.14).",
+      "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 1 (Lote 3)",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798812310138_zmhw9",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "incorreta",
+      "stem": "Sobre as peças principais da estrutura dos cascos metálicos descritas na Seção B do Capítulo 1, assinale a alternativa INCORRETA.",
+      "options": {
+        "A": "As hastilhas são peças longitudinais contínuas colocadas no convés principal.",
+        "B": "O trincaniz liga os vaus entre si e às cavernas.",
+        "C": "As buçardas reforçam internamente as regiões da proa ou popa.",
+        "D": "A caverna mestra fica situada exatamente na seção mestra naval.",
+        "E": "Os pés-de-carneiro suportam vigas primárias aumentando a rigidez estrutural."
+      },
+      "answer": "A",
+      "comment": "Incorreta (gabarito): A (Art. 1.53d), pois as hastilhas são chapas colocadas verticalmente no sentido transversal no fundo do navio, em cada caverna, e não peças longitudinais no convés principal. Corretas: B (Art. 1.52d); C (Art. 1.54g); D (Art. 1.53a); E (Art. 1.54c).",
+      "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 1 (Lote 3)",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798812310138_1n1jn",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "ce",
+      "stem": "Analise as assertivas a seguir sobre a divisão do casco em conveses e superestruturas (Seção C do Capítulo 1) e assinale a sequência correta de Certa (C) ou Errada (E):\nI. O convés principal é o primeiro pavimento contínuo de proa a popa, contando de cima para baixo, descoberto em todo ou em parte.\nII. Um convés que não é contínuo de proa a popa recebe a denominação de convés parcial.\nIII. Em um navio de guerra com dois conveses protegidos por couraça, o mais elevado e mais grosso chama-se convés protegido, e o outro, convés encouraçado.\nIV. Numa superestrutura colocada geralmente a vante, o convés mais elevado é o tijupá, ficando imediatamente abaixo dele o passadiço.\nV. Qualquer passagem ligeira acima do convés principal situada junto à borda entre duas superestruturas chama-se ponte ou passarela, nunca talabardão.",
+      "options": {
+        "A": "C - E - C - C - E",
+        "B": "C - C - E - C - E",
+        "C": "E - C - E - C - E",
+        "D": "C - C - C - E - E",
+        "E": "C - E - E - C - C"
+      },
+      "answer": "B",
+      "comment": "Correta: B (C - C - E - C - E). I é Certa (Art. 1.56a). II é Certa (Art. 1.56e). III é Errada, pois o convés de chapeamento mais grosso e mais elevado chama-se convés encouraçado, e o outro é o convés protegido (Art. 1.56h). IV é Certa (Art. 1.56l). V é Errada, pois quando essa passagem fica situada junto à borda toma o nome de talabardão (Art. 1.56n).",
+      "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 1 (Lote 3)",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798812310138_3i3wu",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "correta",
+      "stem": "A respeito da subdivisão do casco, tanques e paióis tratados na Seção D do Capítulo 1, assinale a alternativa CORRETA.",
+      "options": {
+        "A": "O termo estanque no manual indica impermeabilidade somente a gases.",
+        "B": "Os tanques de colisão devem permanecer sempre cheios de combustível.",
+        "C": "O paiol do Mestre armazena exclusivamente armamentos portáteis do navio.",
+        "D": "O coferdam atua como espaço isolante entre tanques ou compartimentos.",
+        "E": "O túnel do eixo dispensa ser estanque nos navios modernos."
+      },
+      "answer": "D",
+      "comment": "Correta: D (Art. 1.63), pois o coferdam é o espaço limitado por anteparas, hastilhas ou longarinas estanques, próximas entre si, destinado a servir como isolante entre tanques e compartimentos quando exigido por regulamentos de segurança. Incorretas: A - no livro, a palavra estanque sem outra referência indica impermeabilidade à água somente (Art. 1.58); B - os compartimentos ou tanques de colisão são estanques e devem permanecer vazios (Art. 1.64); C - o paiol do Mestre armazena o poleame e o massame, enquanto o paiol de armamento portátil nos navios de guerra chama-se escoteria (Art. 1.69); E - o túnel do eixo deve ser estanque (Art. 1.65).",
+      "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 1 (Lote 3)",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798812310138_9ny96",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "incorreta",
+      "stem": "Com relação às aberturas no casco descritas na Seção E do Capítulo 1, assinale a alternativa INCORRETA.",
+      "options": {
+        "A": "As enoras são aberturas nos conveses onde enfurnam os mastros.",
+        "B": "As gateiras permitem passagem das amarras do convés ao paiol.",
+        "C": "O tubo do escovém conduz a amarra ao costado externo.",
+        "D": "Nos navios de guerra, boreste abriga o portaló de honra.",
+        "E": "As portinholas existem exclusivamente para escoar água da chuva parada."
+      },
+      "answer": "E",
+      "comment": "Incorreta (gabarito): E (Art. 1.93), pois portinholas são aberturas retangulares que existiam na borda ou costado de alguns navios antigos para tiro de torpedos, canhões de pequeno calibre ou passagem de cargas pequenas; o escoamento das águas de baldeação ou chuva cabe ao embornal (Art. 1.90). Corretas: A (Art. 1.87); B (Art. 1.88); C (Art. 1.89); D (Art. 1.92).",
+      "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 1 (Lote 3)",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798812310138_olf9l",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "ce",
+      "stem": "Analise as assertivas a seguir sobre acessórios do casco na carena e no costado (Seções F e G do Capítulo 1) e assinale a sequência correta de Certa (C) ou Errada (E):\nI. O tubo telescópico do eixo é o tubo por onde o eixo do hélice atravessa o casco do navio, contendo selos de vedação e mancais.\nII. Os zincos protetores fixados na carena ou em tanques para proteger o aço contra ação galvânica devem ser obrigatoriamente fundidos e nunca laminados.\nIII. A bolina ou quilha de balanço consiste em chapas ou estruturas colocadas na altura da curva do bojo para amortecer a amplitude dos balanços.\nIV. O verdugo é uma peça reforçada posta no costado de rebocadores ou pequenas embarcações para proteção durante manobras de atracação.\nV. O pau de surriola fica na popa para indicar hélices salientes, enquanto a verga de sécia fica a vante para amarrar embarcações no porto.",
+      "options": {
+        "A": "C - E - C - C - E",
+        "B": "C - C - E - C - E",
+        "C": "E - E - C - C - E",
+        "D": "C - E - E - C - C",
+        "E": "C - E - C - E - C"
+      },
+      "answer": "A",
+      "comment": "Correta: A (C - E - C - C - E). I é Certa (Art. 1.99). II é Errada, pois os zincos protetores devem ser laminados e nunca fundidos (Art. 1.104). III é Certa (Art. 1.103). IV é Certa (Art. 1.107). V é Errada, pois os conceitos estão invertidos: o pau de surriola fica horizontalmente AV para amarrar embarcações no porto, e a verga de sécia fica na popa para indicar a posição dos hélices que se projetam para fora (Art. 1.108 e 1.109).",
+      "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 1 (Lote 3)",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798812310138_8eyqv",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "correta",
+      "stem": "Sobre acessórios nos compartimentos e de amarração no convés (Seções I e J do Capítulo 1), assinale a alternativa CORRETA.",
+      "options": {
+        "A": "O cunho apresenta formato em cruz fixado diretamente no convés.",
+        "B": "A carlinga serve apenas para prender as espias de reboque.",
+        "C": "O olhal é um anel metálico para engatar aparelhos diversos.",
+        "D": "A escoteira guia cabos altos através de abertura curva superior.",
+        "E": "Os cabeços no convés servem exclusivamente para apoiar mastros verticais."
+      },
+      "answer": "C",
+      "comment": "Correta: C (Art. 1.142), pois o olhal é um anel de metal, podendo ter haste, aparafusado, cravado ou soldado no convés, costado ou qualquer parte do casco para engatar aparelho ou amarrar cabo. Incorretas: A - quem tem forma de cruz é a escoteira, enquanto o cunho tem forma de bigorna (Art. 1.137 e 1.138); B - a carlinga apoia o pé de um mastro (Art. 1.122); D - quem guia cabos altos com abertura curva em cima são os reclamos (Art. 1.139); E - os cabeços servem para dar volta às espias de amarração e cabos de reboque (Art. 1.136).",
+      "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 1 (Lote 3)",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798812310138_dx9hd",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "incorreta",
+      "stem": "Com relação ao aparelho de fundear, suspender e amarração no convés (Seção J do Capítulo 1), assinale a alternativa INCORRETA.",
+      "options": {
+        "A": "A amarra é uma corrente especial de elos com malhete.",
+        "B": "A abita é um cabeço duplo sem nenhuma nervura saliente.",
+        "C": "O mordente aguenta a amarra mordendo um dos seus elos.",
+        "D": "O cabrestante possui tambor vertical para alar espias ou amarras.",
+        "E": "A máquina de suspender integra o aparelho de fundear naval."
+      },
+      "answer": "B",
+      "comment": "Incorreta (gabarito): B (Art. 1.159), pois a abita é um cabeço de aço singelo (não duplo) e dispõe de nervuras salientes chamadas tetas. Corretas: A (Art. 1.153); C (Art. 1.157); D (Art. 1.155); E (Art. 1.154).",
+      "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 1 (Lote 3)",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798812310138_a0imh",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "ce",
+      "stem": "Analise as assertivas a seguir sobre aparelho de governo, mastros, bandeiras e toldos (Seção J do Capítulo 1) e assinale a sequência correta de Certa (C) ou Errada (E):\nI. O aparelho de governo inclui as portas do leme, madres, mancais, gualdropes, a máquina do leme e seus acessórios de suporte e movimentação.\nII. Nos navios de guerra com dois mastros, o mastro de ré é considerado o mastro de honra, onde se iça o pavilhão ou flâmula de comando.\nIII. Nos navios de guerra fundeados ou atracados, a Bandeira Nacional é içada no pau da bandeira colocado na popa.\nIV. O pau da bandeira de cruzeiro, também chamado pau do jeque, fica colocado na extremidade da popa junto à almeida.\nV. As sanefas são cortinas de lona ou brim amarradas no vergueiro do toldo para resguardar o convés quando o navio está no porto.",
+      "options": {
+        "A": "C - C - E - E - C",
+        "B": "C - E - C - E - C",
+        "C": "E - C - C - E - C",
+        "D": "C - C - C - E - C",
+        "E": "C - C - C - C - E"
+      },
+      "answer": "D",
+      "comment": "Correta: D (C - C - C - E - C). I é Certa (Art. 1.160). II é Certa (Art. 1.162). III é Certa (Art. 1.165). IV é Errada, pois o pau da bandeira de cruzeiro (pau do jeque) fica colocado no bico de proa (Art. 1.166). V é Certa (Art. 1.169).",
+      "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 1 (Lote 3)",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798812310138_hnat2",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "correta",
+      "stem": "Considerando as nomenclaturas diversas de conveses, aberturas e acessórios do Capítulo 1, assinale a alternativa CORRETA.",
+      "options": {
+        "A": "A tolda corresponde à parte de proa do convés principal.",
+        "B": "A faxinaria designa o compartimento destinado ao armamento portátil naval.",
+        "C": "Os bueiros ficam na borda-falsa para escoar grandes massas d'água.",
+        "D": "O bailéu era o convés mais elevado das superestruturas antigas.",
+        "E": "O toldo protege contra sol e chuva em áreas descobertas."
+      },
+      "answer": "E",
+      "comment": "Correta: E (Art. 1.168), pois o toldo é uma cobertura de lona estendida sobre partes do convés ou superestrutura sem cobertura fixa, para proteger o pessoal contra chuva ou sol. Incorretas: A - tolda é a parte da popa do convés principal, enquanto a da proa é convés a vante (Art. 1.56b); B - faxinaria é a caixa ou armário onde o pessoal do convés guarda material de limpeza e tratamento do navio (Art. 1.167); C - na borda-falsa ficam as saídas de água (Art. 1.91), enquanto bueiros são aberturas de escoamento nas hastilhas ou cavernas (Art. 1.80); D - bailéu era o primeiro convés parcial contado do fundo duplo para cima nos navios antigos (Art. 1.56j).",
+      "reference": "PSCPP - Arte Naval Vol. 1 - Capítulo 1 (Lote 3)",
+      "image": "",
+      "selected": null,
+      "eliminated": []
     }
   ],
   "summaries": [
@@ -2808,7 +3008,8 @@
       "chapterId": "chap-an-1",
       "title": "Aula - Arte Naval - Cap.1 - Seções A a C",
       "url": "https://notebooklm.link.google/OiaYXYFZC2vJ",
-      "tag": "Site"
+      "tag": "Site",
+      "studied": false
     },
     {
       "id": "sum_1798731342539_acotg",
@@ -2878,6 +3079,1383 @@
       "status": "done",
       "date": "",
       "notes": "Ponto de partida da trilha."
+    }
+  ],
+  "trailProgress": {},
+  "trailItems": [
+    {
+      "id": "t-01",
+      "phase": "Base",
+      "title": "Arte Naval — Capítulo 1",
+      "ref": "Fonseca, Nomenclatura e geometria do navio"
+    },
+    {
+      "id": "t-02",
+      "phase": "Base",
+      "title": "Arte Naval — Capítulo 2",
+      "ref": "Fonseca, Nomenclatura e geometria do navio"
+    },
+    {
+      "id": "t-03",
+      "phase": "Base",
+      "title": "Naval Shiphandling — Capítulo 2",
+      "ref": "Crenshaw, As forças que agem sobre o navio (inglês)"
+    },
+    {
+      "id": "t-04",
+      "phase": "Base",
+      "title": "Navegação (Miguens Vol. I) — Capítulo 1",
+      "ref": "O problema da navegação"
+    },
+    {
+      "id": "t-05",
+      "phase": "Base",
+      "title": "Navegação (Miguens Vol. I) — Capítulo 2",
+      "ref": "A carta náutica"
+    },
+    {
+      "id": "t-06",
+      "phase": "Base",
+      "title": "Legislação — LESTA (Lei nº 9.537/97)",
+      "ref": "Texto inteiro"
+    },
+    {
+      "id": "t-07",
+      "phase": "Base",
+      "title": "Legislação — RLESTA (Dec. nº 2.596/98)",
+      "ref": "Texto inteiro"
+    },
+    {
+      "id": "t-08",
+      "phase": "Base",
+      "title": "Legislação — Lei nº 14.813/2024",
+      "ref": "Lei da praticagem — texto inteiro"
+    },
+    {
+      "id": "t-09",
+      "phase": "Base",
+      "title": "Meteorologia (Lobo e Soares) — Capítulo 1",
+      "ref": "Pressão, ventos e nuvens de tempestade"
+    },
+    {
+      "id": "t-10",
+      "phase": "Base",
+      "title": "Meteorologia (Lobo e Soares) — Capítulo 2",
+      "ref": "Pressão, ventos e nuvens de tempestade"
+    },
+    {
+      "id": "t-11",
+      "phase": "Base",
+      "title": "Meteorologia (Lobo e Soares) — Capítulo 3",
+      "ref": "Pressão, ventos e nuvens de tempestade"
+    },
+    {
+      "id": "t-12",
+      "phase": "Base",
+      "title": "SMCP (IMO) — Introdução, Geral e Glossário",
+      "ref": "Frases padrão da IMO (inglês)"
+    },
+    {
+      "id": "t-13",
+      "phase": "Base",
+      "title": "SOLAS — Regra V/23.3.3 e Res. A.1045(27)",
+      "ref": "Embarque do prático e escada (inglês)"
+    },
+    {
+      "id": "t-14",
+      "phase": "Base",
+      "title": "Arte Naval — Capítulo 10",
+      "ref": "Fonseca, Aparelhos de fundear e suspender"
+    },
+    {
+      "id": "t-15",
+      "phase": "Base",
+      "title": "IMO Standards for Ship Manoeuvrability",
+      "ref": "Seções 1 a 6 e info a bordo (inglês)"
+    },
+    {
+      "id": "t-16",
+      "phase": "Base",
+      "title": "RIPEAM / COLREG — Parte A",
+      "ref": "Definições e generalidades"
+    },
+    {
+      "id": "t-17",
+      "phase": "Base",
+      "title": "RIPEAM / COLREG — Parte B",
+      "ref": "Regras de governo e navegação"
+    },
+    {
+      "id": "t-18",
+      "phase": "Base",
+      "title": "Arte Naval — Capítulo 12",
+      "ref": "Fonseca, A manobra do navio"
+    },
+    {
+      "id": "t-19",
+      "phase": "Base",
+      "title": "Lewis (PNA Vol. II) — Capítulo V",
+      "ref": "Resistência ao avanço, seç. 1, 3, 4 e 5 (inglês)"
+    },
+    {
+      "id": "t-20",
+      "phase": "Base",
+      "title": "Navegação (Miguens Vol. I) — Capítulo 3",
+      "ref": "Agulhas, posição na costa e nav. estimada"
+    },
+    {
+      "id": "t-21",
+      "phase": "Base",
+      "title": "Navegação (Miguens Vol. I) — Capítulo 4",
+      "ref": "Agulhas, posição na costa e nav. estimada"
+    },
+    {
+      "id": "t-22",
+      "phase": "Base",
+      "title": "Navegação (Miguens Vol. I) — Capítulo 5",
+      "ref": "Agulhas, posição na costa e nav. estimada"
+    },
+    {
+      "id": "t-23",
+      "phase": "Base",
+      "title": "RIPEAM / COLREG — Parte C",
+      "ref": "Luzes e marcas"
+    },
+    {
+      "id": "t-24",
+      "phase": "Base",
+      "title": "RIPEAM / COLREG — Parte D",
+      "ref": "Sinais sonoros e luminosos"
+    },
+    {
+      "id": "t-25",
+      "phase": "Base",
+      "title": "RIPEAM / COLREG — Parte E",
+      "ref": "Isenções"
+    },
+    {
+      "id": "t-26",
+      "phase": "Base",
+      "title": "Arte Naval — Capítulo 8",
+      "ref": "Fonseca, Trabalhos do marinheiro e poleame"
+    },
+    {
+      "id": "t-27",
+      "phase": "Base",
+      "title": "Arte Naval — Capítulo 9",
+      "ref": "Fonseca, Trabalhos do marinheiro e poleame"
+    },
+    {
+      "id": "t-28",
+      "phase": "Base",
+      "title": "Bridge Team Management (Swift & Bailey) — Capítulo 1",
+      "ref": "Equipe do passadiço e planejamento (inglês)"
+    },
+    {
+      "id": "t-29",
+      "phase": "Base",
+      "title": "Bridge Team Management (Swift & Bailey) — Capítulo 2",
+      "ref": "Equipe do passadiço e planejamento (inglês)"
+    },
+    {
+      "id": "t-30",
+      "phase": "Base",
+      "title": "Bridge Team Management (Swift & Bailey) — Capítulo 3",
+      "ref": "Equipe do passadiço e planejamento (inglês)"
+    },
+    {
+      "id": "t-31",
+      "phase": "Base",
+      "title": "Bridge Team Management (Swift & Bailey) — Capítulo 4",
+      "ref": "Equipe do passadiço e planejamento (inglês)"
+    },
+    {
+      "id": "t-32",
+      "phase": "Base",
+      "title": "Bridge Team Management (Swift & Bailey) — Capítulo 5",
+      "ref": "Equipe do passadiço e planejamento (inglês)"
+    },
+    {
+      "id": "t-33",
+      "phase": "Base",
+      "title": "Bridge Team Management (Swift & Bailey) — Capítulo 6",
+      "ref": "Equipe do passadiço e planejamento (inglês)"
+    },
+    {
+      "id": "t-34",
+      "phase": "Base",
+      "title": "Bridge Team Management (Swift & Bailey) — Capítulo 7",
+      "ref": "Equipe do passadiço e planejamento (inglês)"
+    },
+    {
+      "id": "t-35",
+      "phase": "Base",
+      "title": "Meteorologia (Lobo e Soares) — Capítulo 4",
+      "ref": "Frentes, ciclones e cartas sinóticas"
+    },
+    {
+      "id": "t-36",
+      "phase": "Base",
+      "title": "Meteorologia (Lobo e Soares) — Capítulo 5",
+      "ref": "Frentes, ciclones e cartas sinóticas"
+    },
+    {
+      "id": "t-37",
+      "phase": "Base",
+      "title": "Meteorologia (Lobo e Soares) — Capítulo 6",
+      "ref": "Frentes, ciclones e cartas sinóticas"
+    },
+    {
+      "id": "t-38",
+      "phase": "Base",
+      "title": "Rebocadores Portuários (Fragoso & Cajaty) — Capítulo 1",
+      "ref": "Rebocadores portuários no Brasil"
+    },
+    {
+      "id": "t-39",
+      "phase": "Base",
+      "title": "Rebocadores Portuários (Fragoso & Cajaty) — Capítulo 2",
+      "ref": "Rebocadores portuários no Brasil"
+    },
+    {
+      "id": "t-40",
+      "phase": "Base",
+      "title": "Rebocadores Portuários (Fragoso & Cajaty) — Capítulo 3",
+      "ref": "Rebocadores portuários no Brasil"
+    },
+    {
+      "id": "t-41",
+      "phase": "Base",
+      "title": "Rebocadores Portuários (Fragoso & Cajaty) — Capítulo 4",
+      "ref": "Rebocadores portuários no Brasil"
+    },
+    {
+      "id": "t-42",
+      "phase": "Base",
+      "title": "Rebocadores Portuários (Fragoso & Cajaty) — Capítulo 5",
+      "ref": "Rebocadores portuários no Brasil"
+    },
+    {
+      "id": "t-43",
+      "phase": "Base",
+      "title": "Rebocadores Portuários (Fragoso & Cajaty) — Capítulo 6",
+      "ref": "Rebocadores portuários no Brasil"
+    },
+    {
+      "id": "t-44",
+      "phase": "Base",
+      "title": "Lewis (PNA Vol. II) — Capítulo VI",
+      "ref": "Propulsão e hélices, seç. 1, 2, 4, 6, 7 e 10 (inglês)"
+    },
+    {
+      "id": "t-45",
+      "phase": "Base",
+      "title": "Código Internacional de Sinais (CIS) — Capítulo 1",
+      "ref": "Explicações e regras gerais (inglês)"
+    },
+    {
+      "id": "t-46",
+      "phase": "Base",
+      "title": "Código Internacional de Sinais (CIS) — Capítulo 2",
+      "ref": "Capítulo 2 (inglês)"
+    },
+    {
+      "id": "t-47",
+      "phase": "Base",
+      "title": "Código Internacional de Sinais (CIS) — Capítulo 3",
+      "ref": "Capítulo 3 (inglês)"
+    },
+    {
+      "id": "t-48",
+      "phase": "Base",
+      "title": "Código Internacional de Sinais (CIS) — Capítulo 4",
+      "ref": "Capítulo 4 (inglês)"
+    },
+    {
+      "id": "t-49",
+      "phase": "Base",
+      "title": "Código Internacional de Sinais (CIS) — Capítulo 7",
+      "ref": "Capítulo 7 (inglês)"
+    },
+    {
+      "id": "t-50",
+      "phase": "Base",
+      "title": "Código Internacional de Sinais (CIS) — Capítulo 8",
+      "ref": "Capítulo 8 (inglês)"
+    },
+    {
+      "id": "t-51",
+      "phase": "Base",
+      "title": "Código Internacional de Sinais (CIS) — Capítulo 10",
+      "ref": "Capítulo 10 (inglês)"
+    },
+    {
+      "id": "t-52",
+      "phase": "Base",
+      "title": "Código Internacional de Sinais (CIS) — Capítulo 11",
+      "ref": "Capítulo 11 (inglês)"
+    },
+    {
+      "id": "t-53",
+      "phase": "Base",
+      "title": "Código Internacional de Sinais (CIS) — Capítulo 12",
+      "ref": "Capítulo 12 (inglês)"
+    },
+    {
+      "id": "t-54",
+      "phase": "Base",
+      "title": "Código Internacional de Sinais (CIS) — Seção Geral",
+      "ref": "Itens indicados no Anexo (inglês)"
+    },
+    {
+      "id": "t-55",
+      "phase": "Base",
+      "title": "Código Internacional de Sinais (CIS) — Seção Médica",
+      "ref": "Itens indicados no Anexo (inglês)"
+    },
+    {
+      "id": "t-56",
+      "phase": "Base",
+      "title": "Código Internacional de Sinais (CIS) — Apêndices",
+      "ref": "Apêndices 1, 2 e 4 (inglês)"
+    },
+    {
+      "id": "t-57",
+      "phase": "Base",
+      "title": "Shiphandling (MacElrevey) — Capítulo 1",
+      "ref": "Chegada e condução em canal (inglês)"
+    },
+    {
+      "id": "t-58",
+      "phase": "Base",
+      "title": "Shiphandling (MacElrevey) — Capítulo 2",
+      "ref": "Chegada e condução em canal (inglês)"
+    },
+    {
+      "id": "t-59",
+      "phase": "Base",
+      "title": "NORMAM-311/DPC",
+      "ref": "O serviço de praticagem — texto inteiro"
+    },
+    {
+      "id": "t-60",
+      "phase": "Base",
+      "title": "Navegação (Miguens Vol. I) — Capítulo 6",
+      "ref": "Linhas de segurança e águas restritas"
+    },
+    {
+      "id": "t-61",
+      "phase": "Base",
+      "title": "Navegação (Miguens Vol. I) — Capítulo 7",
+      "ref": "Linhas de segurança e águas restritas"
+    },
+    {
+      "id": "t-62",
+      "phase": "Base",
+      "title": "Navegação (Miguens Vol. I) — Capítulo 8",
+      "ref": "Linhas de segurança e águas restritas"
+    },
+    {
+      "id": "t-63",
+      "phase": "Base",
+      "title": "Tribunal Marítimo — Lei nº 2.180/54",
+      "ref": "Organização e competência — texto inteiro"
+    },
+    {
+      "id": "t-64",
+      "phase": "Base",
+      "title": "NORMAM-302/DPC",
+      "ref": "Inquéritos de acidentes e fatos da navegação"
+    },
+    {
+      "id": "t-65",
+      "phase": "Base",
+      "title": "Shiphandling (MacElrevey) — Capítulo 3",
+      "ref": "Aproximação, atracação e desatracação (inglês)"
+    },
+    {
+      "id": "t-66",
+      "phase": "Base",
+      "title": "Shiphandling (MacElrevey) — Capítulo 4",
+      "ref": "Aproximação, atracação e desatracação (inglês)"
+    },
+    {
+      "id": "t-67",
+      "phase": "Base",
+      "title": "Shiphandling (MacElrevey) — Capítulo 5",
+      "ref": "Aproximação, atracação e desatracação (inglês)"
+    },
+    {
+      "id": "t-68",
+      "phase": "Base",
+      "title": "Shiphandling (MacElrevey) — Capítulo 6",
+      "ref": "Aproximação, atracação e desatracação (inglês)"
+    },
+    {
+      "id": "t-69",
+      "phase": "Base",
+      "title": "Shiphandling (MacElrevey) — Capítulo 7",
+      "ref": "Aproximação, atracação e desatracação (inglês)"
+    },
+    {
+      "id": "t-70",
+      "phase": "Base",
+      "title": "Navegação (Miguens Vol. I) — Capítulo 10",
+      "ref": "Marés e correntes de maré"
+    },
+    {
+      "id": "t-71",
+      "phase": "Base",
+      "title": "Lewis (PNA Vol. III) — Cap. IX (seç. 1, 3, 4 e 5)",
+      "ref": "Estabilidade de rumo e governo (inglês)"
+    },
+    {
+      "id": "t-72",
+      "phase": "Base",
+      "title": "Tug Use in Port (Hensen) — Capítulo 1",
+      "ref": "Tipos de rebocador (inglês)"
+    },
+    {
+      "id": "t-73",
+      "phase": "Base",
+      "title": "Tug Use in Port (Hensen) — Capítulo 2",
+      "ref": "Tipos de rebocador (inglês)"
+    },
+    {
+      "id": "t-74",
+      "phase": "Base",
+      "title": "NORMAM-601/DHN",
+      "ref": "Balizamento e auxílios à navegação"
+    },
+    {
+      "id": "t-75",
+      "phase": "Base",
+      "title": "Meteorologia (Lobo e Soares) — Capítulo 7",
+      "ref": "Ondas, marés e correntes"
+    },
+    {
+      "id": "t-76",
+      "phase": "Base",
+      "title": "Meteorologia (Lobo e Soares) — Capítulo 8",
+      "ref": "Ondas, marés e correntes"
+    },
+    {
+      "id": "t-77",
+      "phase": "Base",
+      "title": "Meteorologia (Lobo e Soares) — Capítulo 9",
+      "ref": "Ondas, marés e correntes"
+    },
+    {
+      "id": "t-78",
+      "phase": "Base",
+      "title": "Meteorologia (Lobo e Soares) — Capítulo 10",
+      "ref": "Ondas, marés e correntes"
+    },
+    {
+      "id": "t-79",
+      "phase": "Base",
+      "title": "Lewis (PNA Vol. III) — Cap. IX (seç. 6 e 10)",
+      "ref": "Curva de giro, aceleração e parada (inglês)"
+    },
+    {
+      "id": "t-80",
+      "phase": "Base",
+      "title": "Navegação (Miguens Vol. I) — Capítulo 13",
+      "ref": "Faróis, boias e sinais"
+    },
+    {
+      "id": "t-81",
+      "phase": "Base",
+      "title": "Tug Use in Port (Hensen) — Capítulo 3",
+      "ref": "Como o rebocador ajuda e limites (inglês)"
+    },
+    {
+      "id": "t-82",
+      "phase": "Base",
+      "title": "Tug Use in Port (Hensen) — Capítulo 4",
+      "ref": "Como o rebocador ajuda e limites (inglês)"
+    },
+    {
+      "id": "t-83",
+      "phase": "Base",
+      "title": "Lewis (PNA Vol. III) — Cap. IX (seç. 12 e 13)",
+      "ref": "Vento, águas rasas e interação (inglês)"
+    },
+    {
+      "id": "t-84",
+      "phase": "Base",
+      "title": "Navegação (Miguens Vol. I) — Capítulo 14",
+      "ref": "Navegação radar"
+    },
+    {
+      "id": "t-85",
+      "phase": "Base",
+      "title": "NORMAM-201/DPC — Capítulo 7",
+      "ref": "Borda-livre e estabilidade (arts. 7.1–7.3, 7.10–7.14)"
+    },
+    {
+      "id": "t-86",
+      "phase": "Base",
+      "title": "Publicações Náuticas da DHN",
+      "ref": "Cartas, avisos, roteiro, listas e tábuas"
+    },
+    {
+      "id": "t-87",
+      "phase": "Base",
+      "title": "Lewis (PNA Vol. III) — Cap. IX (seção 14)",
+      "ref": "O leme por dentro (inglês)"
+    },
+    {
+      "id": "t-88",
+      "phase": "Base",
+      "title": "Tug Use in Port (Hensen) — Capítulo 5",
+      "ref": "Tração, interação e segurança (inglês)"
+    },
+    {
+      "id": "t-89",
+      "phase": "Base",
+      "title": "Tug Use in Port (Hensen) — Capítulo 6",
+      "ref": "Tração, interação e segurança (inglês)"
+    },
+    {
+      "id": "t-90",
+      "phase": "Base",
+      "title": "NORMAM-202/DPC — Capítulo 11",
+      "ref": "Regras especiais da navegação interior"
+    },
+    {
+      "id": "t-91",
+      "phase": "Base",
+      "title": "Santos (Manobrabilidade séc. 21) — Cap. 2 e seç. 3.8",
+      "ref": "Equação e forças no casco"
+    },
+    {
+      "id": "t-92",
+      "phase": "Base",
+      "title": "Navegação (Miguens Vol. I) — Capítulo 11",
+      "ref": "Instrumentos e publicações náuticas"
+    },
+    {
+      "id": "t-93",
+      "phase": "Base",
+      "title": "Navegação (Miguens Vol. I) — Capítulo 12",
+      "ref": "Instrumentos e publicações náuticas"
+    },
+    {
+      "id": "t-94",
+      "phase": "Base",
+      "title": "NORMAM-204/DPC",
+      "ref": "Tráfego e permanência de embarcações"
+    },
+    {
+      "id": "t-95",
+      "phase": "Base",
+      "title": "Navegação (Miguens Vol. III) — Capítulo 45",
+      "ref": "Meteorologia para navegantes"
+    },
+    {
+      "id": "t-96",
+      "phase": "Base",
+      "title": "Arte Naval — Capítulo 3",
+      "ref": "Fonseca, Classificação dos navios"
+    },
+    {
+      "id": "t-97",
+      "phase": "Base",
+      "title": "Radioperador Geral — Unidade 1",
+      "ref": "Princípios das radiocomunicações"
+    },
+    {
+      "id": "t-98",
+      "phase": "Base",
+      "title": "NORMAM-224/DPC",
+      "ref": "Folga abaixo da quilha (UKC)"
+    },
+    {
+      "id": "t-99",
+      "phase": "Base",
+      "title": "Santos (Manobrabilidade séc. 21) — Capítulo 4",
+      "ref": "Estabilidade de rumo e zigue-zague"
+    },
+    {
+      "id": "t-100",
+      "phase": "Base",
+      "title": "Santos (Manobrabilidade séc. 21) — Capítulo 5",
+      "ref": "Estabilidade de rumo e zigue-zague"
+    },
+    {
+      "id": "t-101",
+      "phase": "Base",
+      "title": "Shiphandling (MacElrevey) — Capítulo 8",
+      "ref": "Fundeio e manobra com âncoras (inglês)"
+    },
+    {
+      "id": "t-102",
+      "phase": "Base",
+      "title": "IMO — Radar, AIS e ECDIS",
+      "ref": "Padrões de desempenho (inglês)"
+    },
+    {
+      "id": "t-103",
+      "phase": "Base",
+      "title": "Arte Naval — Capítulo 11",
+      "ref": "Fonseca, Aparelho de governo, mastreação e carga"
+    },
+    {
+      "id": "t-104",
+      "phase": "Base",
+      "title": "Santos (Manobrabilidade séc. 21) — Capítulo 6",
+      "ref": "Curva de giro, parada e marcha a ré"
+    },
+    {
+      "id": "t-105",
+      "phase": "Base",
+      "title": "Santos (Manobrabilidade séc. 21) — Capítulo 7",
+      "ref": "Curva de giro, parada e marcha a ré"
+    },
+    {
+      "id": "t-106",
+      "phase": "Base",
+      "title": "ICS Bridge Procedures Guide — Capítulo 2",
+      "ref": "Organização do passadiço e praticagem (inglês)"
+    },
+    {
+      "id": "t-107",
+      "phase": "Base",
+      "title": "ICS Bridge Procedures Guide — Capítulo 3",
+      "ref": "Organização do passadiço e praticagem (inglês)"
+    },
+    {
+      "id": "t-108",
+      "phase": "Base",
+      "title": "ICS Bridge Procedures Guide — Capítulo 5",
+      "ref": "Organização do passadiço e praticagem (inglês)"
+    },
+    {
+      "id": "t-109",
+      "phase": "Base",
+      "title": "ICS Bridge Procedures Guide — Capítulo 6",
+      "ref": "Organização do passadiço e praticagem (inglês)"
+    },
+    {
+      "id": "t-110",
+      "phase": "Base",
+      "title": "Estabilidade dos Rebocadores — Capítulo 2",
+      "ref": "Hensen e Van der Laan"
+    },
+    {
+      "id": "t-111",
+      "phase": "Base",
+      "title": "Radioperador Geral — Unidade 2",
+      "ref": "Socorro e salvamento: o GMDSS"
+    },
+    {
+      "id": "t-112",
+      "phase": "Base",
+      "title": "Radioperador Geral — Unidade 3",
+      "ref": "Socorro e salvamento: o GMDSS"
+    },
+    {
+      "id": "t-113",
+      "phase": "Base",
+      "title": "Santos (Manobrabilidade séc. 21) — Capítulo 8",
+      "ref": "Vento, corrente e ondas sobre o navio"
+    },
+    {
+      "id": "t-114",
+      "phase": "Base",
+      "title": "Marine Pilotage (Nayak) — Capítulo 3",
+      "ref": "Embarque do prático e MPX (inglês)"
+    },
+    {
+      "id": "t-115",
+      "phase": "Base",
+      "title": "Marine Pilotage (Nayak) — Capítulo 4",
+      "ref": "Embarque do prático e MPX (inglês)"
+    },
+    {
+      "id": "t-116",
+      "phase": "Base",
+      "title": "Marine Pilotage (Nayak) — Capítulo 13",
+      "ref": "Manobra dentro do porto (inglês)"
+    },
+    {
+      "id": "t-117",
+      "phase": "Base",
+      "title": "Marine Pilotage (Nayak) — Capítulo 14",
+      "ref": "Manobra dentro do porto (inglês)"
+    },
+    {
+      "id": "t-118",
+      "phase": "Base",
+      "title": "Marine Pilotage (Nayak) — Capítulo 15",
+      "ref": "Manobra dentro do porto (inglês)"
+    },
+    {
+      "id": "t-119",
+      "phase": "Base",
+      "title": "Marine Pilotage (Nayak) — Capítulo 16",
+      "ref": "Manobra dentro do porto (inglês)"
+    },
+    {
+      "id": "t-120",
+      "phase": "Base",
+      "title": "Marine Pilotage (Nayak) — Capítulo 17",
+      "ref": "Manobra dentro do porto (inglês)"
+    },
+    {
+      "id": "t-121",
+      "phase": "Base",
+      "title": "Meteorologia (Lobo e Soares) — Capítulo 11",
+      "ref": "Climatologia, cartas-piloto e nav. meteo."
+    },
+    {
+      "id": "t-122",
+      "phase": "Base",
+      "title": "Meteorologia (Lobo e Soares) — Capítulo 12",
+      "ref": "Climatologia, cartas-piloto e nav. meteo."
+    },
+    {
+      "id": "t-123",
+      "phase": "Base",
+      "title": "Meteorologia (Lobo e Soares) — Capítulo 13",
+      "ref": "Climatologia, cartas-piloto e nav. meteo."
+    },
+    {
+      "id": "t-124",
+      "phase": "Base",
+      "title": "Meteorologia (Lobo e Soares) — Capítulo 14",
+      "ref": "Climatologia, cartas-piloto e nav. meteo."
+    },
+    {
+      "id": "t-125",
+      "phase": "Base",
+      "title": "Meteorologia (Lobo e Soares) — Capítulo 15",
+      "ref": "Climatologia, cartas-piloto e nav. meteo."
+    },
+    {
+      "id": "t-126",
+      "phase": "Base",
+      "title": "Portaria 37/MB, SAR e NORMAM-112/DPC",
+      "ref": "Autoridade Marítima, busca/salvamento e cerimonial"
+    },
+    {
+      "id": "t-127",
+      "phase": "Base",
+      "title": "Marine Pilotage (Nayak) — Capítulo 5",
+      "ref": "Entrada em águas de praticagem e canal (inglês)"
+    },
+    {
+      "id": "t-128",
+      "phase": "Base",
+      "title": "Marine Pilotage (Nayak) — Capítulo 6",
+      "ref": "Entrada em águas de praticagem e canal (inglês)"
+    },
+    {
+      "id": "t-129",
+      "phase": "Base",
+      "title": "Santos (Manobrabilidade séc. 21) — Capítulo 9",
+      "ref": "Águas rasas, canais e interação entre navios"
+    },
+    {
+      "id": "t-130",
+      "phase": "Base",
+      "title": "Santos (Manobrabilidade séc. 21) — Capítulo 10",
+      "ref": "Águas rasas, canais e interação entre navios"
+    },
+    {
+      "id": "t-131",
+      "phase": "Base",
+      "title": "Shiphandling (MacElrevey) — Capítulo 9",
+      "ref": "Manobras especiais e relação com cmdte. (inglês)"
+    },
+    {
+      "id": "t-132",
+      "phase": "Base",
+      "title": "Shiphandling (MacElrevey) — Capítulo 10",
+      "ref": "Manobras especiais e relação com cmdte. (inglês)"
+    },
+    {
+      "id": "t-133",
+      "phase": "Base",
+      "title": "Shiphandling (MacElrevey) — Capítulo 11",
+      "ref": "Manobras especiais e relação com cmdte. (inglês)"
+    },
+    {
+      "id": "t-134",
+      "phase": "Base",
+      "title": "Shiphandling (MacElrevey) — Capítulo 12",
+      "ref": "Manobras especiais e relação com cmdte. (inglês)"
+    },
+    {
+      "id": "t-135",
+      "phase": "Base",
+      "title": "SOLAS — Capítulo V",
+      "ref": "Segurança da navegação (inglês)"
+    },
+    {
+      "id": "t-136",
+      "phase": "Base",
+      "title": "IMO — Treinamento e certificação de práticos",
+      "ref": "Recomendações (inglês)"
+    },
+    {
+      "id": "t-137",
+      "phase": "Base",
+      "title": "Registro e Transporte Aquaviário",
+      "ref": "Leis 7.652/88, 9.432/97, 7.642/87 e Dec. 2.256/97"
+    },
+    {
+      "id": "t-138",
+      "phase": "Base",
+      "title": "Santos (Manobrabilidade séc. 21) — Capítulo 11",
+      "ref": "Manobras especiais"
+    },
+    {
+      "id": "t-139",
+      "phase": "Base",
+      "title": "Tug Use in Port (Hensen) — Capítulo 7",
+      "ref": "Equipamento de reboque e escolta (inglês)"
+    },
+    {
+      "id": "t-140",
+      "phase": "Base",
+      "title": "Tug Use in Port (Hensen) — Capítulo 9",
+      "ref": "Equipamento de reboque e escolta (inglês)"
+    },
+    {
+      "id": "t-141",
+      "phase": "Base",
+      "title": "IMO — Explanatory Notes (Manoeuvrability) — Capítulo 1",
+      "ref": "Notas explicativas (inglês)"
+    },
+    {
+      "id": "t-142",
+      "phase": "Base",
+      "title": "IMO — Explanatory Notes (Manoeuvrability) — Capítulo 2",
+      "ref": "Notas explicativas (inglês)"
+    },
+    {
+      "id": "t-143",
+      "phase": "Base",
+      "title": "IMO — Explanatory Notes (Manoeuvrability) — Capítulo 3",
+      "ref": "Notas explicativas (inglês)"
+    },
+    {
+      "id": "t-144",
+      "phase": "Base",
+      "title": "NORMAM-511/DHN",
+      "ref": "Cartas, publicações e avisos-rádio"
+    },
+    {
+      "id": "t-145",
+      "phase": "Base",
+      "title": "NORMAM-701/DHN",
+      "ref": "Meteorologia marítima"
+    },
+    {
+      "id": "t-146",
+      "phase": "Base",
+      "title": "Lei dos Portos (12.815/13) e LC 97/99",
+      "ref": "Capítulos indicados e art. 17"
+    },
+    {
+      "id": "t-147",
+      "phase": "Base",
+      "title": "NORMAM-602/DHN",
+      "ref": "Serviço de tráfego de embarcações (VTS)"
+    },
+    {
+      "id": "t-148",
+      "phase": "Base",
+      "title": "IMO — Situações perigosas em mau tempo",
+      "ref": "Revised Guidance, seções 1, 3 e 4 (inglês)"
+    },
+    {
+      "id": "t-149",
+      "phase": "Base",
+      "title": "Practical Ship Hydrodynamics (Bertram) — Capítulo 2",
+      "ref": "Hélices, resistência e propulsão (inglês)"
+    },
+    {
+      "id": "t-150",
+      "phase": "Base",
+      "title": "Practical Ship Hydrodynamics (Bertram) — Capítulo 3",
+      "ref": "Hélices, resistência e propulsão (inglês)"
+    },
+    {
+      "id": "t-151",
+      "phase": "Base",
+      "title": "Navegação Integrada (Bento) — Capítulo 1",
+      "ref": "Navegação precisa e AIS"
+    },
+    {
+      "id": "t-152",
+      "phase": "Base",
+      "title": "Navegação Integrada (Bento) — Capítulo 2",
+      "ref": "Navegação precisa e AIS"
+    },
+    {
+      "id": "t-153",
+      "phase": "Base",
+      "title": "Marine Pilotage (Nayak) — Capítulo 18",
+      "ref": "Emergências e operações especiais (inglês)"
+    },
+    {
+      "id": "t-154",
+      "phase": "Base",
+      "title": "Marine Pilotage (Nayak) — Capítulo 19",
+      "ref": "Emergências e operações especiais (inglês)"
+    },
+    {
+      "id": "t-155",
+      "phase": "Base",
+      "title": "Política Marítima e Política Nacional de Defesa",
+      "ref": "Decreto nº 12.481/2025 e PND"
+    },
+    {
+      "id": "t-156",
+      "phase": "Base",
+      "title": "Meteorologia (Ynoue & Reboita) — Capítulo 1",
+      "ref": "Atmosfera: temperatura, umidade e vento"
+    },
+    {
+      "id": "t-157",
+      "phase": "Base",
+      "title": "Meteorologia (Ynoue & Reboita) — Capítulo 2",
+      "ref": "Atmosfera: temperatura, umidade e vento"
+    },
+    {
+      "id": "t-158",
+      "phase": "Base",
+      "title": "Meteorologia (Ynoue & Reboita) — Capítulo 3",
+      "ref": "Atmosfera: temperatura, umidade e vento"
+    },
+    {
+      "id": "t-159",
+      "phase": "Base",
+      "title": "Meteorologia (Ynoue & Reboita) — Capítulo 4",
+      "ref": "Atmosfera: temperatura, umidade e vento"
+    },
+    {
+      "id": "t-160",
+      "phase": "Base",
+      "title": "Meteorologia (Ynoue & Reboita) — Capítulo 5",
+      "ref": "Atmosfera: temperatura, umidade e vento"
+    },
+    {
+      "id": "t-161",
+      "phase": "Base",
+      "title": "Meteorologia (Ynoue & Reboita) — Capítulo 6",
+      "ref": "Atmosfera: temperatura, umidade e vento"
+    },
+    {
+      "id": "t-162",
+      "phase": "Base",
+      "title": "CONAPRA — Acessos Náuticos — Capítulo 2",
+      "ref": "Planejamento portuário e risco no porto"
+    },
+    {
+      "id": "t-163",
+      "phase": "Base",
+      "title": "CONAPRA — Acessos Náuticos — Capítulo 8",
+      "ref": "Planejamento portuário e risco no porto"
+    },
+    {
+      "id": "t-164",
+      "phase": "Base",
+      "title": "Navegação Integrada (Bento) — Capítulo 3",
+      "ref": "Navegação integrada e protegida"
+    },
+    {
+      "id": "t-165",
+      "phase": "Base",
+      "title": "Navegação Integrada (Bento) — Capítulo 4",
+      "ref": "Navegação integrada e protegida"
+    },
+    {
+      "id": "t-166",
+      "phase": "Base",
+      "title": "IMO — Guidelines on Fatigue",
+      "ref": "Fadiga a bordo — texto inteiro (inglês)"
+    },
+    {
+      "id": "t-167",
+      "phase": "Base",
+      "title": "Meteorologia (Ynoue & Reboita) — Capítulo 7",
+      "ref": "Sistemas do tempo, previsão e clima"
+    },
+    {
+      "id": "t-168",
+      "phase": "Base",
+      "title": "Meteorologia (Ynoue & Reboita) — Capítulo 8",
+      "ref": "Sistemas do tempo, previsão e clima"
+    },
+    {
+      "id": "t-169",
+      "phase": "Base",
+      "title": "Meteorologia (Ynoue & Reboita) — Capítulo 9",
+      "ref": "Sistemas do tempo, previsão e clima"
+    },
+    {
+      "id": "t-170",
+      "phase": "Base",
+      "title": "Meteorologia (Ynoue & Reboita) — Capítulo 10",
+      "ref": "Sistemas do tempo, previsão e clima"
+    },
+    {
+      "id": "t-171",
+      "phase": "Base",
+      "title": "Meteorologia (Ynoue & Reboita) — Capítulo 11",
+      "ref": "Sistemas do tempo, previsão e clima"
+    },
+    {
+      "id": "t-172",
+      "phase": "Base",
+      "title": "Meteorologia (Ynoue & Reboita) — Capítulo 12",
+      "ref": "Sistemas do tempo, previsão e clima"
+    },
+    {
+      "id": "t-173",
+      "phase": "Base",
+      "title": "Meteorologia (Ynoue & Reboita) — Capítulo 13",
+      "ref": "Sistemas do tempo, previsão e clima"
+    },
+    {
+      "id": "t-174",
+      "phase": "Base",
+      "title": "Practical Ship Hydrodynamics (Bertram) — Cap. 6",
+      "ref": "Manobra e lemes (inglês)"
+    },
+    {
+      "id": "t-175",
+      "phase": "Base",
+      "title": "Livingstone — Shiphandling — Capítulo 1",
+      "ref": "Emoção, pressão e distração (inglês)"
+    },
+    {
+      "id": "t-176",
+      "phase": "Base",
+      "title": "Livingstone — Shiphandling — Capítulo 3",
+      "ref": "Emoção, pressão e distração (inglês)"
+    },
+    {
+      "id": "t-177",
+      "phase": "Base",
+      "title": "Livingstone — Shiphandling — Capítulo 11",
+      "ref": "Emoção, pressão e distração (inglês)"
+    },
+    {
+      "id": "t-178",
+      "phase": "Base",
+      "title": "Livingstone — Shiphandling — Capítulo 12",
+      "ref": "Emoção, pressão e distração (inglês)"
+    },
+    {
+      "id": "t-179",
+      "phase": "Base",
+      "title": "Glossário das Forças Armadas (MD35-G-01)",
+      "ref": "Consulta"
+    },
+    {
+      "id": "t-180",
+      "phase": "Base",
+      "title": "Mooring and Anchoring (Clark) — Capítulo 6",
+      "ref": "Âncora e amarra (inglês)"
+    },
+    {
+      "id": "t-181",
+      "phase": "Base",
+      "title": "Navegação (Miguens Vol. III) — Capítulo 37",
+      "ref": "Satélites e técnicas modernas"
+    },
+    {
+      "id": "t-182",
+      "phase": "Base",
+      "title": "Navegação (Miguens Vol. III) — Capítulo 38",
+      "ref": "Satélites e técnicas modernas"
+    },
+    {
+      "id": "t-183",
+      "phase": "Base",
+      "title": "Declaração Universal dos Direitos Humanos",
+      "ref": "Texto inteiro"
+    },
+    {
+      "id": "t-184",
+      "phase": "Base",
+      "title": "Santos (Hidrodinâmica e Ondas) — Capítulo 3",
+      "ref": "O navio nas ondas"
+    },
+    {
+      "id": "t-185",
+      "phase": "Base",
+      "title": "Santos (Hidrodinâmica e Ondas) — Capítulo 4",
+      "ref": "O navio nas ondas"
+    },
+    {
+      "id": "t-186",
+      "phase": "Base",
+      "title": "PIANC — Hydro/Meteo Information — Capítulo 2",
+      "ref": "Dados do mar e do tempo no porto (inglês)"
+    },
+    {
+      "id": "t-187",
+      "phase": "Base",
+      "title": "PIANC — Hydro/Meteo Information — Capítulo 3",
+      "ref": "Dados do mar e do tempo no porto (inglês)"
+    },
+    {
+      "id": "t-188",
+      "phase": "Base",
+      "title": "PIANC — Hydro/Meteo Information — Capítulo 4",
+      "ref": "Dados do mar e do tempo no porto (inglês)"
+    },
+    {
+      "id": "t-189",
+      "phase": "Base",
+      "title": "PIANC — Hydro/Meteo Information — Capítulo 5",
+      "ref": "Dados do mar e do tempo no porto (inglês)"
+    },
+    {
+      "id": "t-190",
+      "phase": "Base",
+      "title": "PIANC — Hydro/Meteo Information — Capítulo 6",
+      "ref": "Dados do mar e do tempo no porto (inglês)"
+    },
+    {
+      "id": "t-191",
+      "phase": "Base",
+      "title": "PIANC — Harbour Approach Channels — Capítulo 1",
+      "ref": "Projeto de canais de acesso (inglês)"
+    },
+    {
+      "id": "t-192",
+      "phase": "Base",
+      "title": "PIANC — Harbour Approach Channels — Capítulo 2",
+      "ref": "Projeto de canais de acesso (inglês)"
+    },
+    {
+      "id": "t-193",
+      "phase": "Base",
+      "title": "PIANC — Harbour Approach Channels — Capítulo 3",
+      "ref": "Projeto de canais de acesso (inglês)"
+    },
+    {
+      "id": "t-194",
+      "phase": "Base",
+      "title": "Ship Resistance and Flow (Larsson & Raven) — Cap. 1",
+      "ref": "Base e semelhança (inglês)"
+    },
+    {
+      "id": "t-195",
+      "phase": "Base",
+      "title": "Ship Resistance and Flow (Larsson & Raven) — Cap. 2",
+      "ref": "Base e semelhança (inglês)"
+    },
+    {
+      "id": "t-196",
+      "phase": "Base",
+      "title": "Ship Resistance and Flow (Larsson & Raven) — Cap. 3",
+      "ref": "Base e semelhança (inglês)"
+    },
+    {
+      "id": "t-197",
+      "phase": "Base",
+      "title": "Ship Resistance and Flow (Larsson & Raven) — Cap. 4",
+      "ref": "Base e semelhança (inglês)"
+    },
+    {
+      "id": "t-198",
+      "phase": "Base",
+      "title": "Navegação (Miguens Vol. III) — Capítulo 40",
+      "ref": "Navegação em rios e com mau tempo"
+    },
+    {
+      "id": "t-199",
+      "phase": "Base",
+      "title": "Navegação (Miguens Vol. III) — Capítulo 42",
+      "ref": "Navegação em rios e com mau tempo"
+    },
+    {
+      "id": "t-200",
+      "phase": "Base",
+      "title": "IMO — Ship/Port Interface",
+      "ref": "Lista de publicações (inglês)"
+    },
+    {
+      "id": "t-201",
+      "phase": "Base",
+      "title": "Ship Resistance and Flow (Larsson & Raven) — Cap. 5",
+      "ref": "Resistência de ondas (inglês)"
+    },
+    {
+      "id": "t-202",
+      "phase": "Base",
+      "title": "MARPOL 73/78 (Decreto nº 2.508/98)",
+      "ref": "Poluição por navios — texto inteiro"
+    },
+    {
+      "id": "t-203",
+      "phase": "Base",
+      "title": "Santos (Hidrodinâmica e Ondas) — Capítulo 1",
+      "ref": "Teoria das ondas e abatimento"
+    },
+    {
+      "id": "t-204",
+      "phase": "Base",
+      "title": "Santos (Hidrodinâmica e Ondas) — Capítulo 2",
+      "ref": "Teoria das ondas e abatimento"
+    },
+    {
+      "id": "t-205",
+      "phase": "Base",
+      "title": "Santos (Hidrodinâmica e Ondas) — Capítulo 5",
+      "ref": "Teoria das ondas e abatimento"
+    },
+    {
+      "id": "t-206",
+      "phase": "Base",
+      "title": "Santos (Hidrodinâmica e Ondas) — Capítulo 6",
+      "ref": "Teoria das ondas e abatimento"
+    },
+    {
+      "id": "t-207",
+      "phase": "Base",
+      "title": "Ship Resistance and Flow (Larsson & Raven) — Cap. 6",
+      "ref": "Resistência viscosa e medição (inglês)"
+    },
+    {
+      "id": "t-208",
+      "phase": "Base",
+      "title": "Ship Resistance and Flow (Larsson & Raven) — Cap. 7",
+      "ref": "Resistência viscosa e medição (inglês)"
+    },
+    {
+      "id": "t-209",
+      "phase": "Base",
+      "title": "Ship Resistance and Flow (Larsson & Raven) — Cap. 8",
+      "ref": "Resistência viscosa e medição (inglês)"
+    },
+    {
+      "id": "t-210",
+      "phase": "Base",
+      "title": "Direito Processual Marítimo (Pimenta) — Cap. 1",
+      "ref": "Capítulos 1 a 5 e 7 a 11"
+    },
+    {
+      "id": "t-211",
+      "phase": "Base",
+      "title": "Direito Processual Marítimo (Pimenta) — Cap. 2",
+      "ref": "Capítulos 1 a 5 e 7 a 11"
+    },
+    {
+      "id": "t-212",
+      "phase": "Base",
+      "title": "Direito Processual Marítimo (Pimenta) — Cap. 3",
+      "ref": "Capítulos 1 a 5 e 7 a 11"
+    },
+    {
+      "id": "t-213",
+      "phase": "Base",
+      "title": "Direito Processual Marítimo (Pimenta) — Cap. 4",
+      "ref": "Capítulos 1 a 5 e 7 a 11"
+    },
+    {
+      "id": "t-214",
+      "phase": "Base",
+      "title": "Direito Processual Marítimo (Pimenta) — Cap. 5",
+      "ref": "Capítulos 1 a 5 e 7 a 11"
+    },
+    {
+      "id": "t-215",
+      "phase": "Base",
+      "title": "Direito Processual Marítimo (Pimenta) — Cap. 7",
+      "ref": "Capítulos 1 a 5 e 7 a 11"
+    },
+    {
+      "id": "t-216",
+      "phase": "Base",
+      "title": "Direito Processual Marítimo (Pimenta) — Cap. 8",
+      "ref": "Capítulos 1 a 5 e 7 a 11"
+    },
+    {
+      "id": "t-217",
+      "phase": "Base",
+      "title": "Direito Processual Marítimo (Pimenta) — Cap. 9",
+      "ref": "Capítulos 1 a 5 e 7 a 11"
+    },
+    {
+      "id": "t-218",
+      "phase": "Base",
+      "title": "Direito Processual Marítimo (Pimenta) — Cap. 10",
+      "ref": "Capítulos 1 a 5 e 7 a 11"
+    },
+    {
+      "id": "t-219",
+      "phase": "Base",
+      "title": "Direito Processual Marítimo (Pimenta) — Cap. 11",
+      "ref": "Capítulos 1 a 5 e 7 a 11"
+    },
+    {
+      "id": "t-220",
+      "phase": "Base",
+      "title": "PIANC — Ship Dimensions — Capítulo 1",
+      "ref": "Dimensões dos navios (inglês)"
+    },
+    {
+      "id": "t-221",
+      "phase": "Base",
+      "title": "PIANC — Ship Dimensions — Capítulo 2",
+      "ref": "Dimensões dos navios (inglês)"
+    },
+    {
+      "id": "t-222",
+      "phase": "Base",
+      "title": "IMO — Posicionamento Dinâmico (DP)",
+      "ref": "Guidelines DP e treinamento (inglês)"
+    },
+    {
+      "id": "t-223",
+      "phase": "Base",
+      "title": "NORMAM-501/DHN",
+      "ref": "Levantamentos hidrográficos"
+    },
+    {
+      "id": "t-224",
+      "phase": "Base",
+      "title": "Economia Marítima (Stopford) — Parte 1",
+      "ref": "Transporte e mercado"
+    },
+    {
+      "id": "t-225",
+      "phase": "Base",
+      "title": "Economia Marítima (Stopford) — Parte 2",
+      "ref": "Transporte e mercado"
+    },
+    {
+      "id": "t-226",
+      "phase": "Base",
+      "title": "Economia Marítima (Stopford) — Parte 3",
+      "ref": "Companhias e cargas"
+    },
+    {
+      "id": "t-227",
+      "phase": "Base",
+      "title": "Economia Marítima (Stopford) — Parte 4",
+      "ref": "Companhias e cargas (cap. 9 só 9.6)"
+    },
+    {
+      "id": "t-228",
+      "phase": "Base",
+      "title": "Economia Marítima (Stopford) — Parte 5",
+      "ref": "Frota, regulação e previsões"
+    },
+    {
+      "id": "t-229",
+      "phase": "Base",
+      "title": "Economia Marítima (Stopford) — Parte 6",
+      "ref": "Frota, regulação e previsões"
     }
   ]
 }
