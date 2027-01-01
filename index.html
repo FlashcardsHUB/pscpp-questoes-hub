@@ -147,7 +147,7 @@
         </button>
       </div>
 
-      <!-- Botão Visão Geral e Trilha Adaptativa -->
+      <!-- Botão Visão Geral e Trilha Dinâmica -->
       <div class="px-3 pt-3 space-y-1.5">
         <button id="btn-scope-all" onclick="setScope('all', null)" class="w-full flex items-center justify-between px-3 py-2 rounded-xl text-xs font-semibold transition-colors">
           <span class="flex items-center gap-2">
@@ -159,9 +159,9 @@
         <button id="btn-open-trail" onclick="toggleTrailView(true)" class="w-full flex items-center justify-between px-3 py-2 rounded-xl text-xs font-semibold text-emerald-700 dark:text-emerald-300 bg-emerald-50 hover:bg-emerald-100 dark:bg-emerald-500/15 dark:hover:bg-emerald-500/25 border border-emerald-200/70 dark:border-emerald-500/30 transition-colors">
           <span class="flex items-center gap-2">
             <i data-lucide="route" class="w-4 h-4"></i>
-            <span>Trilha de Aulas</span>
+            <span>Trilha de Estudos</span>
           </span>
-          <span id="badge-trail-count" class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-200/70 dark:bg-emerald-500/30">0</span>
+          <span id="badge-trail-count" class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-200/70 dark:bg-emerald-500/30">0%</span>
         </button>
       </div>
 
@@ -206,7 +206,7 @@
         </div>
 
         <div class="flex items-center gap-2 shrink-0">
-          <button onclick="toggleTrailView(!trailViewActive)" id="btn-header-trail" class="flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold bg-emerald-50 hover:bg-emerald-100 dark:bg-emerald-500/15 dark:hover:bg-emerald-500/25 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-500/30 transition-colors">
+          <button onclick="toggleTrailView(!trailViewActive)" class="flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold bg-emerald-50 hover:bg-emerald-100 dark:bg-emerald-500/15 dark:hover:bg-emerald-500/25 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-500/30 transition-colors">
             <i data-lucide="route" class="w-3.5 h-3.5"></i>
             <span class="hidden sm:inline">Trilha</span>
           </button>
@@ -258,7 +258,7 @@
           <!-- MODO SIMULADO / FOCO -->
           <div id="session-view" class="hidden space-y-4"></div>
 
-          <!-- TRILHA ADAPTATIVA DE AULAS -->
+          <!-- TRILHA DINÂMICA (CICLO DE 5 PASSOS) -->
           <div id="trail-view" class="hidden space-y-4"></div>
 
         </div>
@@ -621,6 +621,46 @@
     </div>
   </div>
 
+  <!-- ==================== MODAL: EDITAR / INSERIR ITEM NA TRILHA ==================== -->
+  <div id="modal-trail-item" class="modal-backdrop fixed inset-0 z-50 hidden bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl w-full max-w-md shadow-2xl overflow-hidden">
+      <div class="px-5 py-4 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between">
+        <h3 id="modal-trail-item-title" class="text-sm font-extrabold">Editar Item da Trilha</h3>
+        <button onclick="closeModal('modal-trail-item')" class="p-1 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <div class="p-5 space-y-4">
+        <div>
+          <label class="block text-xs font-semibold mb-1.5 text-slate-600 dark:text-slate-300">Nome / Título do Item</label>
+          <input id="trail-item-title" type="text" placeholder="Ex.: Arte Naval — Capítulo 1 (Revisão)" class="w-full px-3 py-2 rounded-xl text-sm bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold mb-1.5 text-slate-600 dark:text-slate-300">Referência / Subtítulo (opcional)</label>
+          <input id="trail-item-ref" type="text" placeholder="Ex.: Fonseca, Nomenclatura e geometria do navio" class="w-full px-3 py-2 rounded-xl text-sm bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold mb-1.5 text-slate-600 dark:text-slate-300">Fase</label>
+            <select id="trail-item-phase" class="w-full px-3 py-2 rounded-xl text-sm bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-emerald-500">
+              <option value="Base">Base</option>
+              <option value="Consolidação">Consolidação</option>
+              <option value="Reta final">Reta final</option>
+            </select>
+          </div>
+          <div id="trail-item-pos-wrap">
+            <label class="block text-xs font-semibold mb-1.5 text-slate-600 dark:text-slate-300">Posição (número)</label>
+            <input id="trail-item-pos" type="number" min="1" class="w-full px-3 py-2 rounded-xl text-sm bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+          </div>
+        </div>
+      </div>
+      <div class="px-5 py-3.5 bg-slate-50 dark:bg-slate-800/40 border-t border-slate-200 dark:border-slate-800 flex justify-end gap-2">
+        <button onclick="closeModal('modal-trail-item')" class="px-4 py-2 rounded-xl text-xs font-semibold bg-slate-200/70 hover:bg-slate-300/70 dark:bg-slate-800 dark:hover:bg-slate-700">Cancelar</button>
+        <button onclick="saveTrailItem()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-emerald-600 hover:bg-emerald-500 text-white">Salvar</button>
+      </div>
+    </div>
+  </div>
+
   <!-- ==================== MODAL: PUBLICAR & SINCRONIZAR VIA GITHUB ==================== -->
   <div id="modal-github-sync" class="modal-backdrop fixed inset-0 z-50 hidden bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4">
     <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl w-full max-w-lg shadow-2xl overflow-hidden">
@@ -699,56 +739,6 @@
     </div>
   </div>
 
-  <!-- ==================== MODAL: NOVA AULA NA TRILHA ==================== -->
-  <div id="modal-lesson" class="modal-backdrop fixed inset-0 z-50 hidden bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4">
-    <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl w-full max-w-md shadow-2xl overflow-hidden">
-      <div class="px-5 py-4 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between">
-        <h3 id="modal-lesson-title" class="text-sm font-extrabold">Nova Aula na Trilha</h3>
-        <button onclick="closeModal('modal-lesson')" class="p-1 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800">
-          <i data-lucide="x" class="w-4 h-4"></i>
-        </button>
-      </div>
-      <div class="p-5 space-y-3.5">
-        <div>
-          <label class="block text-xs font-semibold mb-1 text-slate-600 dark:text-slate-300">Título da Aula</label>
-          <input id="les-title" type="text" placeholder="Ex.: Aula 4 — Dimensões Lineares e Deslocamento" class="w-full px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
-        </div>
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-          <div>
-            <label class="block text-xs font-semibold mb-1 text-slate-600 dark:text-slate-300">Matéria</label>
-            <select id="les-subject" onchange="populateLessonChapterSelect(this.value)" class="w-full px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700"></select>
-          </div>
-          <div>
-            <label class="block text-xs font-semibold mb-1 text-slate-600 dark:text-slate-300">Capítulo vinculado</label>
-            <select id="les-chapter" class="w-full px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700"></select>
-          </div>
-        </div>
-        <div class="grid grid-cols-2 gap-3">
-          <div>
-            <label class="block text-xs font-semibold mb-1 text-slate-600 dark:text-slate-300">Status</label>
-            <select id="les-status" class="w-full px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
-              <option value="todo">Não iniciada</option>
-              <option value="doing">Em andamento</option>
-              <option value="done">Concluída</option>
-            </select>
-          </div>
-          <div>
-            <label class="block text-xs font-semibold mb-1 text-slate-600 dark:text-slate-300">Data (opcional)</label>
-            <input id="les-date" type="date" class="w-full px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700" />
-          </div>
-        </div>
-        <div>
-          <label class="block text-xs font-semibold mb-1 text-slate-600 dark:text-slate-300">Observações / Meta da aula (opcional)</label>
-          <textarea id="les-notes" rows="2" placeholder="Ex.: Revisar partes do casco e resolver 15 questões do capítulo." class="w-full px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500"></textarea>
-        </div>
-      </div>
-      <div class="px-5 py-3.5 bg-slate-50 dark:bg-slate-800/40 border-t border-slate-200 dark:border-slate-800 flex justify-end gap-2">
-        <button onclick="closeModal('modal-lesson')" class="px-4 py-2 rounded-xl text-xs font-semibold bg-slate-200/70 hover:bg-slate-300/70 dark:bg-slate-800 dark:hover:bg-slate-700">Cancelar</button>
-        <button onclick="saveLesson()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-emerald-600 hover:bg-emerald-500 text-white">Salvar Aula</button>
-      </div>
-    </div>
-  </div>
-
   <!-- Container de Notificações (Toast) -->
   <div id="toast-container" class="fixed bottom-4 right-4 z-[60] flex flex-col gap-2 pointer-events-none"></div>
 
@@ -762,6 +752,248 @@
       { id: 'area-5', short: 'V - Meteo/Ocean/Nav', name: 'V - METEOROLOGIA, OCEANOGRAFIA E NAVEGAÇÃO' },
       { id: 'area-6', short: 'VI - Comunicações', name: 'VI - COMUNICAÇÕES' },
       { id: 'area-7', short: 'VII - Conhecimentos Gerais', name: 'VII - CONHECIMENTOS GERAIS' }
+    ];
+
+    // Ciclo padrão de 5 passos para cada capítulo / material da trilha
+    const TRAIL_STEPS = [
+      { key: 'site', label: 'Gerar aula (site)', short: 'Site', icon: 'globe' },
+      { key: 'study', label: 'Estudar matéria', short: 'Estudar', icon: 'book-open' },
+      { key: 'genQ', label: 'Gerar 5–10 questões', short: 'Gerar Q.', icon: 'file-plus' },
+      { key: 'solveQ', label: 'Resolver questões', short: 'Resolver', icon: 'check-circle-2' },
+      { key: 'audio', label: 'Gerar áudio YouTube', short: 'Áudio YT', icon: 'headphones' }
+    ];
+
+    // Sequência individual de capítulos/materiais extraída do Plano de 44 Semanas (Fase Base)
+    const TRAIL_PLAN = [
+      { id: 't-01', phase: 'Base', title: 'Arte Naval — Capítulo 1', ref: 'Fonseca, Nomenclatura e geometria do navio' },
+      { id: 't-02', phase: 'Base', title: 'Arte Naval — Capítulo 2', ref: 'Fonseca, Nomenclatura e geometria do navio' },
+      { id: 't-03', phase: 'Base', title: 'Naval Shiphandling — Capítulo 2', ref: 'Crenshaw, As forças que agem sobre o navio (inglês)' },
+      { id: 't-04', phase: 'Base', title: 'Navegação (Miguens Vol. I) — Capítulo 1', ref: 'O problema da navegação' },
+      { id: 't-05', phase: 'Base', title: 'Navegação (Miguens Vol. I) — Capítulo 2', ref: 'A carta náutica' },
+      { id: 't-06', phase: 'Base', title: 'Legislação — LESTA (Lei nº 9.537/97)', ref: 'Texto inteiro' },
+      { id: 't-07', phase: 'Base', title: 'Legislação — RLESTA (Dec. nº 2.596/98)', ref: 'Texto inteiro' },
+      { id: 't-08', phase: 'Base', title: 'Legislação — Lei nº 14.813/2024', ref: 'Lei da praticagem — texto inteiro' },
+      { id: 't-09', phase: 'Base', title: 'Meteorologia (Lobo e Soares) — Capítulo 1', ref: 'Pressão, ventos e nuvens de tempestade' },
+      { id: 't-10', phase: 'Base', title: 'Meteorologia (Lobo e Soares) — Capítulo 2', ref: 'Pressão, ventos e nuvens de tempestade' },
+      { id: 't-11', phase: 'Base', title: 'Meteorologia (Lobo e Soares) — Capítulo 3', ref: 'Pressão, ventos e nuvens de tempestade' },
+      { id: 't-12', phase: 'Base', title: 'SMCP (IMO) — Introdução, Geral e Glossário', ref: 'Frases padrão da IMO (inglês)' },
+      { id: 't-13', phase: 'Base', title: 'SOLAS — Regra V/23.3.3 e Res. A.1045(27)', ref: 'Embarque do prático e escada (inglês)' },
+      { id: 't-14', phase: 'Base', title: 'Arte Naval — Capítulo 10', ref: 'Fonseca, Aparelhos de fundear e suspender' },
+      { id: 't-15', phase: 'Base', title: 'IMO Standards for Ship Manoeuvrability', ref: 'Seções 1 a 6 e info a bordo (inglês)' },
+      { id: 't-16', phase: 'Base', title: 'RIPEAM / COLREG — Parte A', ref: 'Definições e generalidades' },
+      { id: 't-17', phase: 'Base', title: 'RIPEAM / COLREG — Parte B', ref: 'Regras de governo e navegação' },
+      { id: 't-18', phase: 'Base', title: 'Arte Naval — Capítulo 12', ref: 'Fonseca, A manobra do navio' },
+      { id: 't-19', phase: 'Base', title: 'Lewis (PNA Vol. II) — Capítulo V', ref: 'Resistência ao avanço, seç. 1, 3, 4 e 5 (inglês)' },
+      { id: 't-20', phase: 'Base', title: 'Navegação (Miguens Vol. I) — Capítulo 3', ref: 'Agulhas, posição na costa e nav. estimada' },
+      { id: 't-21', phase: 'Base', title: 'Navegação (Miguens Vol. I) — Capítulo 4', ref: 'Agulhas, posição na costa e nav. estimada' },
+      { id: 't-22', phase: 'Base', title: 'Navegação (Miguens Vol. I) — Capítulo 5', ref: 'Agulhas, posição na costa e nav. estimada' },
+      { id: 't-23', phase: 'Base', title: 'RIPEAM / COLREG — Parte C', ref: 'Luzes e marcas' },
+      { id: 't-24', phase: 'Base', title: 'RIPEAM / COLREG — Parte D', ref: 'Sinais sonoros e luminosos' },
+      { id: 't-25', phase: 'Base', title: 'RIPEAM / COLREG — Parte E', ref: 'Isenções' },
+      { id: 't-26', phase: 'Base', title: 'Arte Naval — Capítulo 8', ref: 'Fonseca, Trabalhos do marinheiro e poleame' },
+      { id: 't-27', phase: 'Base', title: 'Arte Naval — Capítulo 9', ref: 'Fonseca, Trabalhos do marinheiro e poleame' },
+      { id: 't-28', phase: 'Base', title: 'Bridge Team Management (Swift & Bailey) — Capítulo 1', ref: 'Equipe do passadiço e planejamento (inglês)' },
+      { id: 't-29', phase: 'Base', title: 'Bridge Team Management (Swift & Bailey) — Capítulo 2', ref: 'Equipe do passadiço e planejamento (inglês)' },
+      { id: 't-30', phase: 'Base', title: 'Bridge Team Management (Swift & Bailey) — Capítulo 3', ref: 'Equipe do passadiço e planejamento (inglês)' },
+      { id: 't-31', phase: 'Base', title: 'Bridge Team Management (Swift & Bailey) — Capítulo 4', ref: 'Equipe do passadiço e planejamento (inglês)' },
+      { id: 't-32', phase: 'Base', title: 'Bridge Team Management (Swift & Bailey) — Capítulo 5', ref: 'Equipe do passadiço e planejamento (inglês)' },
+      { id: 't-33', phase: 'Base', title: 'Bridge Team Management (Swift & Bailey) — Capítulo 6', ref: 'Equipe do passadiço e planejamento (inglês)' },
+      { id: 't-34', phase: 'Base', title: 'Bridge Team Management (Swift & Bailey) — Capítulo 7', ref: 'Equipe do passadiço e planejamento (inglês)' },
+      { id: 't-35', phase: 'Base', title: 'Meteorologia (Lobo e Soares) — Capítulo 4', ref: 'Frentes, ciclones e cartas sinóticas' },
+      { id: 't-36', phase: 'Base', title: 'Meteorologia (Lobo e Soares) — Capítulo 5', ref: 'Frentes, ciclones e cartas sinóticas' },
+      { id: 't-37', phase: 'Base', title: 'Meteorologia (Lobo e Soares) — Capítulo 6', ref: 'Frentes, ciclones e cartas sinóticas' },
+      { id: 't-38', phase: 'Base', title: 'Rebocadores Portuários (Fragoso & Cajaty) — Capítulo 1', ref: 'Rebocadores portuários no Brasil' },
+      { id: 't-39', phase: 'Base', title: 'Rebocadores Portuários (Fragoso & Cajaty) — Capítulo 2', ref: 'Rebocadores portuários no Brasil' },
+      { id: 't-40', phase: 'Base', title: 'Rebocadores Portuários (Fragoso & Cajaty) — Capítulo 3', ref: 'Rebocadores portuários no Brasil' },
+      { id: 't-41', phase: 'Base', title: 'Rebocadores Portuários (Fragoso & Cajaty) — Capítulo 4', ref: 'Rebocadores portuários no Brasil' },
+      { id: 't-42', phase: 'Base', title: 'Rebocadores Portuários (Fragoso & Cajaty) — Capítulo 5', ref: 'Rebocadores portuários no Brasil' },
+      { id: 't-43', phase: 'Base', title: 'Rebocadores Portuários (Fragoso & Cajaty) — Capítulo 6', ref: 'Rebocadores portuários no Brasil' },
+      { id: 't-44', phase: 'Base', title: 'Lewis (PNA Vol. II) — Capítulo VI', ref: 'Propulsão e hélices, seç. 1, 2, 4, 6, 7 e 10 (inglês)' },
+      { id: 't-45', phase: 'Base', title: 'Código Internacional de Sinais (CIS) — Capítulo 1', ref: 'Explicações e regras gerais (inglês)' },
+      { id: 't-46', phase: 'Base', title: 'Código Internacional de Sinais (CIS) — Capítulo 2', ref: 'Capítulo 2 (inglês)' },
+      { id: 't-47', phase: 'Base', title: 'Código Internacional de Sinais (CIS) — Capítulo 3', ref: 'Capítulo 3 (inglês)' },
+      { id: 't-48', phase: 'Base', title: 'Código Internacional de Sinais (CIS) — Capítulo 4', ref: 'Capítulo 4 (inglês)' },
+      { id: 't-49', phase: 'Base', title: 'Código Internacional de Sinais (CIS) — Capítulo 7', ref: 'Capítulo 7 (inglês)' },
+      { id: 't-50', phase: 'Base', title: 'Código Internacional de Sinais (CIS) — Capítulo 8', ref: 'Capítulo 8 (inglês)' },
+      { id: 't-51', phase: 'Base', title: 'Código Internacional de Sinais (CIS) — Capítulo 10', ref: 'Capítulo 10 (inglês)' },
+      { id: 't-52', phase: 'Base', title: 'Código Internacional de Sinais (CIS) — Capítulo 11', ref: 'Capítulo 11 (inglês)' },
+      { id: 't-53', phase: 'Base', title: 'Código Internacional de Sinais (CIS) — Capítulo 12', ref: 'Capítulo 12 (inglês)' },
+      { id: 't-54', phase: 'Base', title: 'Código Internacional de Sinais (CIS) — Seção Geral', ref: 'Itens indicados no Anexo (inglês)' },
+      { id: 't-55', phase: 'Base', title: 'Código Internacional de Sinais (CIS) — Seção Médica', ref: 'Itens indicados no Anexo (inglês)' },
+      { id: 't-56', phase: 'Base', title: 'Código Internacional de Sinais (CIS) — Apêndices', ref: 'Apêndices 1, 2 e 4 (inglês)' },
+      { id: 't-57', phase: 'Base', title: 'Shiphandling (MacElrevey) — Capítulo 1', ref: 'Chegada e condução em canal (inglês)' },
+      { id: 't-58', phase: 'Base', title: 'Shiphandling (MacElrevey) — Capítulo 2', ref: 'Chegada e condução em canal (inglês)' },
+      { id: 't-59', phase: 'Base', title: 'NORMAM-311/DPC', ref: 'O serviço de praticagem — texto inteiro' },
+      { id: 't-60', phase: 'Base', title: 'Navegação (Miguens Vol. I) — Capítulo 6', ref: 'Linhas de segurança e águas restritas' },
+      { id: 't-61', phase: 'Base', title: 'Navegação (Miguens Vol. I) — Capítulo 7', ref: 'Linhas de segurança e águas restritas' },
+      { id: 't-62', phase: 'Base', title: 'Navegação (Miguens Vol. I) — Capítulo 8', ref: 'Linhas de segurança e águas restritas' },
+      { id: 't-63', phase: 'Base', title: 'Tribunal Marítimo — Lei nº 2.180/54', ref: 'Organização e competência — texto inteiro' },
+      { id: 't-64', phase: 'Base', title: 'NORMAM-302/DPC', ref: 'Inquéritos de acidentes e fatos da navegação' },
+      { id: 't-65', phase: 'Base', title: 'Shiphandling (MacElrevey) — Capítulo 3', ref: 'Aproximação, atracação e desatracação (inglês)' },
+      { id: 't-66', phase: 'Base', title: 'Shiphandling (MacElrevey) — Capítulo 4', ref: 'Aproximação, atracação e desatracação (inglês)' },
+      { id: 't-67', phase: 'Base', title: 'Shiphandling (MacElrevey) — Capítulo 5', ref: 'Aproximação, atracação e desatracação (inglês)' },
+      { id: 't-68', phase: 'Base', title: 'Shiphandling (MacElrevey) — Capítulo 6', ref: 'Aproximação, atracação e desatracação (inglês)' },
+      { id: 't-69', phase: 'Base', title: 'Shiphandling (MacElrevey) — Capítulo 7', ref: 'Aproximação, atracação e desatracação (inglês)' },
+      { id: 't-70', phase: 'Base', title: 'Navegação (Miguens Vol. I) — Capítulo 10', ref: 'Marés e correntes de maré' },
+      { id: 't-71', phase: 'Base', title: 'Lewis (PNA Vol. III) — Cap. IX (seç. 1, 3, 4 e 5)', ref: 'Estabilidade de rumo e governo (inglês)' },
+      { id: 't-72', phase: 'Base', title: 'Tug Use in Port (Hensen) — Capítulo 1', ref: 'Tipos de rebocador (inglês)' },
+      { id: 't-73', phase: 'Base', title: 'Tug Use in Port (Hensen) — Capítulo 2', ref: 'Tipos de rebocador (inglês)' },
+      { id: 't-74', phase: 'Base', title: 'NORMAM-601/DHN', ref: 'Balizamento e auxílios à navegação' },
+      { id: 't-75', phase: 'Base', title: 'Meteorologia (Lobo e Soares) — Capítulo 7', ref: 'Ondas, marés e correntes' },
+      { id: 't-76', phase: 'Base', title: 'Meteorologia (Lobo e Soares) — Capítulo 8', ref: 'Ondas, marés e correntes' },
+      { id: 't-77', phase: 'Base', title: 'Meteorologia (Lobo e Soares) — Capítulo 9', ref: 'Ondas, marés e correntes' },
+      { id: 't-78', phase: 'Base', title: 'Meteorologia (Lobo e Soares) — Capítulo 10', ref: 'Ondas, marés e correntes' },
+      { id: 't-79', phase: 'Base', title: 'Lewis (PNA Vol. III) — Cap. IX (seç. 6 e 10)', ref: 'Curva de giro, aceleração e parada (inglês)' },
+      { id: 't-80', phase: 'Base', title: 'Navegação (Miguens Vol. I) — Capítulo 13', ref: 'Faróis, boias e sinais' },
+      { id: 't-81', phase: 'Base', title: 'Tug Use in Port (Hensen) — Capítulo 3', ref: 'Como o rebocador ajuda e limites (inglês)' },
+      { id: 't-82', phase: 'Base', title: 'Tug Use in Port (Hensen) — Capítulo 4', ref: 'Como o rebocador ajuda e limites (inglês)' },
+      { id: 't-83', phase: 'Base', title: 'Lewis (PNA Vol. III) — Cap. IX (seç. 12 e 13)', ref: 'Vento, águas rasas e interação (inglês)' },
+      { id: 't-84', phase: 'Base', title: 'Navegação (Miguens Vol. I) — Capítulo 14', ref: 'Navegação radar' },
+      { id: 't-85', phase: 'Base', title: 'NORMAM-201/DPC — Capítulo 7', ref: 'Borda-livre e estabilidade (arts. 7.1–7.3, 7.10–7.14)' },
+      { id: 't-86', phase: 'Base', title: 'Publicações Náuticas da DHN', ref: 'Cartas, avisos, roteiro, listas e tábuas' },
+      { id: 't-87', phase: 'Base', title: 'Lewis (PNA Vol. III) — Cap. IX (seção 14)', ref: 'O leme por dentro (inglês)' },
+      { id: 't-88', phase: 'Base', title: 'Tug Use in Port (Hensen) — Capítulo 5', ref: 'Tração, interação e segurança (inglês)' },
+      { id: 't-89', phase: 'Base', title: 'Tug Use in Port (Hensen) — Capítulo 6', ref: 'Tração, interação e segurança (inglês)' },
+      { id: 't-90', phase: 'Base', title: 'NORMAM-202/DPC — Capítulo 11', ref: 'Regras especiais da navegação interior' },
+      { id: 't-91', phase: 'Base', title: 'Santos (Manobrabilidade séc. 21) — Cap. 2 e seç. 3.8', ref: 'Equação e forças no casco' },
+      { id: 't-92', phase: 'Base', title: 'Navegação (Miguens Vol. I) — Capítulo 11', ref: 'Instrumentos e publicações náuticas' },
+      { id: 't-93', phase: 'Base', title: 'Navegação (Miguens Vol. I) — Capítulo 12', ref: 'Instrumentos e publicações náuticas' },
+      { id: 't-94', phase: 'Base', title: 'NORMAM-204/DPC', ref: 'Tráfego e permanência de embarcações' },
+      { id: 't-95', phase: 'Base', title: 'Navegação (Miguens Vol. III) — Capítulo 45', ref: 'Meteorologia para navegantes' },
+      { id: 't-96', phase: 'Base', title: 'Arte Naval — Capítulo 3', ref: 'Fonseca, Classificação dos navios' },
+      { id: 't-97', phase: 'Base', title: 'Radioperador Geral — Unidade 1', ref: 'Princípios das radiocomunicações' },
+      { id: 't-98', phase: 'Base', title: 'NORMAM-224/DPC', ref: 'Folga abaixo da quilha (UKC)' },
+      { id: 't-99', phase: 'Base', title: 'Santos (Manobrabilidade séc. 21) — Capítulo 4', ref: 'Estabilidade de rumo e zigue-zague' },
+      { id: 't-100', phase: 'Base', title: 'Santos (Manobrabilidade séc. 21) — Capítulo 5', ref: 'Estabilidade de rumo e zigue-zague' },
+      { id: 't-101', phase: 'Base', title: 'Shiphandling (MacElrevey) — Capítulo 8', ref: 'Fundeio e manobra com âncoras (inglês)' },
+      { id: 't-102', phase: 'Base', title: 'IMO — Radar, AIS e ECDIS', ref: 'Padrões de desempenho (inglês)' },
+      { id: 't-103', phase: 'Base', title: 'Arte Naval — Capítulo 11', ref: 'Fonseca, Aparelho de governo, mastreação e carga' },
+      { id: 't-104', phase: 'Base', title: 'Santos (Manobrabilidade séc. 21) — Capítulo 6', ref: 'Curva de giro, parada e marcha a ré' },
+      { id: 't-105', phase: 'Base', title: 'Santos (Manobrabilidade séc. 21) — Capítulo 7', ref: 'Curva de giro, parada e marcha a ré' },
+      { id: 't-106', phase: 'Base', title: 'ICS Bridge Procedures Guide — Capítulo 2', ref: 'Organização do passadiço e praticagem (inglês)' },
+      { id: 't-107', phase: 'Base', title: 'ICS Bridge Procedures Guide — Capítulo 3', ref: 'Organização do passadiço e praticagem (inglês)' },
+      { id: 't-108', phase: 'Base', title: 'ICS Bridge Procedures Guide — Capítulo 5', ref: 'Organização do passadiço e praticagem (inglês)' },
+      { id: 't-109', phase: 'Base', title: 'ICS Bridge Procedures Guide — Capítulo 6', ref: 'Organização do passadiço e praticagem (inglês)' },
+      { id: 't-110', phase: 'Base', title: 'Estabilidade dos Rebocadores — Capítulo 2', ref: 'Hensen e Van der Laan' },
+      { id: 't-111', phase: 'Base', title: 'Radioperador Geral — Unidade 2', ref: 'Socorro e salvamento: o GMDSS' },
+      { id: 't-112', phase: 'Base', title: 'Radioperador Geral — Unidade 3', ref: 'Socorro e salvamento: o GMDSS' },
+      { id: 't-113', phase: 'Base', title: 'Santos (Manobrabilidade séc. 21) — Capítulo 8', ref: 'Vento, corrente e ondas sobre o navio' },
+      { id: 't-114', phase: 'Base', title: 'Marine Pilotage (Nayak) — Capítulo 3', ref: 'Embarque do prático e MPX (inglês)' },
+      { id: 't-115', phase: 'Base', title: 'Marine Pilotage (Nayak) — Capítulo 4', ref: 'Embarque do prático e MPX (inglês)' },
+      { id: 't-116', phase: 'Base', title: 'Marine Pilotage (Nayak) — Capítulo 13', ref: 'Manobra dentro do porto (inglês)' },
+      { id: 't-117', phase: 'Base', title: 'Marine Pilotage (Nayak) — Capítulo 14', ref: 'Manobra dentro do porto (inglês)' },
+      { id: 't-118', phase: 'Base', title: 'Marine Pilotage (Nayak) — Capítulo 15', ref: 'Manobra dentro do porto (inglês)' },
+      { id: 't-119', phase: 'Base', title: 'Marine Pilotage (Nayak) — Capítulo 16', ref: 'Manobra dentro do porto (inglês)' },
+      { id: 't-120', phase: 'Base', title: 'Marine Pilotage (Nayak) — Capítulo 17', ref: 'Manobra dentro do porto (inglês)' },
+      { id: 't-121', phase: 'Base', title: 'Meteorologia (Lobo e Soares) — Capítulo 11', ref: 'Climatologia, cartas-piloto e nav. meteo.' },
+      { id: 't-122', phase: 'Base', title: 'Meteorologia (Lobo e Soares) — Capítulo 12', ref: 'Climatologia, cartas-piloto e nav. meteo.' },
+      { id: 't-123', phase: 'Base', title: 'Meteorologia (Lobo e Soares) — Capítulo 13', ref: 'Climatologia, cartas-piloto e nav. meteo.' },
+      { id: 't-124', phase: 'Base', title: 'Meteorologia (Lobo e Soares) — Capítulo 14', ref: 'Climatologia, cartas-piloto e nav. meteo.' },
+      { id: 't-125', phase: 'Base', title: 'Meteorologia (Lobo e Soares) — Capítulo 15', ref: 'Climatologia, cartas-piloto e nav. meteo.' },
+      { id: 't-126', phase: 'Base', title: 'Portaria 37/MB, SAR e NORMAM-112/DPC', ref: 'Autoridade Marítima, busca/salvamento e cerimonial' },
+      { id: 't-127', phase: 'Base', title: 'Marine Pilotage (Nayak) — Capítulo 5', ref: 'Entrada em águas de praticagem e canal (inglês)' },
+      { id: 't-128', phase: 'Base', title: 'Marine Pilotage (Nayak) — Capítulo 6', ref: 'Entrada em águas de praticagem e canal (inglês)' },
+      { id: 't-129', phase: 'Base', title: 'Santos (Manobrabilidade séc. 21) — Capítulo 9', ref: 'Águas rasas, canais e interação entre navios' },
+      { id: 't-130', phase: 'Base', title: 'Santos (Manobrabilidade séc. 21) — Capítulo 10', ref: 'Águas rasas, canais e interação entre navios' },
+      { id: 't-131', phase: 'Base', title: 'Shiphandling (MacElrevey) — Capítulo 9', ref: 'Manobras especiais e relação com cmdte. (inglês)' },
+      { id: 't-132', phase: 'Base', title: 'Shiphandling (MacElrevey) — Capítulo 10', ref: 'Manobras especiais e relação com cmdte. (inglês)' },
+      { id: 't-133', phase: 'Base', title: 'Shiphandling (MacElrevey) — Capítulo 11', ref: 'Manobras especiais e relação com cmdte. (inglês)' },
+      { id: 't-134', phase: 'Base', title: 'Shiphandling (MacElrevey) — Capítulo 12', ref: 'Manobras especiais e relação com cmdte. (inglês)' },
+      { id: 't-135', phase: 'Base', title: 'SOLAS — Capítulo V', ref: 'Segurança da navegação (inglês)' },
+      { id: 't-136', phase: 'Base', title: 'IMO — Treinamento e certificação de práticos', ref: 'Recomendações (inglês)' },
+      { id: 't-137', phase: 'Base', title: 'Registro e Transporte Aquaviário', ref: 'Leis 7.652/88, 9.432/97, 7.642/87 e Dec. 2.256/97' },
+      { id: 't-138', phase: 'Base', title: 'Santos (Manobrabilidade séc. 21) — Capítulo 11', ref: 'Manobras especiais' },
+      { id: 't-139', phase: 'Base', title: 'Tug Use in Port (Hensen) — Capítulo 7', ref: 'Equipamento de reboque e escolta (inglês)' },
+      { id: 't-140', phase: 'Base', title: 'Tug Use in Port (Hensen) — Capítulo 9', ref: 'Equipamento de reboque e escolta (inglês)' },
+      { id: 't-141', phase: 'Base', title: 'IMO — Explanatory Notes (Manoeuvrability) — Capítulo 1', ref: 'Notas explicativas (inglês)' },
+      { id: 't-142', phase: 'Base', title: 'IMO — Explanatory Notes (Manoeuvrability) — Capítulo 2', ref: 'Notas explicativas (inglês)' },
+      { id: 't-143', phase: 'Base', title: 'IMO — Explanatory Notes (Manoeuvrability) — Capítulo 3', ref: 'Notas explicativas (inglês)' },
+      { id: 't-144', phase: 'Base', title: 'NORMAM-511/DHN', ref: 'Cartas, publicações e avisos-rádio' },
+      { id: 't-145', phase: 'Base', title: 'NORMAM-701/DHN', ref: 'Meteorologia marítima' },
+      { id: 't-146', phase: 'Base', title: 'Lei dos Portos (12.815/13) e LC 97/99', ref: 'Capítulos indicados e art. 17' },
+      { id: 't-147', phase: 'Base', title: 'NORMAM-602/DHN', ref: 'Serviço de tráfego de embarcações (VTS)' },
+      { id: 't-148', phase: 'Base', title: 'IMO — Situações perigosas em mau tempo', ref: 'Revised Guidance, seções 1, 3 e 4 (inglês)' },
+      { id: 't-149', phase: 'Base', title: 'Practical Ship Hydrodynamics (Bertram) — Capítulo 2', ref: 'Hélices, resistência e propulsão (inglês)' },
+      { id: 't-150', phase: 'Base', title: 'Practical Ship Hydrodynamics (Bertram) — Capítulo 3', ref: 'Hélices, resistência e propulsão (inglês)' },
+      { id: 't-151', phase: 'Base', title: 'Navegação Integrada (Bento) — Capítulo 1', ref: 'Navegação precisa e AIS' },
+      { id: 't-152', phase: 'Base', title: 'Navegação Integrada (Bento) — Capítulo 2', ref: 'Navegação precisa e AIS' },
+      { id: 't-153', phase: 'Base', title: 'Marine Pilotage (Nayak) — Capítulo 18', ref: 'Emergências e operações especiais (inglês)' },
+      { id: 't-154', phase: 'Base', title: 'Marine Pilotage (Nayak) — Capítulo 19', ref: 'Emergências e operações especiais (inglês)' },
+      { id: 't-155', phase: 'Base', title: 'Política Marítima e Política Nacional de Defesa', ref: 'Decreto nº 12.481/2025 e PND' },
+      { id: 't-156', phase: 'Base', title: 'Meteorologia (Ynoue & Reboita) — Capítulo 1', ref: 'Atmosfera: temperatura, umidade e vento' },
+      { id: 't-157', phase: 'Base', title: 'Meteorologia (Ynoue & Reboita) — Capítulo 2', ref: 'Atmosfera: temperatura, umidade e vento' },
+      { id: 't-158', phase: 'Base', title: 'Meteorologia (Ynoue & Reboita) — Capítulo 3', ref: 'Atmosfera: temperatura, umidade e vento' },
+      { id: 't-159', phase: 'Base', title: 'Meteorologia (Ynoue & Reboita) — Capítulo 4', ref: 'Atmosfera: temperatura, umidade e vento' },
+      { id: 't-160', phase: 'Base', title: 'Meteorologia (Ynoue & Reboita) — Capítulo 5', ref: 'Atmosfera: temperatura, umidade e vento' },
+      { id: 't-161', phase: 'Base', title: 'Meteorologia (Ynoue & Reboita) — Capítulo 6', ref: 'Atmosfera: temperatura, umidade e vento' },
+      { id: 't-162', phase: 'Base', title: 'CONAPRA — Acessos Náuticos — Capítulo 2', ref: 'Planejamento portuário e risco no porto' },
+      { id: 't-163', phase: 'Base', title: 'CONAPRA — Acessos Náuticos — Capítulo 8', ref: 'Planejamento portuário e risco no porto' },
+      { id: 't-164', phase: 'Base', title: 'Navegação Integrada (Bento) — Capítulo 3', ref: 'Navegação integrada e protegida' },
+      { id: 't-165', phase: 'Base', title: 'Navegação Integrada (Bento) — Capítulo 4', ref: 'Navegação integrada e protegida' },
+      { id: 't-166', phase: 'Base', title: 'IMO — Guidelines on Fatigue', ref: 'Fadiga a bordo — texto inteiro (inglês)' },
+      { id: 't-167', phase: 'Base', title: 'Meteorologia (Ynoue & Reboita) — Capítulo 7', ref: 'Sistemas do tempo, previsão e clima' },
+      { id: 't-168', phase: 'Base', title: 'Meteorologia (Ynoue & Reboita) — Capítulo 8', ref: 'Sistemas do tempo, previsão e clima' },
+      { id: 't-169', phase: 'Base', title: 'Meteorologia (Ynoue & Reboita) — Capítulo 9', ref: 'Sistemas do tempo, previsão e clima' },
+      { id: 't-170', phase: 'Base', title: 'Meteorologia (Ynoue & Reboita) — Capítulo 10', ref: 'Sistemas do tempo, previsão e clima' },
+      { id: 't-171', phase: 'Base', title: 'Meteorologia (Ynoue & Reboita) — Capítulo 11', ref: 'Sistemas do tempo, previsão e clima' },
+      { id: 't-172', phase: 'Base', title: 'Meteorologia (Ynoue & Reboita) — Capítulo 12', ref: 'Sistemas do tempo, previsão e clima' },
+      { id: 't-173', phase: 'Base', title: 'Meteorologia (Ynoue & Reboita) — Capítulo 13', ref: 'Sistemas do tempo, previsão e clima' },
+      { id: 't-174', phase: 'Base', title: 'Practical Ship Hydrodynamics (Bertram) — Cap. 6', ref: 'Manobra e lemes (inglês)' },
+      { id: 't-175', phase: 'Base', title: 'Livingstone — Shiphandling — Capítulo 1', ref: 'Emoção, pressão e distração (inglês)' },
+      { id: 't-176', phase: 'Base', title: 'Livingstone — Shiphandling — Capítulo 3', ref: 'Emoção, pressão e distração (inglês)' },
+      { id: 't-177', phase: 'Base', title: 'Livingstone — Shiphandling — Capítulo 11', ref: 'Emoção, pressão e distração (inglês)' },
+      { id: 't-178', phase: 'Base', title: 'Livingstone — Shiphandling — Capítulo 12', ref: 'Emoção, pressão e distração (inglês)' },
+      { id: 't-179', phase: 'Base', title: 'Glossário das Forças Armadas (MD35-G-01)', ref: 'Consulta' },
+      { id: 't-180', phase: 'Base', title: 'Mooring and Anchoring (Clark) — Capítulo 6', ref: 'Âncora e amarra (inglês)' },
+      { id: 't-181', phase: 'Base', title: 'Navegação (Miguens Vol. III) — Capítulo 37', ref: 'Satélites e técnicas modernas' },
+      { id: 't-182', phase: 'Base', title: 'Navegação (Miguens Vol. III) — Capítulo 38', ref: 'Satélites e técnicas modernas' },
+      { id: 't-183', phase: 'Base', title: 'Declaração Universal dos Direitos Humanos', ref: 'Texto inteiro' },
+      { id: 't-184', phase: 'Base', title: 'Santos (Hidrodinâmica e Ondas) — Capítulo 3', ref: 'O navio nas ondas' },
+      { id: 't-185', phase: 'Base', title: 'Santos (Hidrodinâmica e Ondas) — Capítulo 4', ref: 'O navio nas ondas' },
+      { id: 't-186', phase: 'Base', title: 'PIANC — Hydro/Meteo Information — Capítulo 2', ref: 'Dados do mar e do tempo no porto (inglês)' },
+      { id: 't-187', phase: 'Base', title: 'PIANC — Hydro/Meteo Information — Capítulo 3', ref: 'Dados do mar e do tempo no porto (inglês)' },
+      { id: 't-188', phase: 'Base', title: 'PIANC — Hydro/Meteo Information — Capítulo 4', ref: 'Dados do mar e do tempo no porto (inglês)' },
+      { id: 't-189', phase: 'Base', title: 'PIANC — Hydro/Meteo Information — Capítulo 5', ref: 'Dados do mar e do tempo no porto (inglês)' },
+      { id: 't-190', phase: 'Base', title: 'PIANC — Hydro/Meteo Information — Capítulo 6', ref: 'Dados do mar e do tempo no porto (inglês)' },
+      { id: 't-191', phase: 'Base', title: 'PIANC — Harbour Approach Channels — Capítulo 1', ref: 'Projeto de canais de acesso (inglês)' },
+      { id: 't-192', phase: 'Base', title: 'PIANC — Harbour Approach Channels — Capítulo 2', ref: 'Projeto de canais de acesso (inglês)' },
+      { id: 't-193', phase: 'Base', title: 'PIANC — Harbour Approach Channels — Capítulo 3', ref: 'Projeto de canais de acesso (inglês)' },
+      { id: 't-194', phase: 'Base', title: 'Ship Resistance and Flow (Larsson & Raven) — Cap. 1', ref: 'Base e semelhança (inglês)' },
+      { id: 't-195', phase: 'Base', title: 'Ship Resistance and Flow (Larsson & Raven) — Cap. 2', ref: 'Base e semelhança (inglês)' },
+      { id: 't-196', phase: 'Base', title: 'Ship Resistance and Flow (Larsson & Raven) — Cap. 3', ref: 'Base e semelhança (inglês)' },
+      { id: 't-197', phase: 'Base', title: 'Ship Resistance and Flow (Larsson & Raven) — Cap. 4', ref: 'Base e semelhança (inglês)' },
+      { id: 't-198', phase: 'Base', title: 'Navegação (Miguens Vol. III) — Capítulo 40', ref: 'Navegação em rios e com mau tempo' },
+      { id: 't-199', phase: 'Base', title: 'Navegação (Miguens Vol. III) — Capítulo 42', ref: 'Navegação em rios e com mau tempo' },
+      { id: 't-200', phase: 'Base', title: 'IMO — Ship/Port Interface', ref: 'Lista de publicações (inglês)' },
+      { id: 't-201', phase: 'Base', title: 'Ship Resistance and Flow (Larsson & Raven) — Cap. 5', ref: 'Resistência de ondas (inglês)' },
+      { id: 't-202', phase: 'Base', title: 'MARPOL 73/78 (Decreto nº 2.508/98)', ref: 'Poluição por navios — texto inteiro' },
+      { id: 't-203', phase: 'Base', title: 'Santos (Hidrodinâmica e Ondas) — Capítulo 1', ref: 'Teoria das ondas e abatimento' },
+      { id: 't-204', phase: 'Base', title: 'Santos (Hidrodinâmica e Ondas) — Capítulo 2', ref: 'Teoria das ondas e abatimento' },
+      { id: 't-205', phase: 'Base', title: 'Santos (Hidrodinâmica e Ondas) — Capítulo 5', ref: 'Teoria das ondas e abatimento' },
+      { id: 't-206', phase: 'Base', title: 'Santos (Hidrodinâmica e Ondas) — Capítulo 6', ref: 'Teoria das ondas e abatimento' },
+      { id: 't-207', phase: 'Base', title: 'Ship Resistance and Flow (Larsson & Raven) — Cap. 6', ref: 'Resistência viscosa e medição (inglês)' },
+      { id: 't-208', phase: 'Base', title: 'Ship Resistance and Flow (Larsson & Raven) — Cap. 7', ref: 'Resistência viscosa e medição (inglês)' },
+      { id: 't-209', phase: 'Base', title: 'Ship Resistance and Flow (Larsson & Raven) — Cap. 8', ref: 'Resistência viscosa e medição (inglês)' },
+      { id: 't-210', phase: 'Base', title: 'Direito Processual Marítimo (Pimenta) — Cap. 1', ref: 'Capítulos 1 a 5 e 7 a 11' },
+      { id: 't-211', phase: 'Base', title: 'Direito Processual Marítimo (Pimenta) — Cap. 2', ref: 'Capítulos 1 a 5 e 7 a 11' },
+      { id: 't-212', phase: 'Base', title: 'Direito Processual Marítimo (Pimenta) — Cap. 3', ref: 'Capítulos 1 a 5 e 7 a 11' },
+      { id: 't-213', phase: 'Base', title: 'Direito Processual Marítimo (Pimenta) — Cap. 4', ref: 'Capítulos 1 a 5 e 7 a 11' },
+      { id: 't-214', phase: 'Base', title: 'Direito Processual Marítimo (Pimenta) — Cap. 5', ref: 'Capítulos 1 a 5 e 7 a 11' },
+      { id: 't-215', phase: 'Base', title: 'Direito Processual Marítimo (Pimenta) — Cap. 7', ref: 'Capítulos 1 a 5 e 7 a 11' },
+      { id: 't-216', phase: 'Base', title: 'Direito Processual Marítimo (Pimenta) — Cap. 8', ref: 'Capítulos 1 a 5 e 7 a 11' },
+      { id: 't-217', phase: 'Base', title: 'Direito Processual Marítimo (Pimenta) — Cap. 9', ref: 'Capítulos 1 a 5 e 7 a 11' },
+      { id: 't-218', phase: 'Base', title: 'Direito Processual Marítimo (Pimenta) — Cap. 10', ref: 'Capítulos 1 a 5 e 7 a 11' },
+      { id: 't-219', phase: 'Base', title: 'Direito Processual Marítimo (Pimenta) — Cap. 11', ref: 'Capítulos 1 a 5 e 7 a 11' },
+      { id: 't-220', phase: 'Base', title: 'PIANC — Ship Dimensions — Capítulo 1', ref: 'Dimensões dos navios (inglês)' },
+      { id: 't-221', phase: 'Base', title: 'PIANC — Ship Dimensions — Capítulo 2', ref: 'Dimensões dos navios (inglês)' },
+      { id: 't-222', phase: 'Base', title: 'IMO — Posicionamento Dinâmico (DP)', ref: 'Guidelines DP e treinamento (inglês)' },
+      { id: 't-223', phase: 'Base', title: 'NORMAM-501/DHN', ref: 'Levantamentos hidrográficos' },
+      { id: 't-224', phase: 'Base', title: 'Economia Marítima (Stopford) — Parte 1', ref: 'Transporte e mercado' },
+      { id: 't-225', phase: 'Base', title: 'Economia Marítima (Stopford) — Parte 2', ref: 'Transporte e mercado' },
+      { id: 't-226', phase: 'Base', title: 'Economia Marítima (Stopford) — Parte 3', ref: 'Companhias e cargas' },
+      { id: 't-227', phase: 'Base', title: 'Economia Marítima (Stopford) — Parte 4', ref: 'Companhias e cargas (cap. 9 só 9.6)' },
+      { id: 't-228', phase: 'Base', title: 'Economia Marítima (Stopford) — Parte 5', ref: 'Frota, regulação e previsões' },
+      { id: 't-229', phase: 'Base', title: 'Economia Marítima (Stopford) — Parte 6', ref: 'Frota, regulação e previsões' }
     ];
 
     function uid(prefix = 'id') {
@@ -780,35 +1012,8 @@
         { id: 'chap-an-2', subjectId: 'subj-an-1', name: 'Cap. 2 - Dimensões e Deslocamento' }
       ],
       summaries: [],
-      trail: [
-        {
-          id: 'les-an-1',
-          subjectId: 'subj-an-1',
-          chapterId: 'chap-an-1',
-          title: 'Aula 1 — Arte Naval Cap. 1',
-          status: 'done',
-          date: '',
-          notes: 'Ponto de partida da trilha.'
-        },
-        {
-          id: 'les-an-2',
-          subjectId: 'subj-an-1',
-          chapterId: 'chap-an-1',
-          title: 'Aula 2 — Arte Naval Cap. 1',
-          status: 'done',
-          date: '',
-          notes: 'Ponto de partida da trilha.'
-        },
-        {
-          id: 'les-an-3',
-          subjectId: 'subj-an-1',
-          chapterId: 'chap-an-1',
-          title: 'Aula 3 — Arte Naval Cap. 1',
-          status: 'done',
-          date: '',
-          notes: 'Ponto de partida da trilha.'
-        }
-      ],
+      trailItems: null, // Lista editável da trilha (inicializada a partir de TRAIL_PLAN)
+      trailProgress: {}, // { 't-01': { site: true, study: true, genQ: false, solveQ: false, audio: false } }
       questions: [
         {
           id: 'q-demo-1',
@@ -858,11 +1063,13 @@
     let activeScope = { type: 'all', id: null };
     let statusFilter = 'all';
     let typeFilter = 'all';
+    let trailFilter = 'all'; // all | pending | done
+    let trailSearch = '';
     let editingSubjectId = null;
     let editingChapterId = null;
     let editingSummaryId = null;
     let editingQuestionId = null;
-    let editingLessonId = null;
+    let editingTrailItemId = null;
     let trailViewActive = false;
     let tempQuestionImage = '';
     let sessionActive = false;
@@ -878,7 +1085,6 @@
     const GH_CONFIG_KEY = 'pscpp_questoes_hub_gh_config_v1';
     const GH_DATA_FILE = 'questoes-padrao.json';
 
-    // Status de sincronização (exposto em window para o módulo)
     window.setSyncStatus = function setSyncStatus(status, text) {
       const dot = document.getElementById('sync-status-dot');
       const label = document.getElementById('sync-status-text');
@@ -911,13 +1117,7 @@
             if (!Array.isArray(parsed.subjects)) parsed.subjects = [];
             if (!Array.isArray(parsed.chapters)) parsed.chapters = [];
             if (!Array.isArray(parsed.summaries)) parsed.summaries = [];
-            if (!Array.isArray(parsed.trail)) {
-              parsed.trail = [
-                { id: 'les-an-1', subjectId: 'subj-an-1', chapterId: 'chap-an-1', title: 'Aula 1 — Arte Naval Cap. 1', status: 'done', date: '', notes: 'Ponto de partida da trilha.' },
-                { id: 'les-an-2', subjectId: 'subj-an-1', chapterId: 'chap-an-1', title: 'Aula 2 — Arte Naval Cap. 1', status: 'done', date: '', notes: 'Ponto de partida da trilha.' },
-                { id: 'les-an-3', subjectId: 'subj-an-1', chapterId: 'chap-an-1', title: 'Aula 3 — Arte Naval Cap. 1', status: 'done', date: '', notes: 'Ponto de partida da trilha.' }
-              ];
-            }
+            if (!parsed.trailProgress || typeof parsed.trailProgress !== 'object') parsed.trailProgress = {};
             if (!Array.isArray(parsed.questions)) parsed.questions = [];
             if (!Array.isArray(parsed.expandedAreas)) parsed.expandedAreas = ['area-2'];
             if (!Array.isArray(parsed.expandedSubjects)) parsed.expandedSubjects = [];
@@ -929,741 +1129,533 @@
       }
     }
 
-    // ==================== SINCRONIZAÇÃO VIA GITHUB ====================
-    function getGithubConfig() {
-      try {
-        const raw = localStorage.getItem(GH_CONFIG_KEY);
-        return raw ? JSON.parse(raw) : { user: '', repo: 'pscpp-questoes-hub', token: '' };
-      } catch (e) {
-        return { user: '', repo: 'pscpp-questoes-hub', token: '' };
+    // ==================== TRILHA DINÂMICA (CICLO DE 5 PASSOS) ====================
+    function getTrailItems() {
+      if (!Array.isArray(state.trailItems) || state.trailItems.length === 0) {
+        state.trailItems = TRAIL_PLAN.map(item => ({ ...item }));
       }
+      return state.trailItems;
     }
 
-    function updateGithubBadge() {
-      const cfg = getGithubConfig();
-      const connected = !!(cfg.user && cfg.repo && cfg.token);
-      const pill = document.getElementById('gh-status-pill');
-      if (pill) {
-        pill.textContent = connected ? 'Conectado' : 'Não configurado';
-        pill.className = 'px-2.5 py-0.5 rounded-full text-[10px] font-bold ' + (
-          connected
-            ? 'bg-emerald-100 text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-300'
-            : 'bg-slate-200 text-slate-600 dark:bg-slate-700 dark:text-slate-300'
-        );
-      }
-      if (connected) {
-        window.setSyncStatus('synced', `GitHub: ${cfg.repo}`);
+    function openTrailItemModal(itemId = null, insertAfterIndex = null) {
+      const items = getTrailItems();
+      editingTrailItemId = itemId;
+      const modalTitle = document.getElementById('modal-trail-item-title');
+      const titleInput = document.getElementById('trail-item-title');
+      const refInput = document.getElementById('trail-item-ref');
+      const phaseInput = document.getElementById('trail-item-phase');
+      const posInput = document.getElementById('trail-item-pos');
+
+      if (itemId) {
+        const idx = items.findIndex(x => x.id === itemId);
+        const item = items[idx];
+        if (!item) return;
+        modalTitle.textContent = 'Editar Item da Trilha';
+        titleInput.value = item.title || '';
+        refInput.value = item.ref || '';
+        phaseInput.value = item.phase || 'Base';
+        posInput.value = idx + 1;
+        posInput.max = items.length;
       } else {
-        window.setSyncStatus('idle', 'Sincronizar via GitHub');
+        modalTitle.textContent = insertAfterIndex !== null ? `Inserir Item após #${insertAfterIndex + 1}` : 'Novo Item na Trilha';
+        titleInput.value = '';
+        refInput.value = '';
+        phaseInput.value = 'Base';
+        const defaultPos = insertAfterIndex !== null ? insertAfterIndex + 2 : items.length + 1;
+        posInput.value = defaultPos;
+        posInput.max = items.length + 1;
       }
+
+      openModal('modal-trail-item');
     }
 
-    function openGithubSyncModal() {
-      const cfg = getGithubConfig();
-      document.getElementById('gh-user').value = cfg.user || '';
-      document.getElementById('gh-repo').value = cfg.repo || 'pscpp-questoes-hub';
-      document.getElementById('gh-token').value = cfg.token || '';
-      updateGithubBadge();
-      openModal('modal-github-sync');
-    }
+    function saveTrailItem() {
+      const items = getTrailItems();
+      const title = document.getElementById('trail-item-title').value.trim();
+      const ref = document.getElementById('trail-item-ref').value.trim();
+      const phase = document.getElementById('trail-item-phase').value || 'Base';
+      const rawPos = parseInt(document.getElementById('trail-item-pos').value, 10);
 
-    function saveGithubConfig() {
-      const user = document.getElementById('gh-user').value.trim();
-      const repo = document.getElementById('gh-repo').value.trim();
-      const token = document.getElementById('gh-token').value.trim();
-      if (!user || !repo || !token) {
-        showToast('Preencha usuário, repositório e token.', 'error');
+      if (!title) {
+        showToast('Informe o nome do item.', 'error');
         return;
       }
-      localStorage.setItem(GH_CONFIG_KEY, JSON.stringify({ user, repo, token }));
-      updateGithubBadge();
-      showToast('Configuração do GitHub salva!');
-    }
 
-    function clearGithubConfig() {
-      localStorage.removeItem(GH_CONFIG_KEY);
-      document.getElementById('gh-token').value = '';
-      updateGithubBadge();
-      showToast('Token removido deste navegador', 'info');
-    }
-
-    function utf8ToBase64(str) {
-      const bytes = new TextEncoder().encode(str);
-      let binary = '';
-      bytes.forEach(b => { binary += String.fromCharCode(b); });
-      return btoa(binary);
-    }
-
-    function base64ToUtf8(b64) {
-      const clean = b64.replace(/\s+/g, '');
-      const binary = atob(clean);
-      const bytes = new Uint8Array(binary.length);
-      for (let i = 0; i < binary.length; i++) bytes[i] = binary.charCodeAt(i);
-      return new TextDecoder().decode(bytes);
-    }
-
-    function setGhButtonsBusy(busy) {
-      ['btn-gh-push', 'btn-gh-merge', 'btn-gh-replace'].forEach(id => {
-        const el = document.getElementById(id);
-        if (el) el.disabled = busy;
-      });
-    }
-
-    async function githubPushData() {
-      const cfg = getGithubConfig();
-      if (!cfg.user || !cfg.repo || !cfg.token) {
-        showToast('Salve primeiro usuário, repositório e token.', 'error');
-        return;
-      }
-      const apiUrl = `https://api.github.com/repos/${cfg.user}/${cfg.repo}/contents/${GH_DATA_FILE}`;
-      const headers = {
-        'Authorization': `Bearer ${cfg.token}`,
-        'Accept': 'application/vnd.github+json',
-        'Content-Type': 'application/json'
-      };
-
-      setGhButtonsBusy(true);
-      window.setSyncStatus('syncing', 'Enviando para GitHub...');
-      try {
-        // Verifica se o arquivo já existe para obter o SHA
-        let sha = undefined;
-        const getRes = await fetch(apiUrl, { headers });
-        if (getRes.ok) {
-          const existing = await getRes.json();
-          sha = existing.sha;
+      if (editingTrailItemId) {
+        const idx = items.findIndex(x => x.id === editingTrailItemId);
+        if (idx === -1) return;
+        const item = items[idx];
+        item.title = title;
+        item.ref = ref;
+        item.phase = phase;
+        const targetIdx = Math.max(0, Math.min(items.length - 1, (isNaN(rawPos) ? idx + 1 : rawPos) - 1));
+        if (targetIdx !== idx) {
+          items.splice(idx, 1);
+          items.splice(targetIdx, 0, item);
         }
-
-        const body = {
-          message: `sync: atualiza ${GH_DATA_FILE} (${new Date().toLocaleString('pt-BR')})`,
-          content: utf8ToBase64(JSON.stringify(state, null, 2))
-        };
-        if (sha) body.sha = sha;
-
-        const putRes = await fetch(apiUrl, {
-          method: 'PUT',
-          headers,
-          body: JSON.stringify(body)
-        });
-
-        if (!putRes.ok) {
-          const errData = await putRes.json().catch(() => ({}));
-          throw new Error(errData.message || `HTTP ${putRes.status}`);
-        }
-
-        window.setSyncStatus('synced', `GitHub: ${cfg.repo}`);
-        showToast('Questões enviadas para o GitHub!');
-      } catch (err) {
-        console.error('Erro GitHub Push:', err);
-        window.setSyncStatus('error', 'Erro no envio GitHub');
-        showToast(`Erro ao enviar: ${err.message}`, 'error');
-      } finally {
-        setGhButtonsBusy(false);
+        showToast('Item atualizado e trilha renumerada!');
+      } else {
+        const newItem = { id: uid('t'), phase, title, ref };
+        const targetIdx = Math.max(0, Math.min(items.length, (isNaN(rawPos) ? items.length + 1 : rawPos) - 1));
+        items.splice(targetIdx, 0, newItem);
+        showToast('Item inserido e trilha renumerada!');
       }
-    }
 
-    async function githubPullData(mode) {
-      const cfg = getGithubConfig();
-      if (!cfg.user || !cfg.repo || !cfg.token) {
-        showToast('Salve primeiro usuário, repositório e token.', 'error');
-        return;
-      }
-      const apiUrl = `https://api.github.com/repos/${cfg.user}/${cfg.repo}/contents/${GH_DATA_FILE}`;
-      const headers = {
-        'Authorization': `Bearer ${cfg.token}`,
-        'Accept': 'application/vnd.github+json'
-      };
-
-      setGhButtonsBusy(true);
-      window.setSyncStatus('syncing', 'Baixando do GitHub...');
-      try {
-        const res = await fetch(apiUrl + `?t=${Date.now()}`, { headers });
-        if (!res.ok) {
-          if (res.status === 404) throw new Error(`Arquivo ${GH_DATA_FILE} ainda não existe no repositório.`);
-          const errData = await res.json().catch(() => ({}));
-          throw new Error(errData.message || `HTTP ${res.status}`);
-        }
-        const fileData = await res.json();
-        const remote = JSON.parse(base64ToUtf8(fileData.content || ''));
-
-        if (mode === 'replace') {
-          window.applyCloudState(remote);
-          saveState();
-          showToast('Banco substituído pelos dados do GitHub!');
-        } else {
-          // Mesclar mantendo o progresso local (selected / eliminated) intacto
-          const subjMap = new Map(state.subjects.map(s => [s.id, s]));
-          (remote.subjects || []).forEach(s => { if (!subjMap.has(s.id)) state.subjects.push(s); });
-
-          const chapMap = new Map(state.chapters.map(c => [c.id, c]));
-          (remote.chapters || []).forEach(c => { if (!chapMap.has(c.id)) state.chapters.push(c); });
-
-          if (!Array.isArray(state.summaries)) state.summaries = [];
-          const sumMap = new Map(state.summaries.map(s => [s.id, s]));
-          (remote.summaries || []).forEach(rs => { if (!sumMap.has(rs.id)) state.summaries.push(rs); });
-
-          if (!Array.isArray(state.trail)) state.trail = [];
-          const trailMap = new Map(state.trail.map(l => [l.id, l]));
-          (remote.trail || []).forEach(rl => { if (!trailMap.has(rl.id)) state.trail.push(rl); });
-
-          const localQMap = new Map(state.questions.map(q => [q.id, q]));
-          let added = 0;
-          (remote.questions || []).forEach(rq => {
-            if (!localQMap.has(rq.id)) {
-              state.questions.push(rq);
-              added++;
-            } else {
-              const lq = localQMap.get(rq.id);
-              // Atualiza conteúdo mantendo progresso local
-              lq.stem = rq.stem;
-              lq.options = rq.options;
-              lq.answer = rq.answer;
-              lq.comment = rq.comment;
-              lq.reference = rq.reference;
-              lq.image = rq.image;
-              lq.type = rq.type;
-              lq.areaId = rq.areaId;
-              lq.subjectId = rq.subjectId;
-              lq.chapterId = rq.chapterId;
-            }
-          });
-          saveState();
-          renderAll();
-          showToast(`Mesclado! ${added} nova(s) questão(ões) adicionada(s).`);
-        }
-
-        window.setSyncStatus('synced', `GitHub: ${cfg.repo}`);
-      } catch (err) {
-        console.error('Erro GitHub Pull:', err);
-        window.setSyncStatus('error', 'Erro ao baixar GitHub');
-        showToast(`Erro ao baixar: ${err.message}`, 'error');
-      } finally {
-        setGhButtonsBusy(false);
-      }
-    }
-
-    // Expõe o estado atual de forma segura para o módulo de nuvem
-    window.getAppState = function() {
-      return state;
-    };
-
-    // Função chamada pela nuvem quando há atualização em outro dispositivo
-    window.applyCloudState = function(parsed) {
-      if (!parsed || typeof parsed !== 'object') return;
-      if (!Array.isArray(parsed.subjects)) parsed.subjects = [];
-      if (!Array.isArray(parsed.chapters)) parsed.chapters = [];
-      if (!Array.isArray(parsed.summaries)) parsed.summaries = [];
-      if (!Array.isArray(parsed.trail)) parsed.trail = [];
-      if (!Array.isArray(parsed.questions)) parsed.questions = [];
-      if (!Array.isArray(parsed.expandedAreas)) parsed.expandedAreas = ['area-2'];
-      if (!Array.isArray(parsed.expandedSubjects)) parsed.expandedSubjects = [];
-      state = parsed;
-      applyTheme();
-      renderAll();
-    };
-
-    // ==================== UTILITÁRIOS ====================
-    function esc(str) {
-      return String(str ?? '')
-        .replace(/&/g, '&amp;')
-        .replace(/</g, '&lt;')
-        .replace(/>/g, '&gt;')
-        .replace(/"/g, '&quot;')
-        .replace(/'/g, '&#039;');
-    }
-
-    function formatText(str) {
-      return esc(str)
-        .replace(/\\n/g, '<br>')
-        .replace(/\r?\n/g, '<br>');
-    }
-
-    function renderMathIn(el) {
-      if (!el || typeof renderMathInElement !== 'function') return;
-      try {
-        renderMathInElement(el, {
-          delimiters: [
-            { left: '$$', right: '$$', display: true },
-            { left: '$', right: '$', display: false },
-            { left: '\\(', right: '\\)', display: false },
-            { left: '\\[', right: '\\]', display: true }
-          ],
-          throwOnError: false
-        });
-      } catch (e) {
-        console.warn('KaTeX warning:', e);
-      }
-    }
-
-    function showToast(msg, type = 'success') {
-      const container = document.getElementById('toast-container');
-      const el = document.createElement('div');
-      const colors = type === 'error'
-        ? 'bg-rose-600 text-white'
-        : type === 'info'
-        ? 'bg-slate-800 text-white'
-        : 'bg-emerald-600 text-white';
-      el.className = `pointer-events-auto px-4 py-2.5 rounded-xl text-xs font-semibold shadow-lg ${colors} transition-all duration-300`;
-      el.textContent = msg;
-      container.appendChild(el);
-      setTimeout(() => {
-        el.style.opacity = '0';
-        el.style.transform = 'translateY(8px)';
-        setTimeout(() => el.remove(), 300);
-      }, 2600);
-    }
-
-    function applyTheme() {
-      const isDark = state.theme !== 'light';
-      document.documentElement.classList.toggle('dark', isDark);
-      const label = document.getElementById('theme-label');
-      if (label) label.textContent = isDark ? 'Tema Claro' : 'Tema Escuro';
-    }
-
-    function toggleTheme() {
-      state.theme = state.theme === 'light' ? 'dark' : 'light';
-      applyTheme();
       saveState();
+      closeModal('modal-trail-item');
+      renderSidebar();
+      renderTrailView();
       if (window.lucide) lucide.createIcons();
     }
 
-    function toggleSidebar(open) {
-      const sb = document.getElementById('sidebar');
-      const ov = document.getElementById('sidebar-overlay');
-      if (open) {
-        sb.classList.remove('-translate-x-full');
-        ov.classList.remove('hidden');
-      } else {
-        sb.classList.add('-translate-x-full');
-        ov.classList.add('hidden');
+    function deleteTrailItem(itemId) {
+      const items = getTrailItems();
+      const idx = items.findIndex(x => x.id === itemId);
+      if (idx === -1) return;
+      items.splice(idx, 1);
+      if (state.trailProgress && state.trailProgress[itemId]) {
+        delete state.trailProgress[itemId];
       }
+      saveState();
+      renderSidebar();
+      renderTrailView();
+      if (window.lucide) lucide.createIcons();
+      showToast('Item excluído e trilha renumerada!', 'info');
     }
 
-    function openModal(id) {
-      document.getElementById(id).classList.remove('hidden');
+    function moveTrailItem(itemId, dir) {
+      const items = getTrailItems();
+      const idx = items.findIndex(x => x.id === itemId);
+      const targetIdx = idx + dir;
+      if (idx === -1 || targetIdx < 0 || targetIdx >= items.length) return;
+      const temp = items[idx];
+      items[idx] = items[targetIdx];
+      items[targetIdx] = temp;
+      saveState();
+      renderTrailView();
       if (window.lucide) lucide.createIcons();
     }
 
-    function closeModal(id) {
-      document.getElementById(id).classList.add('hidden');
-    }
-
-    function openLightbox(src) {
-      if (!src) return;
-      document.getElementById('lightbox-img').src = src;
-      document.getElementById('lightbox-modal').classList.remove('hidden');
-    }
-
-    function closeLightbox() {
-      document.getElementById('lightbox-modal').classList.add('hidden');
-      document.getElementById('lightbox-img').src = '';
-    }
-
-    // ==================== FILTRAGEM E ESCOPO ====================
-    function getScopeQuestions() {
-      return state.questions.filter(q => {
-        if (activeScope.type === 'all') return true;
-        if (activeScope.type === 'area') return q.areaId === activeScope.id;
-        if (activeScope.type === 'subject') return q.subjectId === activeScope.id;
-        if (activeScope.type === 'chapter') return q.chapterId === activeScope.id;
-        return true;
+    function getTrailStats() {
+      const items = getTrailItems();
+      const tp = state.trailProgress || {};
+      const totalItems = items.length;
+      const totalSteps = totalItems * TRAIL_STEPS.length;
+      let doneSteps = 0;
+      let doneItems = 0;
+      items.forEach(item => {
+        const row = tp[item.id] || {};
+        let rowDone = 0;
+        TRAIL_STEPS.forEach(st => { if (row[st.key]) { doneSteps++; rowDone++; } });
+        if (rowDone === TRAIL_STEPS.length) doneItems++;
       });
+      const pct = totalSteps > 0 ? Math.round((doneSteps / totalSteps) * 100) : 0;
+      return { totalItems, totalSteps, doneSteps, doneItems, pct };
     }
 
-    function getFilteredQuestions() {
-      return getScopeQuestions().filter(q => {
-        const hasHistory = !!(q.history && (q.history.correct > 0 || q.history.wrong > 0));
-        const isAnswered = !!q.selected || hasHistory;
-        const lastOutcome = q.selected
-          ? (q.selected === q.answer ? 'correct' : 'wrong')
-          : (q.lastResult || (q.history ? (q.history.wrong > 0 ? 'wrong' : (q.history.correct > 0 ? 'correct' : null)) : null));
+    function toggleTrailStep(itemId, stepKey) {
+      if (!state.trailProgress || typeof state.trailProgress !== 'object') {
+        state.trailProgress = {};
+      }
+      if (!state.trailProgress[itemId]) {
+        state.trailProgress[itemId] = {};
+      }
+      state.trailProgress[itemId][stepKey] = !state.trailProgress[itemId][stepKey];
+      saveState();
+      renderSidebar();
+      renderTrailView();
+      if (window.lucide) lucide.createIcons();
+    }
 
-        if (statusFilter === 'unanswered' && isAnswered) return false;
-        if (statusFilter === 'correct' && lastOutcome !== 'correct') return false;
-        if (statusFilter === 'wrong' && lastOutcome !== 'wrong') return false;
-        if (typeFilter !== 'all' && q.type !== typeFilter) return false;
-        return true;
+    function toggleTrailAllSteps(itemId) {
+      if (!state.trailProgress || typeof state.trailProgress !== 'object') {
+        state.trailProgress = {};
+      }
+      const cur = state.trailProgress[itemId] || {};
+      const allDone = TRAIL_STEPS.every(st => !!cur[st.key]);
+      state.trailProgress[itemId] = {};
+      TRAIL_STEPS.forEach(st => {
+        state.trailProgress[itemId][st.key] = !allDone;
       });
+      saveState();
+      renderSidebar();
+      renderTrailView();
+      if (window.lucide) lucide.createIcons();
     }
 
-    function setScope(type, id) {
-      activeScope = { type, id };
+    function setTrailFilter(val) {
+      trailFilter = val;
+      renderTrailView();
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function setTrailSearch(val) {
+      trailSearch = val;
+      renderTrailView();
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function toggleTrailSpecial(key) {
+      if (!state.trailProgress || typeof state.trailProgress !== 'object') {
+        state.trailProgress = {};
+      }
+      state.trailProgress[key] = !state.trailProgress[key];
+      saveState();
+      renderSidebar();
+      renderTrailView();
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function startQuickReviewSim(revStart, revEnd) {
+      const wrongPool = state.questions.filter(q =>
+        (q.selected && q.selected !== q.answer) ||
+        (!q.selected && (q.lastResult === 'wrong' || (q.history && q.history.wrong > 0)))
+      );
+      if (wrongPool.length === 0) {
+        showToast('Nenhuma questão errada encontrada ainda para revisar.', 'info');
+        return;
+      }
+      sessionQueue = [...wrongPool];
+      for (let i = sessionQueue.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [sessionQueue[i], sessionQueue[j]] = [sessionQueue[j], sessionQueue[i]];
+      }
+      sessionIndex = 0;
       trailViewActive = false;
-      if (sessionActive) exitSession();
+      sessionActive = true;
+      sessionFinished = false;
+      simSeconds = 0;
+      simPaused = false;
+      startSimTimer();
       renderAll();
-      toggleSidebar(false);
+      showToast(`Revisão iniciada (${revStart} a ${revEnd}): ${sessionQueue.length} questão(ões).`, 'info');
     }
 
-    function toggleTrailView(show) {
-      trailViewActive = !!show;
-      if (trailViewActive && sessionActive) {
-        sessionActive = false;
-        sessionFinished = false;
-        clearInterval(simTimerInterval);
+    function startQuickCumulativeSim(upToItem) {
+      if (state.questions.length === 0) {
+        showToast('Nenhuma questão cadastrada no banco ainda.', 'info');
+        return;
       }
+      const pool = [...state.questions];
+      for (let i = pool.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [pool[i], pool[j]] = [pool[j], pool[i]];
+      }
+      sessionQueue = pool;
+      sessionIndex = 0;
+      trailViewActive = false;
+      sessionActive = true;
+      sessionFinished = false;
+      simSeconds = 0;
+      simPaused = false;
+      startSimTimer();
       renderAll();
-      toggleSidebar(false);
+      showToast(`Simulado cumulativo (1 a ${upToItem}): ${sessionQueue.length} questão(ões).`, 'info');
     }
 
-    function toggleAreaExpand(areaId) {
-      const idx = state.expandedAreas.indexOf(areaId);
-      if (idx >= 0) state.expandedAreas.splice(idx, 1);
-      else state.expandedAreas.push(areaId);
-      saveState();
-      renderSidebar();
-    }
-
-    function toggleSubjectExpand(subjId) {
-      const idx = state.expandedSubjects.indexOf(subjId);
-      if (idx >= 0) state.expandedSubjects.splice(idx, 1);
-      else state.expandedSubjects.push(subjId);
-      saveState();
-      renderSidebar();
-    }
-
-    function setStatusFilter(val) {
-      statusFilter = val;
-      renderFiltersAndList();
-    }
-
-    function setTypeFilter(val) {
-      typeFilter = val;
-      renderFiltersAndList();
-    }
-
-    // ==================== RENDERIZAÇÃO PRINCIPAL ====================
-    function renderAll() {
-      renderSidebar();
-      renderHeaderAndStats();
-      renderSubjectChaptersBar();
-      if (sessionActive) {
-        document.getElementById('questions-list-view').classList.add('hidden');
-        document.getElementById('filters-bar').classList.add('hidden');
-        document.getElementById('subject-chapters-bar').classList.add('hidden');
-        document.getElementById('dashboard-stats').classList.add('hidden');
-        document.getElementById('trail-view').classList.add('hidden');
-        document.getElementById('session-view').classList.remove('hidden');
-        renderSessionView();
-      } else if (trailViewActive) {
-        document.getElementById('questions-list-view').classList.add('hidden');
-        document.getElementById('filters-bar').classList.add('hidden');
-        document.getElementById('subject-chapters-bar').classList.add('hidden');
-        document.getElementById('dashboard-stats').classList.add('hidden');
-        document.getElementById('session-view').classList.add('hidden');
-        document.getElementById('trail-view').classList.remove('hidden');
-        renderTrailView();
+    function scrollToNextPendingTrail() {
+      const items = getTrailItems();
+      const tp = state.trailProgress || {};
+      const next = items.find(item => {
+        const row = tp[item.id] || {};
+        return !TRAIL_STEPS.every(st => !!row[st.key]);
+      });
+      if (!next) {
+        showToast('Parabéns! Todos os itens da trilha estão concluídos.');
+        return;
+      }
+      const el = document.getElementById(`trail-card-${next.id}`);
+      if (el) {
+        el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        el.classList.add('ring-2', 'ring-emerald-500');
+        setTimeout(() => el.classList.remove('ring-2', 'ring-emerald-500'), 1800);
       } else {
-        document.getElementById('session-view').classList.add('hidden');
-        document.getElementById('trail-view').classList.add('hidden');
-        document.getElementById('dashboard-stats').classList.remove('hidden');
-        document.getElementById('filters-bar').classList.remove('hidden');
-        document.getElementById('questions-list-view').classList.remove('hidden');
-        renderFiltersAndList();
+        setTrailFilter('all');
+        setTrailSearch('');
+        setTimeout(() => {
+          const el2 = document.getElementById(`trail-card-${next.id}`);
+          if (el2) el2.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }, 100);
       }
-      if (window.lucide) lucide.createIcons();
     }
 
-    function renderSidebar() {
-      const totalCount = state.questions.length;
-      const badgeAll = document.getElementById('badge-all-count');
-      if (badgeAll) badgeAll.textContent = totalCount;
-
-      const badgeTrail = document.getElementById('badge-trail-count');
-      if (badgeTrail) {
-        const list = Array.isArray(state.trail) ? state.trail : [];
-        const done = list.filter(l => l.status === 'done').length;
-        badgeTrail.textContent = `${done}/${list.length}`;
-      }
-
-      const btnAll = document.getElementById('btn-scope-all');
-      if (btnAll) {
-        const allActive = !trailViewActive && activeScope.type === 'all';
-        btnAll.className = `w-full flex items-center justify-between px-3 py-2 rounded-xl text-xs font-semibold transition-colors ${
-          allActive
-            ? 'bg-indigo-50 text-indigo-700 dark:bg-indigo-500/15 dark:text-indigo-300'
-            : 'text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800/70'
-        }`;
-      }
-
-      const container = document.getElementById('sidebar-areas');
+    function renderTrailView() {
+      const container = document.getElementById('trail-view');
       if (!container) return;
 
-      container.innerHTML = AREAS.map(area => {
-        const expanded = state.expandedAreas.includes(area.id);
-        const areaSubjects = state.subjects.filter(s => s.areaId === area.id);
-        const areaCount = state.questions.filter(q => q.areaId === area.id).length;
-        const isActive = activeScope.type === 'area' && activeScope.id === area.id;
+      const items = getTrailItems();
+      const stats = getTrailStats();
+      const tp = state.trailProgress || {};
+      const q = trailSearch.trim().toLowerCase();
 
-        const subjectsHtml = areaSubjects.map(subj => {
-          const sExpanded = state.expandedSubjects.includes(subj.id);
-          const subjChapters = state.chapters.filter(c => c.subjectId === subj.id);
-          const subjCount = state.questions.filter(q => q.subjectId === subj.id).length;
-          const sActive = activeScope.type === 'subject' && activeScope.id === subj.id;
+      const filtered = items
+        .map((item, realIdx) => ({ item, realIdx }))
+        .filter(({ item }) => {
+          const row = tp[item.id] || {};
+          const isDone = TRAIL_STEPS.every(st => !!row[st.key]);
+          if (trailFilter === 'pending' && isDone) return false;
+          if (trailFilter === 'done' && !isDone) return false;
+          if (q && !`${item.title} ${item.ref}`.toLowerCase().includes(q)) return false;
+          return true;
+        });
 
-          const chaptersHtml = subjChapters.map((chap, cIdx) => {
-            const cCount = state.questions.filter(q => q.chapterId === chap.id).length;
-            const cActive = activeScope.type === 'chapter' && activeScope.id === chap.id;
-            return `
-              <div class="group/item flex items-center gap-0.5 rounded-lg pr-1 ${
-                cActive
-                  ? 'bg-indigo-50 text-indigo-700 dark:bg-indigo-500/20 dark:text-indigo-300'
-                  : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800/60'
-              }">
-                <button onclick="setScope('chapter', '${chap.id}')" class="flex-1 min-w-0 flex items-center justify-between pl-4 pr-1 py-1.5 text-[11px] font-medium transition-colors">
-                  <span class="truncate text-left flex items-center gap-1.5">
-                    <i data-lucide="file-text" class="w-3 h-3 shrink-0 opacity-70"></i>
-                    <span class="truncate">${esc(chap.name)}</span>
-                  </span>
-                  <span class="text-[10px] font-bold opacity-70 ml-1 group-hover/item:hidden">${cCount}</span>
-                </button>
-                <div class="hidden group-hover/item:flex items-center gap-0.5 shrink-0">
-                  <button onclick="moveChapter('${chap.id}', -1)" ${cIdx === 0 ? 'disabled' : ''} title="Mover para cima" class="p-0.5 rounded text-slate-400 hover:text-indigo-600 disabled:opacity-25">
-                    <i data-lucide="arrow-up" class="w-3 h-3"></i>
-                  </button>
-                  <button onclick="moveChapter('${chap.id}', 1)" ${cIdx === subjChapters.length - 1 ? 'disabled' : ''} title="Mover para baixo" class="p-0.5 rounded text-slate-400 hover:text-indigo-600 disabled:opacity-25">
-                    <i data-lucide="arrow-down" class="w-3 h-3"></i>
-                  </button>
-                  <button onclick="openChapterModal('${subj.id}', '${chap.id}')" title="Editar capítulo" class="p-0.5 rounded text-slate-400 hover:text-indigo-600">
-                    <i data-lucide="pencil" class="w-3 h-3"></i>
-                  </button>
-                  <button onclick="deleteChapter('${chap.id}')" title="Excluir capítulo" class="p-0.5 rounded text-slate-400 hover:text-rose-500">
-                    <i data-lucide="trash-2" class="w-3 h-3"></i>
-                  </button>
-                </div>
-              </div>
-            `;
-          }).join('');
+      const cardsHtml = filtered.map(({ item, realIdx }) => {
+        const row = tp[item.id] || {};
+        const doneCount = TRAIL_STEPS.filter(st => !!row[st.key]).length;
+        const allDone = doneCount === TRAIL_STEPS.length;
+        const itemPct = Math.round((doneCount / TRAIL_STEPS.length) * 100);
 
+        const stepsHtml = TRAIL_STEPS.map(st => {
+          const checked = !!row[st.key];
           return `
-            <div class="space-y-0.5">
-              <div class="group/item flex items-center gap-0.5 rounded-lg pr-1 ${
-                sActive
-                  ? 'bg-indigo-50 text-indigo-700 dark:bg-indigo-500/15 dark:text-indigo-300'
-                  : 'text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800/70'
-              }">
-                <button onclick="toggleSubjectExpand('${subj.id}')" class="p-1 rounded-md text-slate-400 hover:text-slate-600 dark:hover:text-slate-200">
-                  <i data-lucide="${sExpanded ? 'chevron-down' : 'chevron-right'}" class="w-3 h-3"></i>
-                </button>
-                <button onclick="setScope('subject', '${subj.id}')" class="flex-1 min-w-0 flex items-center justify-between px-1 py-1.5 text-[11.5px] font-semibold transition-colors">
-                  <span class="truncate text-left">${esc(subj.name)}</span>
-                  <span class="text-[10px] font-bold opacity-70 ml-1 group-hover/item:hidden">${subjCount}</span>
-                </button>
-                <div class="hidden group-hover/item:flex items-center gap-0.5 shrink-0">
-                  <button onclick="openChapterModal('${subj.id}')" title="Adicionar capítulo / seção" class="p-0.5 rounded text-emerald-500 hover:text-emerald-600 hover:bg-emerald-50 dark:hover:bg-emerald-950/40">
-                    <i data-lucide="plus" class="w-3 h-3"></i>
-                  </button>
-                  <button onclick="moveSubject('${subj.id}', -1)" ${areaSubjects.indexOf(subj) === 0 ? 'disabled' : ''} title="Mover para cima" class="p-0.5 rounded text-slate-400 hover:text-indigo-600 disabled:opacity-25">
-                    <i data-lucide="arrow-up" class="w-3 h-3"></i>
-                  </button>
-                  <button onclick="moveSubject('${subj.id}', 1)" ${areaSubjects.indexOf(subj) === areaSubjects.length - 1 ? 'disabled' : ''} title="Mover para baixo" class="p-0.5 rounded text-slate-400 hover:text-indigo-600 disabled:opacity-25">
-                    <i data-lucide="arrow-down" class="w-3 h-3"></i>
-                  </button>
-                  <button onclick="openSubjectModal('${subj.id}')" title="Editar matéria" class="p-0.5 rounded text-slate-400 hover:text-indigo-600">
-                    <i data-lucide="pencil" class="w-3 h-3"></i>
-                  </button>
-                  <button onclick="deleteSubject('${subj.id}')" title="Excluir matéria" class="p-0.5 rounded text-slate-400 hover:text-rose-500">
-                    <i data-lucide="trash-2" class="w-3 h-3"></i>
-                  </button>
-                </div>
-              </div>
-              ${sExpanded ? `<div class="ml-3 border-l border-slate-200 dark:border-slate-800 pl-1.5 space-y-0.5">
-                ${chaptersHtml || '<div class="pl-4 py-1 text-[10px] text-slate-400 italic">Sem capítulos</div>'}
-                <button onclick="openChapterModal('${subj.id}')" class="w-full flex items-center gap-1.5 pl-4 pr-2 py-1 rounded-lg text-[10.5px] font-semibold text-indigo-600 dark:text-indigo-400 hover:bg-indigo-50 dark:hover:bg-indigo-500/10 transition-colors">
-                  <i data-lucide="plus" class="w-3 h-3"></i>
-                  <span>Adicionar capítulo / seção</span>
-                </button>
-              </div>` : ''}
-            </div>
+            <button type="button" onclick="toggleTrailStep('${item.id}', '${st.key}')" title="${esc(st.label)}" class="flex items-center justify-center gap-1.5 px-2.5 py-2 rounded-xl border text-[11px] font-semibold transition-all cursor-pointer ${
+              checked
+                ? 'bg-emerald-600 border-emerald-600 text-white shadow-sm'
+                : 'bg-slate-50 hover:bg-slate-100 dark:bg-slate-800/70 dark:hover:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300'
+            }">
+              <i data-lucide="${checked ? 'check' : st.icon}" class="w-3.5 h-3.5 shrink-0"></i>
+              <span class="truncate">${esc(st.short)}</span>
+            </button>
           `;
         }).join('');
 
-        return `
-          <div class="space-y-0.5">
-            <div class="flex items-center gap-0.5">
-              <button onclick="toggleAreaExpand('${area.id}')" class="p-1 rounded-md text-slate-400 hover:text-slate-600 dark:hover:text-slate-200">
-                <i data-lucide="${expanded ? 'chevron-down' : 'chevron-right'}" class="w-3.5 h-3.5"></i>
-              </button>
-              <button onclick="setScope('area', '${area.id}')" class="flex-1 min-w-0 flex items-center justify-between px-2 py-1.5 rounded-lg text-[11.5px] font-bold transition-colors ${
-                isActive
-                  ? 'bg-indigo-50 text-indigo-700 dark:bg-indigo-500/15 dark:text-indigo-300'
-                  : 'text-slate-800 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/70'
-              }">
-                <span class="truncate text-left">${esc(area.name)}</span>
-                <span class="px-1.5 py-0.5 rounded-md text-[10px] font-bold bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 ml-1 shrink-0">${areaCount}</span>
-              </button>
+        const itemNum = realIdx + 1;
+        let extrasHtml = '';
+
+        // Card de Revisão automático a cada 7 capítulos
+        if (itemNum % 7 === 0) {
+          const revStart = itemNum - 6;
+          const revKey = `rev-${revStart}-${itemNum}`;
+          const revDone = !!tp[revKey];
+          extrasHtml += `
+            <div class="bg-amber-50/90 dark:bg-amber-500/10 border ${revDone ? 'border-emerald-300 dark:border-emerald-700/70' : 'border-amber-300 dark:border-amber-500/40'} rounded-2xl p-4 flex flex-wrap items-center justify-between gap-3">
+              <div class="flex items-center gap-3 min-w-0 flex-1">
+                <button type="button" onclick="toggleTrailSpecial('${revKey}')" title="${revDone ? 'Desmarcar revisão' : 'Marcar revisão como concluída'}" class="w-8 h-8 rounded-xl border flex items-center justify-center shrink-0 transition-colors ${
+                  revDone
+                    ? 'bg-emerald-600 border-emerald-600 text-white'
+                    : 'bg-white dark:bg-slate-900 border-amber-400 dark:border-amber-500/60 text-amber-600 dark:text-amber-400 hover:bg-amber-100 dark:hover:bg-amber-500/20'
+                }">
+                  <i data-lucide="${revDone ? 'check' : 'rotate-ccw'}" class="w-4 h-4"></i>
+                </button>
+                <div class="min-w-0">
+                  <div class="flex flex-wrap items-center gap-2">
+                    <span class="px-1.5 py-0.5 rounded text-[9px] font-extrabold uppercase bg-amber-200/80 text-amber-900 dark:bg-amber-500/25 dark:text-amber-300">Revisão</span>
+                    <h4 class="text-xs sm:text-sm font-extrabold ${revDone ? 'line-through text-slate-400 dark:text-slate-500' : 'text-amber-950 dark:text-amber-100'}">Questões erradas dos itens ${revStart} a ${itemNum}</h4>
+                  </div>
+                  <p class="text-[11px] text-amber-800/80 dark:text-amber-200/70 mt-0.5">Refaça apenas os erros para consolidar o bloco antes de avançar.</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-2 shrink-0">
+                <button type="button" onclick="startQuickReviewSim(${revStart}, ${itemNum})" class="flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-bold bg-amber-600 hover:bg-amber-500 text-white transition-colors shadow-sm">
+                  <i data-lucide="play" class="w-3.5 h-3.5"></i>
+                  <span>Refazer Erradas</span>
+                </button>
+                <button type="button" onclick="toggleTrailSpecial('${revKey}')" class="px-3 py-2 rounded-xl text-xs font-semibold border transition-colors ${
+                  revDone
+                    ? 'bg-emerald-600 border-emerald-600 text-white'
+                    : 'bg-white dark:bg-slate-900 border-amber-300 dark:border-amber-500/40 text-amber-800 dark:text-amber-200 hover:bg-amber-100 dark:hover:bg-amber-500/20'
+                }">${revDone ? 'Concluída' : 'Marcar OK'}</button>
+              </div>
             </div>
-            ${expanded ? `<div class="ml-3 border-l border-slate-200 dark:border-slate-800 pl-1.5 space-y-1">${subjectsHtml || '<div class="pl-5 py-1 text-[10px] text-slate-400 italic">Nenhuma matéria cadastrada</div>'}</div>` : ''}
+          `;
+        }
+
+        // Card de Simulado Cumulativo automático a cada 21 capítulos (logo após a revisão)
+        if (itemNum % 21 === 0) {
+          const simKey = `sim-1-${itemNum}`;
+          const simDone = !!tp[simKey];
+          extrasHtml += `
+            <div class="bg-indigo-50/90 dark:bg-indigo-500/10 border ${simDone ? 'border-emerald-300 dark:border-emerald-700/70' : 'border-indigo-300 dark:border-indigo-500/40'} rounded-2xl p-4 flex flex-wrap items-center justify-between gap-3">
+              <div class="flex items-center gap-3 min-w-0 flex-1">
+                <button type="button" onclick="toggleTrailSpecial('${simKey}')" title="${simDone ? 'Desmarcar simulado' : 'Marcar simulado como concluído'}" class="w-8 h-8 rounded-xl border flex items-center justify-center shrink-0 transition-colors ${
+                  simDone
+                    ? 'bg-emerald-600 border-emerald-600 text-white'
+                    : 'bg-white dark:bg-slate-900 border-indigo-400 dark:border-indigo-500/60 text-indigo-600 dark:text-indigo-400 hover:bg-indigo-100 dark:hover:bg-indigo-500/20'
+                }">
+                  <i data-lucide="${simDone ? 'check' : 'award'}" class="w-4 h-4"></i>
+                </button>
+                <div class="min-w-0">
+                  <div class="flex flex-wrap items-center gap-2">
+                    <span class="px-1.5 py-0.5 rounded text-[9px] font-extrabold uppercase bg-indigo-200/80 text-indigo-900 dark:bg-indigo-500/25 dark:text-indigo-300">Simulado Cumulativo</span>
+                    <h4 class="text-xs sm:text-sm font-extrabold ${simDone ? 'line-through text-slate-400 dark:text-slate-500' : 'text-indigo-950 dark:text-indigo-100'}">Simulado Geral — Itens 1 a ${itemNum}</h4>
+                  </div>
+                  <p class="text-[11px] text-indigo-800/80 dark:text-indigo-200/70 mt-0.5">Prova cumulativa embaralhada e cronometrada com as questões estudadas até aqui.</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-2 shrink-0">
+                <button type="button" onclick="startQuickCumulativeSim(${itemNum})" class="flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-bold bg-indigo-600 hover:bg-indigo-500 text-white transition-colors shadow-sm">
+                  <i data-lucide="play" class="w-3.5 h-3.5"></i>
+                  <span>Iniciar Simulado</span>
+                </button>
+                <button type="button" onclick="toggleTrailSpecial('${simKey}')" class="px-3 py-2 rounded-xl text-xs font-semibold border transition-colors ${
+                  simDone
+                    ? 'bg-emerald-600 border-emerald-600 text-white'
+                    : 'bg-white dark:bg-slate-900 border-indigo-300 dark:border-indigo-500/40 text-indigo-800 dark:text-indigo-200 hover:bg-indigo-100 dark:hover:bg-indigo-500/20'
+                }">${simDone ? 'Concluído' : 'Marcar OK'}</button>
+              </div>
+            </div>
+          `;
+        }
+
+        return `
+          <div id="trail-card-${item.id}" class="bg-white dark:bg-slate-900 border ${allDone ? 'border-emerald-300 dark:border-emerald-700/70' : 'border-slate-200 dark:border-slate-800'} rounded-2xl p-4 transition-all space-y-3">
+            <div class="flex flex-wrap items-start justify-between gap-2">
+              <div class="flex items-start gap-2.5 min-w-0 flex-1">
+                <button type="button" onclick="toggleTrailAllSteps('${item.id}')" title="${allDone ? 'Desmarcar tudo' : 'Marcar todos os 5 passos'}" class="w-7 h-7 mt-0.5 rounded-lg border flex items-center justify-center shrink-0 transition-colors ${
+                  allDone
+                    ? 'bg-emerald-600 border-emerald-600 text-white'
+                    : 'bg-slate-100 dark:bg-slate-800 border-slate-300 dark:border-slate-600 text-slate-500 dark:text-slate-300 hover:border-emerald-500'
+                }">
+                  ${allDone ? '<i data-lucide="check" class="w-3.5 h-3.5"></i>' : `<span class="text-[10px] font-extrabold">${realIdx + 1}</span>`}
+                </button>
+                <div class="min-w-0">
+                  <div class="flex flex-wrap items-center gap-2">
+                    <h4 class="text-xs sm:text-sm font-extrabold ${allDone ? 'line-through text-slate-400 dark:text-slate-500' : 'text-slate-900 dark:text-slate-100'}">${esc(item.title)}</h4>
+                    <span class="px-1.5 py-0.5 rounded text-[9px] font-bold bg-indigo-100 text-indigo-700 dark:bg-indigo-500/20 dark:text-indigo-300">${esc(item.phase)}</span>
+                  </div>
+                  <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">${esc(item.ref)}</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-1.5 shrink-0">
+                <div class="flex items-center gap-0.5 bg-slate-100 dark:bg-slate-800 rounded-xl p-1">
+                  <button type="button" onclick="moveTrailItem('${item.id}', -1)" ${realIdx === 0 ? 'disabled' : ''} title="Mover para cima" class="p-1 rounded-lg text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-400 disabled:opacity-25">
+                    <i data-lucide="arrow-up" class="w-3.5 h-3.5"></i>
+                  </button>
+                  <button type="button" onclick="moveTrailItem('${item.id}', 1)" ${realIdx === items.length - 1 ? 'disabled' : ''} title="Mover para baixo" class="p-1 rounded-lg text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-400 disabled:opacity-25">
+                    <i data-lucide="arrow-down" class="w-3.5 h-3.5"></i>
+                  </button>
+                  <button type="button" onclick="openTrailItemModal(null, ${realIdx})" title="Inserir novo item logo abaixo" class="p-1 rounded-lg text-emerald-600 hover:bg-emerald-50 dark:text-emerald-400 dark:hover:bg-emerald-500/20">
+                    <i data-lucide="plus-circle" class="w-3.5 h-3.5"></i>
+                  </button>
+                  <button type="button" onclick="openTrailItemModal('${item.id}')" title="Editar nome, referência ou posição" class="p-1 rounded-lg text-slate-500 hover:text-indigo-600 dark:text-slate-400 dark:hover:text-indigo-400">
+                    <i data-lucide="pencil" class="w-3.5 h-3.5"></i>
+                  </button>
+                  <button type="button" onclick="deleteTrailItem('${item.id}')" title="Excluir item da trilha" class="p-1 rounded-lg text-rose-500 hover:bg-rose-50 dark:hover:bg-rose-500/20">
+                    <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+                  </button>
+                </div>
+                <div class="text-right min-w-[34px]">
+                  <span class="text-xs font-extrabold ${allDone ? 'text-emerald-600 dark:text-emerald-400' : 'text-slate-500 dark:text-slate-400'}">${doneCount}/5</span>
+                  <div class="text-[10px] text-slate-400">${itemPct}%</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-5 gap-2">
+              ${stepsHtml}
+            </div>
           </div>
+          ${extrasHtml}
         `;
       }).join('');
-    }
 
-    function renderHeaderAndStats() {
-      let breadcrumb = 'Edital PSCPP';
-      let title = 'Todas as Áreas';
+      container.innerHTML = `
+        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 sm:p-5 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h3 class="text-base font-extrabold flex items-center gap-2">
+                <i data-lucide="route" class="w-5 h-5 text-emerald-500"></i>
+                <span>Trilha de Estudos — Ciclo de 5 Passos</span>
+              </h3>
+              <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Sem datas fixas: avance no seu ritmo. Revisão automática a cada 7 itens e Simulado a cada 21.</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-2">
+              <button type="button" onclick="scrollToNextPendingTrail()" class="flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold bg-emerald-600 hover:bg-emerald-500 text-white transition-colors">
+                <i data-lucide="compass" class="w-3.5 h-3.5"></i>
+                <span>Próxima pendente</span>
+              </button>
+              <button type="button" onclick="openTrailItemModal()" class="flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold bg-indigo-600 hover:bg-indigo-500 text-white transition-colors">
+                <i data-lucide="plus" class="w-3.5 h-3.5"></i>
+                <span>Novo Item</span>
+              </button>
+            </div>
+          </div>
 
-      if (activeScope.type === 'area') {
-        const area = AREAS.find(a => a.id === activeScope.id);
-        if (area) title = area.name;
-      } else if (activeScope.type === 'subject') {
-        const subj = state.subjects.find(s => s.id === activeScope.id);
-        const area = subj ? AREAS.find(a => a.id === subj.areaId) : null;
-        if (area) breadcrumb = area.name;
-        if (subj) title = subj.name;
-      } else if (activeScope.type === 'chapter') {
-        const chap = state.chapters.find(c => c.id === activeScope.id);
-        const subj = chap ? state.subjects.find(s => s.id === chap.subjectId) : null;
-        const area = subj ? AREAS.find(a => a.id === subj.areaId) : null;
-        if (area && subj) breadcrumb = `${area.short} • ${subj.name}`;
-        if (chap) title = chap.name;
-      }
+          <div class="space-y-1.5">
+            <div class="flex items-center justify-between text-xs font-bold">
+              <span class="text-slate-600 dark:text-slate-300">Progresso Geral: ${stats.doneSteps} / ${stats.totalSteps} passos (${stats.doneItems} / ${stats.totalItems} itens completos)</span>
+              <span class="text-emerald-600 dark:text-emerald-400">${stats.pct}%</span>
+            </div>
+            <div class="w-full h-2.5 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+              <div class="h-full bg-gradient-to-r from-emerald-500 to-teal-400 transition-all duration-300" style="width: ${stats.pct}%"></div>
+            </div>
+          </div>
 
-      document.getElementById('header-breadcrumb').textContent = breadcrumb;
-      document.getElementById('header-title').textContent = title;
-
-      const qs = getScopeQuestions();
-      const total = qs.length;
-      let correct = 0;
-      let wrong = 0;
-      qs.forEach(q => {
-        if (q.history && (q.history.correct > 0 || q.history.wrong > 0)) {
-          correct += q.history.correct || 0;
-          wrong += q.history.wrong || 0;
-        } else if (q.selected) {
-          if (q.selected === q.answer) correct++;
-          else wrong++;
-        }
-      });
-      const answered = correct + wrong;
-      const pct = answered > 0 ? Math.round((correct / answered) * 100) : 0;
-
-      document.getElementById('dashboard-stats').innerHTML = `
-        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-3.5">
-          <div class="text-[11px] font-medium text-slate-500 dark:text-slate-400">Questões</div>
-          <div class="text-xl font-extrabold mt-0.5">${total}</div>
+          <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+            <div class="flex flex-wrap gap-1.5">
+              ${[
+                { id: 'all', label: 'Todos' },
+                { id: 'pending', label: 'Pendentes' },
+                { id: 'done', label: 'Concluídos' }
+              ].map(p => `
+                <button type="button" onclick="setTrailFilter('${p.id}')" class="px-3 py-1.5 rounded-xl text-xs font-semibold transition-colors ${
+                  trailFilter === p.id
+                    ? 'bg-emerald-600 text-white shadow-sm'
+                    : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700'
+                }">${p.label}</button>
+              `).join('')}
+            </div>
+            <input type="text" value="${esc(trailSearch)}" oninput="setTrailSearch(this.value)" placeholder="Buscar na trilha..." class="px-3 py-1.5 rounded-xl text-xs bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+          </div>
         </div>
-        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-3.5">
-          <div class="text-[11px] font-medium text-slate-500 dark:text-slate-400">Acertos</div>
-          <div class="text-xl font-extrabold text-emerald-600 dark:text-emerald-400 mt-0.5">${correct}</div>
-        </div>
-        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-3.5">
-          <div class="text-[11px] font-medium text-slate-500 dark:text-slate-400">Erros (Refazer)</div>
-          <div class="text-xl font-extrabold text-rose-600 dark:text-rose-400 mt-0.5">${wrong}</div>
-        </div>
-        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-3.5">
-          <div class="text-[11px] font-medium text-slate-500 dark:text-slate-400">Aproveitamento</div>
-          <div class="text-xl font-extrabold ${pct >= 75 ? 'text-emerald-600 dark:text-emerald-400' : answered > 0 ? 'text-amber-500' : 'text-slate-400'} mt-0.5">${answered > 0 ? pct + '%' : '—'}</div>
+
+        <div class="space-y-3">
+          ${cardsHtml || '<div class="bg-white dark:bg-slate-900 border border-dashed border-slate-300 dark:border-slate-700 rounded-2xl p-8 text-center text-xs text-slate-400">Nenhum item encontrado para este filtro.</div>'}
         </div>
       `;
     }
 
     function renderSubjectChaptersBar() {
       const bar = document.getElementById('subject-chapters-bar');
+      if (!bar) return;
+
       if (activeScope.type !== 'subject' && activeScope.type !== 'chapter') {
         bar.classList.add('hidden');
-        bar.innerHTML = '';
         return;
       }
 
-      if (activeScope.type === 'chapter') {
-        const chap = state.chapters.find(c => c.id === activeScope.id);
-        if (!chap) { bar.classList.add('hidden'); bar.innerHTML = ''; return; }
-        const subj = state.subjects.find(s => s.id === chap.subjectId);
-        const chapSummaries = (state.summaries || []).filter(sm => sm.chapterId === chap.id);
-
-        const chapSummariesHtml = chapSummaries.map(sm => {
-          const isSite = /site|web|html|link|notebook/i.test(sm.tag || '');
-          const iconName = isSite ? 'globe' : 'file-text';
-          const iconColor = isSite ? 'text-sky-500' : 'text-rose-500';
-          const isStudied = !!sm.studied;
-          return `
-          <div class="flex items-center justify-between gap-2 p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/70">
-            <div class="flex-1 min-w-0">
-              <div class="flex items-center gap-1.5 min-w-0">
-                <i data-lucide="${iconName}" class="w-3.5 h-3.5 ${iconColor} shrink-0"></i>
-                <span class="text-xs font-bold truncate">${esc(sm.title)}</span>
-                ${sm.tag ? `<span class="px-1.5 py-0.5 rounded text-[9px] font-bold ${isSite ? 'bg-sky-100 text-sky-700 dark:bg-sky-500/20 dark:text-sky-300' : 'bg-indigo-100 text-indigo-700 dark:bg-indigo-500/20 dark:text-indigo-300'} shrink-0">${esc(sm.tag)}</span>` : ''}
-              </div>
-              <div class="text-[10px] text-slate-500 dark:text-slate-400 mt-0.5 truncate">${esc(sm.url)}</div>
-            </div>
-            <div class="flex items-center gap-1.5 shrink-0">
-              <button type="button" onclick="toggleSummaryStudied('${sm.id}')" title="${isStudied ? 'Aula estudada (clique para desmarcar)' : 'Não estudada (clique para marcar como concluída)'}" class="flex items-center gap-1 px-2 py-1 rounded-lg text-[10px] font-bold transition-colors ${isStudied ? 'bg-emerald-100 text-emerald-700 hover:bg-emerald-200 dark:bg-emerald-500/20 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-500/30' : 'bg-rose-100 text-rose-700 hover:bg-rose-200 dark:bg-rose-500/20 dark:text-rose-300 border border-rose-300 dark:border-rose-500/30'}">
-                <span class="w-2 h-2 rounded-full ${isStudied ? 'bg-emerald-500' : 'bg-rose-500'}"></span>
-                <span class="hidden sm:inline">${isStudied ? 'Estudada' : 'Pendente'}</span>
-              </button>
-              <a href="${esc(sm.url)}" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1 px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-emerald-600 hover:bg-emerald-500 text-white transition-colors" title="Abrir em nova aba">
-                <i data-lucide="external-link" class="w-3 h-3"></i>
-                <span>Abrir</span>
-              </a>
-              <button onclick="openSummaryModal('${chap.subjectId}', '${sm.id}', '${chap.id}')" class="p-1.5 rounded-lg text-slate-400 hover:text-slate-600 dark:hover:text-slate-200" title="Editar material">
-                <i data-lucide="pencil" class="w-3 h-3"></i>
-              </button>
-              <button onclick="deleteSummary('${sm.id}')" class="p-1.5 rounded-lg text-rose-400 hover:text-rose-600" title="Excluir material">
-                <i data-lucide="trash-2" class="w-3 h-3"></i>
-              </button>
-            </div>
-          </div>
-        `;
-        }).join('');
-
-        bar.classList.remove('hidden');
-        bar.innerHTML = `
-          <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 space-y-2.5">
-            <div class="flex flex-wrap items-center justify-between gap-2">
-              <h4 class="text-xs font-extrabold uppercase tracking-wider text-slate-500 dark:text-slate-400 flex items-center gap-1.5">
-                <i data-lucide="folder-open" class="w-3.5 h-3.5 text-indigo-500"></i>
-                <span>Materiais &amp; Resumos (PDF / Site) — ${esc(chap.name)}</span>
-                <span class="px-1.5 py-0.5 rounded-md text-[10px] font-bold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">${chapSummaries.length}</span>
-              </h4>
-              <button onclick="openSummaryModal('${subj ? subj.id : chap.subjectId}', null, '${chap.id}')" class="flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-[11px] font-semibold bg-indigo-600 hover:bg-indigo-500 text-white transition-colors">
-                <i data-lucide="plus" class="w-3 h-3"></i>
-                <span>Adicionar Material</span>
-              </button>
-            </div>
-            <div class="space-y-2">
-              ${chapSummariesHtml || '<div class="text-xs text-slate-400 italic">Nenhum PDF ou site salvo neste capítulo.</div>'}
-            </div>
-          </div>
-        `;
+      const chap = activeScope.type === 'chapter' ? state.chapters.find(c => c.id === activeScope.id) : null;
+      const subjId = activeScope.type === 'subject' ? activeScope.id : (chap ? chap.subjectId : null);
+      const subj = state.subjects.find(s => s.id === subjId);
+      if (!subj) {
+        bar.classList.add('hidden');
         return;
       }
 
-      const subj = state.subjects.find(s => s.id === activeScope.id);
-      if (!subj) return;
       const chapters = state.chapters.filter(c => c.subjectId === subj.id);
-      const summaries = (state.summaries || []).filter(sm => sm.subjectId === subj.id);
+      const summaries = (state.summaries || []).filter(sm =>
+        sm.subjectId === subj.id && (activeScope.type === 'subject' || !sm.chapterId || sm.chapterId === activeScope.id)
+      );
 
       const summariesHtml = summaries.map(sm => {
-        const linkedChap = sm.chapterId ? state.chapters.find(c => c.id === sm.chapterId) : null;
-        const isSite = /site|web|html|link|notebook/i.test(sm.tag || '');
-        const iconName = isSite ? 'globe' : 'file-text';
-        const iconColor = isSite ? 'text-sky-500' : 'text-rose-500';
+        const isSite = (sm.tag || '').toLowerCase().includes('site');
         const isStudied = !!sm.studied;
         return `
-          <div class="flex items-center justify-between gap-2 p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/70">
-            <div class="flex-1 min-w-0">
-              <div class="flex items-center gap-1.5 min-w-0">
-                <i data-lucide="${iconName}" class="w-3.5 h-3.5 ${iconColor} shrink-0"></i>
-                <span class="text-xs font-bold truncate">${esc(sm.title)}</span>
-                ${sm.tag ? `<span class="px-1.5 py-0.5 rounded text-[9px] font-bold ${isSite ? 'bg-sky-100 text-sky-700 dark:bg-sky-500/20 dark:text-sky-300' : 'bg-indigo-100 text-indigo-700 dark:bg-indigo-500/20 dark:text-indigo-300'} shrink-0">${esc(sm.tag)}</span>` : ''}
-              </div>
-              <div class="text-[10px] text-slate-500 dark:text-slate-400 mt-0.5 truncate">
-                ${linkedChap ? esc(linkedChap.name) + ' • ' : ''}${esc(sm.url)}
+          <div class="flex flex-wrap items-center justify-between gap-2 p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/70">
+            <div class="flex items-center gap-2.5 min-w-0 flex-1">
+              <i data-lucide="${isSite ? 'globe' : 'file-text'}" class="w-4 h-4 ${isSite ? 'text-cyan-500' : 'text-rose-500'} shrink-0"></i>
+              <div class="min-w-0 flex-1">
+                <div class="flex flex-wrap items-center gap-1.5">
+                  <span class="text-xs font-bold truncate">${esc(sm.title)}</span>
+                  ${sm.tag ? `<span class="px-1.5 py-0.5 rounded text-[9px] font-bold bg-indigo-100 text-indigo-700 dark:bg-indigo-500/20 dark:text-indigo-300">${esc(sm.tag)}</span>` : ''}
+                </div>
+                <div class="text-[10px] text-slate-400 truncate">${esc(sm.url)}</div>
               </div>
             </div>
             <div class="flex items-center gap-1.5 shrink-0">
-              <button type="button" onclick="toggleSummaryStudied('${sm.id}')" title="${isStudied ? 'Aula estudada (clique para desmarcar)' : 'Não estudada (clique para marcar como concluída)'}" class="flex items-center gap-1 px-2 py-1 rounded-lg text-[10px] font-bold transition-colors ${isStudied ? 'bg-emerald-100 text-emerald-700 hover:bg-emerald-200 dark:bg-emerald-500/20 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-500/30' : 'bg-rose-100 text-rose-700 hover:bg-rose-200 dark:bg-rose-500/20 dark:text-rose-300 border border-rose-300 dark:border-rose-500/30'}">
-                <span class="w-2 h-2 rounded-full ${isStudied ? 'bg-emerald-500' : 'bg-rose-500'}"></span>
-                <span class="hidden sm:inline">${isStudied ? 'Estudada' : 'Pendente'}</span>
+              <button type="button" onclick="toggleSummaryStudied('${sm.id}')" title="${isStudied ? 'Marcar como não estudada' : 'Marcar como estudada'}" class="flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-[11px] font-bold text-white transition-colors ${isStudied ? 'bg-emerald-600 hover:bg-emerald-500' : 'bg-rose-600 hover:bg-rose-500'}">
+                <span class="w-2 h-2 rounded-full bg-white/90"></span>
+                <span>${isStudied ? 'Estudada' : 'Pendente'}</span>
               </button>
-              <a href="${esc(sm.url)}" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1 px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-emerald-600 hover:bg-emerald-500 text-white transition-colors" title="Abrir em nova aba">
+              <a href="${esc(sm.url)}" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-[11px] font-bold bg-emerald-600 hover:bg-emerald-500 text-white transition-colors">
                 <i data-lucide="external-link" class="w-3 h-3"></i>
                 <span>Abrir</span>
               </a>
-              <button onclick="openSummaryModal('${subj.id}', '${sm.id}')" class="p-1.5 rounded-lg text-slate-400 hover:text-slate-600 dark:hover:text-slate-200" title="Editar material">
-                <i data-lucide="pencil" class="w-3 h-3"></i>
+              <button type="button" onclick="openSummaryModal('${subj.id}', '${sm.id}', '${sm.chapterId || ''}')" class="p-1.5 rounded-lg text-slate-400 hover:text-indigo-500" title="Editar">
+                <i data-lucide="pencil" class="w-3.5 h-3.5"></i>
               </button>
-              <button onclick="deleteSummary('${sm.id}')" class="p-1.5 rounded-lg text-rose-400 hover:text-rose-600" title="Excluir material">
-                <i data-lucide="trash-2" class="w-3 h-3"></i>
+              <button type="button" onclick="deleteSummary('${sm.id}')" class="p-1.5 rounded-lg text-rose-400 hover:text-rose-600" title="Excluir">
+                <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
               </button>
             </div>
           </div>
@@ -1721,7 +1713,6 @@
             }).join('') || '<div class="text-xs text-slate-400 italic col-span-2">Nenhum capítulo cadastrado ainda.</div>'}
           </div>
 
-          <!-- Materiais & Resumos em PDF / Sites (por link) -->
           <div class="pt-3 border-t border-slate-200 dark:border-slate-800 space-y-2.5">
             <div class="flex flex-wrap items-center justify-between gap-2">
               <h4 class="text-xs font-extrabold uppercase tracking-wider text-slate-500 dark:text-slate-400 flex items-center gap-1.5">
@@ -2157,7 +2148,7 @@
       renderAll();
     }
 
-    // ==================== RESUMOS EM PDF (POR LINK) ====================
+    // ==================== RESUMOS EM PDF / SITE (POR LINK) ====================
     function populateSummaryChapterSelect(subjectId, selectedChapId = '') {
       const sel = document.getElementById('sum-chapter');
       const list = state.chapters.filter(c => c.subjectId === subjectId);
@@ -2191,7 +2182,7 @@
       const tag = document.getElementById('sum-tag').value.trim();
 
       if (!subjectId || !title || !url) {
-        showToast('Preencha matéria, título e link do PDF.', 'error');
+        showToast('Preencha matéria, título e link.', 'error');
         return;
       }
       if (!/^https?:\/\//i.test(url)) {
@@ -2209,7 +2200,7 @@
           sm.url = url;
           sm.tag = tag;
         }
-        showToast('Resumo atualizado!');
+        showToast('Material atualizado!');
       } else {
         state.summaries.push({
           id: uid('sum'),
@@ -2219,7 +2210,7 @@
           url,
           tag
         });
-        showToast('Resumo em PDF salvo!');
+        showToast('Material salvo!');
       }
 
       saveState();
@@ -2231,7 +2222,7 @@
       state.summaries = (state.summaries || []).filter(sm => sm.id !== summaryId);
       saveState();
       renderAll();
-      showToast('Resumo removido', 'info');
+      showToast('Material removido', 'info');
     }
 
     function toggleSummaryStudied(summaryId) {
@@ -2479,7 +2470,6 @@
         return;
       }
 
-      // Remove cercas markdown ```json ... ``` se existirem
       raw = raw.replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/i, '').trim();
 
       let parsed;
@@ -2500,7 +2490,6 @@
         return;
       }
 
-      // Cria capítulo novo se preenchido
       if (newChapterName && subjectId) {
         const newChapId = uid('chap');
         state.chapters.push({ id: newChapId, subjectId, name: newChapterName });
@@ -2552,7 +2541,6 @@
         return;
       }
 
-      // Navega automaticamente para onde as questões foram importadas
       statusFilter = 'all';
       typeFilter = 'all';
       if (chapterId) activeScope = { type: 'chapter', id: chapterId };
@@ -2879,6 +2867,524 @@
       showToast('Progresso zerado', 'info');
     }
 
+    // ==================== FUNÇÕES UTILITÁRIAS E UI ====================
+    function esc(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function formatText(str) {
+      return esc(str).replace(/\n/g, '<br>');
+    }
+
+    function renderMathIn(el) {
+      if (!el || typeof window.renderMathInElement !== 'function') return;
+      try {
+        window.renderMathInElement(el, {
+          delimiters: [
+            { left: '$$', right: '$$', display: true },
+            { left: '$', right: '$', display: false }
+          ],
+          throwOnError: false
+        });
+      } catch (e) {
+        console.warn('KaTeX:', e);
+      }
+    }
+
+    function showToast(msg, type = 'success') {
+      const container = document.getElementById('toast-container');
+      if (!container) return;
+      const el = document.createElement('div');
+      const colors = type === 'error'
+        ? 'bg-rose-600 text-white'
+        : type === 'info'
+        ? 'bg-slate-800 text-white border border-slate-700'
+        : 'bg-emerald-600 text-white';
+      el.className = `pointer-events-auto px-4 py-2.5 rounded-xl text-xs font-semibold shadow-xl transition-all duration-200 ${colors}`;
+      el.textContent = msg;
+      container.appendChild(el);
+      setTimeout(() => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(6px)';
+        setTimeout(() => el.remove(), 220);
+      }, 2800);
+    }
+
+    function openModal(id) {
+      const el = document.getElementById(id);
+      if (!el) return;
+      el.classList.remove('hidden');
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function closeModal(id) {
+      const el = document.getElementById(id);
+      if (!el) return;
+      el.classList.add('hidden');
+    }
+
+    function openLightbox(src) {
+      const modal = document.getElementById('lightbox-modal');
+      const img = document.getElementById('lightbox-img');
+      if (!modal || !img || !src) return;
+      img.src = src;
+      modal.classList.remove('hidden');
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function closeLightbox() {
+      const modal = document.getElementById('lightbox-modal');
+      if (modal) modal.classList.add('hidden');
+    }
+
+    function applyTheme() {
+      const isDark = state.theme !== 'light';
+      document.documentElement.classList.toggle('dark', isDark);
+      const label = document.getElementById('theme-label');
+      if (label) label.textContent = isDark ? 'Tema Claro' : 'Tema Escuro';
+    }
+
+    function toggleTheme() {
+      state.theme = state.theme === 'light' ? 'dark' : 'light';
+      applyTheme();
+      saveState();
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function toggleSidebar(open) {
+      const sb = document.getElementById('sidebar');
+      const ov = document.getElementById('sidebar-overlay');
+      if (!sb || !ov) return;
+      if (open) {
+        sb.classList.remove('-translate-x-full');
+        ov.classList.remove('hidden');
+      } else {
+        sb.classList.add('-translate-x-full');
+        ov.classList.add('hidden');
+      }
+    }
+
+    function setScope(type, id) {
+      activeScope = { type, id };
+      trailViewActive = false;
+      sessionActive = false;
+      clearInterval(simTimerInterval);
+      toggleSidebar(false);
+      renderAll();
+    }
+
+    function setStatusFilter(val) {
+      statusFilter = val;
+      renderFiltersAndList();
+    }
+
+    function setTypeFilter(val) {
+      typeFilter = val;
+      renderFiltersAndList();
+    }
+
+    function toggleTrailView(show) {
+      trailViewActive = !!show;
+      if (trailViewActive) {
+        sessionActive = false;
+        clearInterval(simTimerInterval);
+      }
+      toggleSidebar(false);
+      renderAll();
+    }
+
+    function toggleAreaExpand(areaId) {
+      const idx = state.expandedAreas.indexOf(areaId);
+      if (idx >= 0) state.expandedAreas.splice(idx, 1);
+      else state.expandedAreas.push(areaId);
+      saveState();
+      renderSidebar();
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function toggleSubjectExpand(subjId) {
+      const idx = state.expandedSubjects.indexOf(subjId);
+      if (idx >= 0) state.expandedSubjects.splice(idx, 1);
+      else state.expandedSubjects.push(subjId);
+      saveState();
+      renderSidebar();
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function getScopeQuestions() {
+      if (activeScope.type === 'all') return state.questions;
+      if (activeScope.type === 'area') return state.questions.filter(q => q.areaId === activeScope.id);
+      if (activeScope.type === 'subject') return state.questions.filter(q => q.subjectId === activeScope.id);
+      if (activeScope.type === 'chapter') return state.questions.filter(q => q.chapterId === activeScope.id);
+      return state.questions;
+    }
+
+    function getFilteredQuestions() {
+      return getScopeQuestions().filter(q => {
+        if (typeFilter !== 'all' && q.type !== typeFilter) return false;
+        if (statusFilter === 'unanswered' && q.selected) return false;
+        if (statusFilter === 'correct' && (!q.selected || q.selected !== q.answer)) return false;
+        if (statusFilter === 'wrong' && (!q.selected || q.selected === q.answer)) return false;
+        return true;
+      });
+    }
+
+    function renderSidebar() {
+      const allCount = document.getElementById('badge-all-count');
+      if (allCount) allCount.textContent = state.questions.length;
+
+      const trailCount = document.getElementById('badge-trail-count');
+      if (trailCount) trailCount.textContent = `${getTrailStats().pct}%`;
+
+      const btnAll = document.getElementById('btn-scope-all');
+      if (btnAll) {
+        const isActive = !trailViewActive && activeScope.type === 'all';
+        btnAll.className = `w-full flex items-center justify-between px-3 py-2 rounded-xl text-xs font-semibold transition-colors ${
+          isActive
+            ? 'bg-indigo-600 text-white shadow-sm'
+            : 'text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800'
+        }`;
+      }
+
+      const container = document.getElementById('sidebar-areas');
+      if (!container) return;
+
+      container.innerHTML = AREAS.map(area => {
+        const areaQs = state.questions.filter(q => q.areaId === area.id);
+        const areaSubjs = state.subjects.filter(s => s.areaId === area.id);
+        const isExpanded = state.expandedAreas.includes(area.id);
+        const isAreaActive = !trailViewActive && activeScope.type === 'area' && activeScope.id === area.id;
+
+        const subjsHtml = isExpanded ? areaSubjs.map(subj => {
+          const subjQs = state.questions.filter(q => q.subjectId === subj.id);
+          const subjChaps = state.chapters.filter(c => c.subjectId === subj.id);
+          const sExp = state.expandedSubjects.includes(subj.id);
+          const isSubjActive = !trailViewActive && activeScope.type === 'subject' && activeScope.id === subj.id;
+
+          const chapsHtml = sExp ? subjChaps.map(chap => {
+            const cQs = state.questions.filter(q => q.chapterId === chap.id);
+            const isChapActive = !trailViewActive && activeScope.type === 'chapter' && activeScope.id === chap.id;
+            return `
+              <div class="flex items-center justify-between gap-1 pl-6 pr-1 py-1 rounded-lg ${isChapActive ? 'bg-indigo-100 dark:bg-indigo-500/20 text-indigo-700 dark:text-indigo-300' : 'hover:bg-slate-100 dark:hover:bg-slate-800/70'}">
+                <button type="button" onclick="setScope('chapter', '${chap.id}')" class="flex-1 min-w-0 text-left text-[11px] font-medium truncate">${esc(chap.name)}</button>
+                <span class="text-[10px] font-bold text-slate-400 shrink-0">${cQs.length}</span>
+              </div>
+            `;
+          }).join('') : '';
+
+          return `
+            <div class="space-y-0.5 pl-2">
+              <div class="flex items-center justify-between gap-1 px-1.5 py-1.5 rounded-lg ${isSubjActive ? 'bg-indigo-50 dark:bg-indigo-500/15 text-indigo-700 dark:text-indigo-300' : 'hover:bg-slate-100 dark:hover:bg-slate-800/70'}">
+                <button type="button" onclick="toggleSubjectExpand('${subj.id}')" class="p-0.5 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 shrink-0">
+                  <i data-lucide="${sExp ? 'chevron-down' : 'chevron-right'}" class="w-3.5 h-3.5"></i>
+                </button>
+                <button type="button" onclick="setScope('subject', '${subj.id}')" class="flex-1 min-w-0 text-left text-xs font-semibold truncate">${esc(subj.name)}</button>
+                <span class="text-[10px] font-bold text-slate-400 shrink-0">${subjQs.length}</span>
+                <button type="button" onclick="openSubjectModal('${subj.id}')" class="p-0.5 text-slate-400 hover:text-indigo-500 shrink-0" title="Renomear">
+                  <i data-lucide="pencil" class="w-3 h-3"></i>
+                </button>
+              </div>
+              ${chapsHtml}
+            </div>
+          `;
+        }).join('') || '<div class="pl-6 py-1 text-[11px] text-slate-400 italic">Nenhuma matéria cadastrada</div>' : '';
+
+        return `
+          <div class="space-y-0.5">
+            <div class="flex items-center justify-between gap-1 px-1.5 py-1.5 rounded-xl ${isAreaActive ? 'bg-indigo-50 dark:bg-indigo-500/15 text-indigo-700 dark:text-indigo-300' : 'hover:bg-slate-100 dark:hover:bg-slate-800/70'}">
+              <button type="button" onclick="toggleAreaExpand('${area.id}')" class="p-0.5 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 shrink-0">
+                <i data-lucide="${isExpanded ? 'chevron-down' : 'chevron-right'}" class="w-3.5 h-3.5"></i>
+              </button>
+              <button type="button" onclick="setScope('area', '${area.id}')" class="flex-1 min-w-0 text-left text-[11px] font-extrabold uppercase tracking-wide truncate">${esc(area.short)}</button>
+              <span class="px-1.5 py-0.5 rounded-full text-[10px] font-bold bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 shrink-0">${areaQs.length}</span>
+            </div>
+            ${subjsHtml}
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderHeaderAndStats() {
+      const bc = document.getElementById('header-breadcrumb');
+      const title = document.getElementById('header-title');
+      const statsEl = document.getElementById('dashboard-stats');
+
+      if (trailViewActive) {
+        if (bc) bc.textContent = 'Plano de 44 Semanas';
+        if (title) title.textContent = 'Trilha de Estudos';
+        if (statsEl) statsEl.classList.add('hidden');
+        return;
+      }
+
+      if (statsEl) statsEl.classList.remove('hidden');
+
+      if (activeScope.type === 'all') {
+        if (bc) bc.textContent = 'Edital PSCPP';
+        if (title) title.textContent = 'Todas as Áreas';
+      } else if (activeScope.type === 'area') {
+        const a = AREAS.find(x => x.id === activeScope.id);
+        if (bc) bc.textContent = 'Área do Edital';
+        if (title) title.textContent = a ? a.short : 'Área';
+      } else if (activeScope.type === 'subject') {
+        const s = state.subjects.find(x => x.id === activeScope.id);
+        const a = s ? AREAS.find(x => x.id === s.areaId) : null;
+        if (bc) bc.textContent = a ? a.short : 'Matéria';
+        if (title) title.textContent = s ? s.name : 'Matéria';
+      } else if (activeScope.type === 'chapter') {
+        const c = state.chapters.find(x => x.id === activeScope.id);
+        const s = c ? state.subjects.find(x => x.id === c.subjectId) : null;
+        if (bc) bc.textContent = s ? s.name : 'Capítulo';
+        if (title) title.textContent = c ? c.name : 'Capítulo';
+      }
+
+      if (!statsEl) return;
+      const qs = getScopeQuestions();
+      const total = qs.length;
+      let correct = 0;
+      let wrong = 0;
+      qs.forEach(q => {
+        if (q.selected) {
+          if (q.selected === q.answer) correct++;
+          else wrong++;
+        }
+      });
+      const answered = correct + wrong;
+      const pct = answered > 0 ? Math.round((correct / answered) * 100) : 0;
+
+      statsEl.innerHTML = `
+        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-3.5">
+          <div class="text-[11px] text-slate-500 dark:text-slate-400 font-medium">Questões</div>
+          <div class="text-xl font-extrabold mt-0.5">${total}</div>
+        </div>
+        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-3.5">
+          <div class="text-[11px] text-slate-500 dark:text-slate-400 font-medium">Acertos</div>
+          <div class="text-xl font-extrabold text-emerald-600 dark:text-emerald-400 mt-0.5">${correct}</div>
+        </div>
+        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-3.5">
+          <div class="text-[11px] text-slate-500 dark:text-slate-400 font-medium">Erros</div>
+          <div class="text-xl font-extrabold text-rose-600 dark:text-rose-400 mt-0.5">${wrong}</div>
+        </div>
+        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-3.5">
+          <div class="text-[11px] text-slate-500 dark:text-slate-400 font-medium">Aproveitamento</div>
+          <div class="text-xl font-extrabold text-indigo-600 dark:text-indigo-400 mt-0.5">${pct}%</div>
+        </div>
+      `;
+    }
+
+    function renderAll() {
+      renderSidebar();
+      renderHeaderAndStats();
+
+      const chaptersBar = document.getElementById('subject-chapters-bar');
+      const filtersBar = document.getElementById('filters-bar');
+      const listView = document.getElementById('questions-list-view');
+      const sessionView = document.getElementById('session-view');
+      const trailView = document.getElementById('trail-view');
+
+      if (trailViewActive) {
+        if (chaptersBar) chaptersBar.classList.add('hidden');
+        if (filtersBar) filtersBar.classList.add('hidden');
+        if (listView) listView.classList.add('hidden');
+        if (sessionView) sessionView.classList.add('hidden');
+        if (trailView) { trailView.classList.remove('hidden'); renderTrailView(); }
+      } else if (sessionActive) {
+        if (chaptersBar) chaptersBar.classList.add('hidden');
+        if (filtersBar) filtersBar.classList.add('hidden');
+        if (listView) listView.classList.add('hidden');
+        if (trailView) trailView.classList.add('hidden');
+        if (sessionView) { sessionView.classList.remove('hidden'); renderSessionView(); }
+      } else {
+        if (trailView) trailView.classList.add('hidden');
+        if (sessionView) sessionView.classList.add('hidden');
+        if (filtersBar) filtersBar.classList.remove('hidden');
+        if (listView) listView.classList.remove('hidden');
+        renderSubjectChaptersBar();
+        renderFiltersAndList();
+      }
+
+      if (window.lucide) lucide.createIcons();
+    }
+
+    // ==================== SINCRONIZAÇÃO VIA GITHUB ====================
+    function getGithubConfig() {
+      try {
+        const raw = localStorage.getItem(GH_CONFIG_KEY);
+        return raw ? JSON.parse(raw) : { user: '', repo: '', token: '' };
+      } catch (e) {
+        return { user: '', repo: '', token: '' };
+      }
+    }
+
+    function updateGithubBadge() {
+      const cfg = getGithubConfig();
+      const pill = document.getElementById('gh-status-pill');
+      const ok = !!(cfg.user && cfg.repo && cfg.token);
+      if (pill) {
+        pill.textContent = ok ? `Conectado: ${cfg.repo}` : 'Não configurado';
+        pill.className = 'px-2.5 py-0.5 rounded-full text-[10px] font-bold ' + (
+          ok ? 'bg-emerald-100 text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-300' : 'bg-slate-200 text-slate-600 dark:bg-slate-700 dark:text-slate-300'
+        );
+      }
+      if (!window.cloudSync) {
+        window.setSyncStatus(ok ? 'synced' : 'idle', ok ? `GitHub: ${cfg.repo}` : 'Sincronizar via GitHub');
+      }
+    }
+
+    function openGithubSyncModal() {
+      const cfg = getGithubConfig();
+      const u = document.getElementById('gh-user');
+      const r = document.getElementById('gh-repo');
+      const t = document.getElementById('gh-token');
+      if (u) u.value = cfg.user || '';
+      if (r) r.value = cfg.repo || '';
+      if (t) t.value = cfg.token || '';
+      updateGithubBadge();
+      openModal('modal-github-sync');
+    }
+
+    function saveGithubConfig() {
+      const user = (document.getElementById('gh-user').value || '').trim();
+      const repo = (document.getElementById('gh-repo').value || '').trim();
+      const token = (document.getElementById('gh-token').value || '').trim();
+      if (!user || !repo || !token) {
+        showToast('Preencha usuário, repositório e token.', 'error');
+        return;
+      }
+      localStorage.setItem(GH_CONFIG_KEY, JSON.stringify({ user, repo, token }));
+      updateGithubBadge();
+      showToast('Configuração do GitHub salva!');
+    }
+
+    function clearGithubConfig() {
+      localStorage.removeItem(GH_CONFIG_KEY);
+      document.getElementById('gh-token').value = '';
+      updateGithubBadge();
+      showToast('Token removido.', 'info');
+    }
+
+    function utf8ToBase64(str) {
+      return btoa(unescape(encodeURIComponent(str)));
+    }
+
+    function base64ToUtf8(b64) {
+      return decodeURIComponent(escape(atob(b64.replace(/\s+/g, ''))));
+    }
+
+    async function githubPushData() {
+      const cfg = getGithubConfig();
+      if (!cfg.user || !cfg.repo || !cfg.token) {
+        showToast('Configure usuário, repositório e token primeiro.', 'error');
+        return;
+      }
+      const btn = document.getElementById('btn-gh-push');
+      if (btn) btn.disabled = true;
+      window.setSyncStatus('syncing', 'Enviando para GitHub...');
+      try {
+        const apiUrl = `https://api.github.com/repos/${cfg.user}/${cfg.repo}/contents/${GH_DATA_FILE}`;
+        let sha = null;
+        const getRes = await fetch(apiUrl, {
+          headers: { Authorization: `Bearer ${cfg.token}`, Accept: 'application/vnd.github+json' }
+        });
+        if (getRes.ok) {
+          const info = await getRes.json();
+          sha = info.sha;
+        }
+        const body = {
+          message: `Atualiza ${GH_DATA_FILE} via PSCPP Questões Hub`,
+          content: utf8ToBase64(JSON.stringify(state, null, 2)),
+          ...(sha ? { sha } : {})
+        };
+        const putRes = await fetch(apiUrl, {
+          method: 'PUT',
+          headers: {
+            Authorization: `Bearer ${cfg.token}`,
+            Accept: 'application/vnd.github+json',
+            'Content-Type': 'application/json'
+          },
+          body: JSON.stringify(body)
+        });
+        if (!putRes.ok) {
+          const err = await putRes.json().catch(() => ({}));
+          throw new Error(err.message || `HTTP ${putRes.status}`);
+        }
+        window.setSyncStatus('synced', `GitHub: ${cfg.repo}`);
+        showToast('Dados enviados para o GitHub!');
+      } catch (err) {
+        window.setSyncStatus('error', 'Erro no GitHub');
+        showToast(`Erro ao enviar: ${err.message}`, 'error');
+      } finally {
+        if (btn) btn.disabled = false;
+      }
+    }
+
+    async function githubPullData(mode = 'merge') {
+      const cfg = getGithubConfig();
+      if (!cfg.user || !cfg.repo || !cfg.token) {
+        showToast('Configure usuário, repositório e token primeiro.', 'error');
+        return;
+      }
+      window.setSyncStatus('syncing', 'Baixando do GitHub...');
+      try {
+        const apiUrl = `https://api.github.com/repos/${cfg.user}/${cfg.repo}/contents/${GH_DATA_FILE}`;
+        const res = await fetch(apiUrl, {
+          headers: { Authorization: `Bearer ${cfg.token}`, Accept: 'application/vnd.github+json' }
+        });
+        if (!res.ok) throw new Error(`HTTP ${res.status} (arquivo ${GH_DATA_FILE} não encontrado?)`);
+        const info = await res.json();
+        const remote = JSON.parse(base64ToUtf8(info.content || ''));
+        if (mode === 'replace') {
+          window.applyCloudState(remote);
+          saveState();
+          showToast('Dados substituídos pelo GitHub!');
+        } else {
+          const mergeById = (localArr = [], remoteArr = []) => {
+            const map = new Map();
+            localArr.forEach(x => map.set(x.id, x));
+            remoteArr.forEach(x => { if (!map.has(x.id)) map.set(x.id, x); });
+            return Array.from(map.values());
+          };
+          state.subjects = mergeById(state.subjects, remote.subjects);
+          state.chapters = mergeById(state.chapters, remote.chapters);
+          state.summaries = mergeById(state.summaries, remote.summaries);
+          state.questions = mergeById(state.questions, remote.questions);
+          if (remote.trailItems && (!state.trailItems || state.trailItems.length === 0)) {
+            state.trailItems = remote.trailItems;
+          }
+          if (remote.trailProgress) {
+            state.trailProgress = { ...(state.trailProgress || {}), ...remote.trailProgress };
+          }
+          saveState();
+          renderAll();
+          showToast('Dados mesclados do GitHub!');
+        }
+        window.setSyncStatus('synced', `GitHub: ${cfg.repo}`);
+      } catch (err) {
+        window.setSyncStatus('error', 'Erro no GitHub');
+        showToast(`Erro ao baixar: ${err.message}`, 'error');
+      }
+    }
+
+    window.getAppState = () => state;
+    window.applyCloudState = (incoming) => {
+      if (!incoming || typeof incoming !== 'object') return;
+      state = {
+        ...state,
+        ...incoming,
+        subjects: Array.isArray(incoming.subjects) ? incoming.subjects : state.subjects,
+        chapters: Array.isArray(incoming.chapters) ? incoming.chapters : state.chapters,
+        summaries: Array.isArray(incoming.summaries) ? incoming.summaries : state.summaries,
+        questions: Array.isArray(incoming.questions) ? incoming.questions : state.questions,
+        trailProgress: incoming.trailProgress && typeof incoming.trailProgress === 'object' ? incoming.trailProgress : state.trailProgress
+      };
+      applyTheme();
+      renderAll();
+    };
+
     // ==================== INICIALIZAÇÃO ====================
     window.onload = () => {
       loadLocalState();
@@ -2904,7 +3410,6 @@
     const firebaseConfig = typeof __firebase_config !== 'undefined' ? JSON.parse(__firebase_config) : null;
 
     if (!firebaseConfig) {
-      // No GitHub Pages não há Firebase embutido; preserva o status do GitHub Sync
       try {
         const ghRaw = localStorage.getItem('pscpp_questoes_hub_gh_config_v1');
         const gh = ghRaw ? JSON.parse(ghRaw) : null;
@@ -2938,7 +3443,6 @@
             return;
           }
 
-          // Caminho privado do usuário: /artifacts/{appId}/users/{userId}/pscpp_data/state
           const stateDocRef = doc(db, 'artifacts', appId, 'users', user.uid, 'pscpp_data', 'state');
 
           window.cloudSync = {
@@ -3005,7 +3509,6 @@
             }
           );
         } catch (err) {
-          // Sem permissão no Firestore ou offline: usa o status local/GitHub sem erro no console
           console.warn('Nuvem Firebase indisponível, usando modo local/GitHub:', err.message);
           window.cloudSync = null;
           fallbackToGithubStatus();
