@@ -2691,6 +2691,762 @@
       "image": "",
       "selected": null,
       "eliminated": []
+    },
+    {
+      "id": "q_1798826798898_mfld8",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "correta",
+      "stem": "De acordo com o Capítulo 1, Seção A, de Arte Naval, qual é a definição técnica correta de embarcação (vessel) em seu sentido de uso geral?",
+      "options": {
+        "A": "Construção exclusivamente metálica ou de madeira, autopropulsada, destinada apenas ao transporte comercial de cargas sólidas em alto-mar.",
+        "B": "Construção feita de madeira, concreto, aço, alumínio ou da combinação desses e outros materiais, que flutua e se destina a transportar pela água pessoas e/ou cargas diversas sólidas ou líquidas.",
+        "C": "Qualquer estrutura flutuante com mais de 24 metros de comprimento dotada de mastreação completa e propulsão mecânica, excluídas as unidades destinadas ao transporte de líquidos.",
+        "D": "Corpo flutuante desprovido de forma geométrica definida e sem plano de simetria, construído exclusivamente para serviços auxiliares portuários e fluviais.",
+        "E": "Termo restrito às unidades de combate arvorando pavilhão nacional, empregadas pela Marinha de Guerra em operações oceânicas de superfície."
+      },
+      "answer": "B",
+      "comment": "Fundamento técnico (art. 1.1): Embarcação (vessel) é o termo mais abrangente da nomenclatura naval. Caracteriza-se por três atributos essenciais: (1) variedade de materiais construtivos (madeira, concreto, aço, alumínio ou combinação desses e outros materiais); (2) capacidade de flutuar; e (3) destinação ao transporte pela água de pessoas e/ou cargas diversas sólidas ou líquidas.A (Incorreta): exclui concreto, alumínio e materiais combinados, além de restringir indevidamente à autopropulsão e a cargas sólidas.C (Incorreta): não há exigência de porte mínimo (24 m), de mastreação nem exclusão de cargas líquidas.D (Incorreta): mistura de forma imprópria o conceito de casco (art. 1.2) com uma restrição apenas a serviços portuários.E (Incorreta): restringe o conceito geral a navios de guerra, o que contraria o caráter universal de embarcação.",
+      "reference": "Arte Naval (8ª ed.), Cap. 1, Seção A, art. 1.1",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798826798898_frtsj",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "correta",
+      "stem": "Julgue a assertiva a seguir como Certa ou Errada: No léxico técnico apresentado em Arte Naval, os termos nau e nave constituem designações técnicas contemporâneas recomendadas para navios mercantes de grande porte, enquanto barco (boat) possui significado distinto de embarcação e é amplamente empregado na documentação oficial da Marinha.",
+      "options": {
+        "A": "Certo — a assertiva está integralmente de acordo com o texto de Arte Naval.",
+        "B": "Errado — a assertiva contém erro conceitual em relação ao texto de Arte Naval.",
+        "C": "Parcialmente certo — aplicável apenas a navios mercantes de longo curso.",
+        "D": "Parcialmente certo — aplicável apenas a embarcações de recreio.",
+        "E": "Prejudicado — o conceito pertence ao Capítulo 3, não ao Capítulo 1."
+      },
+      "answer": "E",
+      "comment": "Fundamento técnico (art. 1.1): A assertiva contém dois erros diretos em relação ao texto da obra:TermoSignificado / PorteUso atual segundo Arte NavalEmbarcação (vessel)Uso geral (flutua e transporta pessoas/cargas)Amplo; na MB, designa embarcações transportáveis a bordo e de serviços de porto.Barco (boat)Mesmo significado de embarcaçãoUsa-se pouco.Navio (ship)Embarcações de maior porteUso técnico corrente.Nau, naveEmbarcações de maior portePalavras antiquadas, hoje usadas apenas no sentido figurado.Vaso de guerra, belonaveNavios de guerraPouco usados hoje em dia.",
+      "reference": "Arte Naval (8ª ed.), Cap. 1, Seção A, art. 1.1",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798826798898_2t02e",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "incorreta",
+      "stem": "Com base no art. 1.1 de Arte Naval, assinale a alternativa INCORRETA quanto à terminologia de embarcações e navios:",
+      "options": {
+        "A": "O termo navio (ship) é empregado, de modo geral, para designar as embarcações de maior porte.",
+        "B": "Na nossa Marinha, o termo embarcação designa particularmente qualquer das embarcações transportáveis a bordo dos navios.",
+        "C": "Na nossa Marinha, o termo embarcação também designa as unidades empregadas pelos estabelecimentos navais, ou particulares, para seus serviços de porto.",
+        "D": "Na terminologia naval brasileira vigente, vaso de guerra e belonave substituíram a expressão navio de guerra por serem designações técnicas mais atuais.",
+        "E": "O vocábulo barco (boat) possui o mesmo significado geral de embarcação, porém seu emprego é reduzido na prática marinheira."
+      },
+      "answer": "D",
+      "comment": "Fundamento técnico (art. 1.1): A alternativa D é INCORRETA porque o autor registra exatamente o oposto: vaso de guerra e belonave eram termos empregados para designar navios de guerra, mas hoje em dia são também pouco usados.A, B, C e E (Corretas): reproduzem fielmente a distinção de porte para navio (ship), o emprego particular do termo embarcação na Marinha do Brasil (embarcações miúdas levadas a bordo e embarcações de serviço de porto de estabelecimentos navais ou particulares) e a equivalência semântica pouco usada de barco (boat).",
+      "reference": "Arte Naval (8ª ed.), Cap. 1, Seção A, art. 1.1",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798826798898_asl3z",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "ce",
+      "stem": "Analise as assertivas I a V sobre o conceito de casco (hull), conforme o art. 1.2 de Arte Naval:I. O casco corresponde ao corpo do navio sem mastreação, ou aparelhos acessórios, ou qualquer outro arranjo.II. Normalmente, o casco possui uma forma geométrica simples e perfeitamente definida por sólidos elementares.III. A principal característica da forma do casco é apresentar, na maioria dos casos, um plano de simetria denominado plano diametral.IV. O plano diametral é um plano imaginário que se concebe passando pela quilha do navio.V. As qualidades náuticas de um navio independem da forma do casco, decorrendo exclusivamente da potência de suas máquinas propulsoras.Assinale a sequência correta:",
+      "options": {
+        "A": "C – C – E – C – E",
+        "B": "E – E – C – C – C",
+        "C": "C – E – C – C – E",
+        "D": "C – E – E – C – E",
+        "E": "E – C – C – E – E"
+      },
+      "answer": "C",
+      "comment": "Análise item a item (art. 1.2):I (Certa): definição literal de casco (hull): corpo do navio sem mastreação, aparelhos acessórios ou qualquer outro arranjo.II (Errada): o texto afirma expressamente que, normalmente, o casco não possui uma forma geométrica definida (razão pela qual sua representação exige o plano de linhas, art. 2.39).III (Certa): a principal característica de sua forma é ter, na maioria dos casos, um plano de simetria chamado plano diametral.IV (Certa): o plano diametral é o plano imaginário que se imagina passar pela quilha.V (Errada): da forma adequada do casco dependem diretamente as qualidades náuticas do navio (art. 1.2 e art. 5.15.2).Sequência correta: C – E – C – C – E (alternativa C).",
+      "reference": "Arte Naval (8ª ed.), Cap. 1, Seção A, art. 1.2",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798826798898_hmuy9",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "correta",
+      "stem": "Conforme explicitado no art. 1.2 (com remissão ao art. 5.15.2) de Arte Naval, quais são as qualidades náuticas de um navio que dependem diretamente da forma adequada do casco?",
+      "options": {
+        "A": "Resistência mínima à propulsão, mobilidade e estabilidade de plataforma.",
+        "B": "Resistência estrutural, flutuabilidade, estanqueidade e estabilidade estática.",
+        "C": "Capacidade ofensiva, capacidade defensiva, raio de ação e autonomia.",
+        "D": "Velocidade de cruzeiro, tempo de reação, trim e arqueação bruta.",
+        "E": "Borda-livre positiva, deslocamento padrão, calado moldado e pontal."
+      },
+      "answer": "A",
+      "comment": "Fundamento técnico (art. 1.2 c/c art. 5.15.2): A obra distingue claramente as qualidades técnicas de um navio (art. 5.15) e suas qualidades militares (art. 5.16):CategoriaArtigoElementos componentesQualidades náuticasArt. 1.2 e 5.15.2Resistência mínima à propulsão, mobilidade e estabilidade de plataforma (dependem da forma adequada do casco).Qualidades essenciaisArt. 5.15.1Resistência estrutural, flutuabilidade, estanqueidade e estabilidade.Qualidades militaresArt. 5.16Capacidade ofensiva, capacidade defensiva, raio de ação, autonomia, velocidade e tempo de reação.",
+      "reference": "Arte Naval (8ª ed.), Cap. 1, Seção A, art. 1.2 (c/c art. 5.15.2)",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798826798898_ab4hm",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "correta",
+      "stem": "Julgue a assertiva a seguir como Certa ou Errada: Embora a existência do plano diametral passando pela quilha seja a principal característica geométrica do casco, Arte Naval ressalva que essa simetria se verifica \"na maioria dos casos\", e não de maneira absoluta em toda e qualquer embarcação.",
+      "options": {
+        "A": "Certo — a assertiva está integralmente de acordo com o texto de Arte Naval.",
+        "B": "Errado — a assertiva contém erro conceitual em relação ao texto de Arte Naval.",
+        "C": "Parcialmente certo — aplicável apenas a navios de madeira.",
+        "D": "Parcialmente certo — aplicável apenas a submarinos nucleares.",
+        "E": "Prejudicado — o conceito pertence ao Capítulo 2, não ao Capítulo 1."
+      },
+      "answer": "A",
+      "comment": "Fundamento técnico (art. 1.2): O texto é cuidadoso ao afirmar que \"a principal característica de sua forma é ter na maioria dos casos um plano de simetria (plano diametral) que se imagina passar pela quilha\". Essa ressalva evita generalização absoluta, pois existem embarcações e cascos com assimetrias específicas (por exemplo, certos projetos especiais ou configurações assimétricas de convés e casarias).",
+      "reference": "Arte Naval (8ª ed.), Cap. 1, Seção A, art. 1.2",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798826798898_7lhhq",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "correta",
+      "stem": "Segundo o art. 1.3 de Arte Naval, como se define tecnicamente a proa (bow ou foreship) e qual é o propósito quase sempre buscado em sua conformação exterior?",
+      "options": {
+        "A": "Extremidade de ré no sentido da marcha a vante, projetada para acelerar o escoamento turbulento junto ao leme e aumentar o recuo do hélice.",
+        "B": "Região central do costado a meia-nau, conformada com curvatura vertical para maximizar o volume interno dos tanques de carga.",
+        "C": "Extremidade de vante do navio no sentido de sua marcha normal, quase sempre com forma exterior adequada para mais facilmente fender o mar.",
+        "D": "Parte inferior da estrutura longitudinal do fundo, estendendo-se da roda de proa ao cadaste para resistir aos esforços de alquebramento.",
+        "E": "Superestrutura elevada localizada à frente do passadiço, destinada exclusivamente ao alojamento dos aparelhos de fundear e suspender."
+      },
+      "answer": "C",
+      "comment": "Fundamento técnico (art. 1.3): A proa (bow ou foreship) é a extremidade de vante do navio no sentido de sua marcha normal. Seu formato afilado ou especialmente modelado visa mais facilmente fender o mar (cortar a massa líquida e reduzir a resistência ao avanço).A (Incorreta): descreve a popa (e distorce sua finalidade hidrodinâmica).B (Incorreta): descreve a região a meia-nau.D (Incorreta): descreve a quilha e seus esforços estruturais longitudinais.E (Incorreta): confunde a extremidade do casco (proa) com a superestrutura do castelo de proa (art. 1.38).",
+      "reference": "Arte Naval (8ª ed.), Cap. 1, Seção A, art. 1.3",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798826798898_ms4lz",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "correta",
+      "stem": "Julgue a assertiva a seguir como Certa ou Errada: A popa (stern ou aftship) é a extremidade de ré do navio e quase sempre possui forma exterior adequada para facilitar o fluxo da água produzido pelo navio em seu movimento, visando tornar mais eficiente a ação do leme e do hélice.",
+      "options": {
+        "A": "Certo — a assertiva está integralmente de acordo com o texto de Arte Naval.",
+        "B": "Errado — a assertiva contém erro conceitual em relação ao texto de Arte Naval.",
+        "C": "Parcialmente certo — aplicável apenas a embarcações a vela.",
+        "D": "Parcialmente certo — aplicável apenas a rebocadores de porto.",
+        "E": "Prejudicado — o conceito pertence ao Capítulo 6, não ao Capítulo 1."
+      },
+      "answer": "A",
+      "comment": "Fundamento técnico (art. 1.4): O art. 1.4 define com precisão a função hidrodinâmica da popa (stern ou aftship): enquanto a proa abre caminho fendendo o mar (art. 1.3), a popa afina ou se conforma de modo a facilitar o fluxo da água gerado pelo deslocamento do casco, assegurando escoamento regular e eficiente sobre o leme e o hélice.",
+      "reference": "Arte Naval (8ª ed.), Cap. 1, Seção A, art. 1.4",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798826798898_2fdlw",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "incorreta",
+      "stem": "Acerca dos bordos (sides) do navio, tratados no art. 1.5 de Arte Naval, assinale a alternativa INCORRETA:",
+      "options": {
+        "A": "Os bordos constituem as partes laterais do casco do navio.",
+        "B": "Boreste (BE / starboard side) corresponde ao bordo situado à direita de um observador no plano diametral olhando para a proa.",
+        "C": "Bombordo (BB / port side) corresponde ao bordo situado à esquerda de um observador no plano diametral olhando para a proa.",
+        "D": "Na terminologia marítima empregada em Portugal, utiliza-se o termo estibordo em lugar de boreste.",
+        "E": "A definição de boreste e bombordo altera-se conforme o sentido de marcha, invertendo-se automaticamente quando o navio dá máquinas atrás."
+      },
+      "answer": "E",
+      "comment": "Fundamento técnico (art. 1.5): A alternativa E é INCORRETA. Os bordos (BE e BB) são referenciais geométricos fixos da estrutura do casco, definidos supondo o observador situado no plano diametral e olhando para a proa. Mesmo que o navio dê máquinas atrás (marcha AR) ou que um tripulante olhe para a popa, Boreste e Bombordo jamais mudam de lado no casco.A, B, C e D (Corretas): correspondem exatamente ao texto do art. 1.5.",
+      "reference": "Arte Naval (8ª ed.), Cap. 1, Seção A, art. 1.5",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798826798898_7amu6",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "correta",
+      "stem": "Na correspondência terminológica internacional e lusófona apresentada no art. 1.5 de Arte Naval, qual associação entre termo brasileiro, expressão em inglês, sigla brasileira e termo português está integralmente correta?",
+      "options": {
+        "A": "Boreste — port side — sigla BB — estibordo em Portugal.",
+        "B": "Bombordo — starboard side — sigla BB — estibordo em Portugal.",
+        "C": "Boreste — aftship side — sigla BE — bombordo em Portugal.",
+        "D": "Boreste — starboard side — sigla BE — estibordo em Portugal.",
+        "E": "Bombordo — foreship side — sigla BE — babordo em Portugal."
+      },
+      "answer": "D",
+      "comment": "Tabela comparativa dos bordos (art. 1.5):Lado (olhando p/ proa)BrasilSiglaInglêsPortugalDireitaBoresteBEstarboard sideestibordoEsquerdaBombordoBBport sidebombordoPortanto, somente a alternativa D apresenta a correspondência completa e exata.",
+      "reference": "Arte Naval (8ª ed.), Cap. 1, Seção A, art. 1.5",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798826798898_qs2gc",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "ce",
+      "stem": "Um marinheiro posiciona-se exatamente sobre o plano diametral de um navio, porém voltado com o rosto para a popa. Avalie as assertivas I a V à luz dos arts. 1.2 a 1.5 de Arte Naval:I. O bordo situado à direita física desse observador continua sendo denominado Boreste (BE).II. O bordo situado à esquerda física desse observador, nas condições descritas, é o Boreste (BE / starboard side).III. A extremidade à sua frente é a popa (stern ou aftship), projetada para facilitar o fluxo da água para o leme e o hélice.IV. À sua retaguarda encontra-se a proa (bow ou foreship), extremidade de vante no sentido da marcha normal.V. O plano que passa sob seus pés, dividindo o casco simetricamente pela quilha, denomina-se plano diametral.Assinale a sequência correta:",
+      "options": {
+        "A": "C – C – C – E – C",
+        "B": "E – C – C – C – C",
+        "C": "C – E – C – C – E",
+        "D": "E – E – C – C – C",
+        "E": "E – C – E – C – C"
+      },
+      "answer": "B",
+      "comment": "Análise espacial (arts. 1.2 a 1.5): A convenção exige que o observador olhe para a proa. Se ele se vira 180° e olha para a popa, suas direções físicas direita/esquerda invertem-se em relação aos bordos fixos do navio:I (Errada): à sua direita física passa a ficar o Bombordo (BB), não o Boreste.II (Certa): à sua esquerda física encontra-se o Boreste (BE / starboard side).III (Certa): olhando para ré, ele vê a popa (stern / aftship).IV (Certa): às suas costas fica a proa (bow / foreship).V (Certa): ele permanece sobre o plano diametral.Sequência correta: E – C – C – C – C (alternativa B).",
+      "reference": "Arte Naval (8ª ed.), Cap. 1, Seção A, arts. 1.2 a 1.5",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798826798898_md4dt",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "correta",
+      "stem": "Julgue a assertiva a seguir como Certa ou Errada: De acordo com os arts. 1.3 e 1.4 de Arte Naval, a proa tem forma exterior adequada para tornar mais eficiente a ação do leme e do hélice, ao passo que a popa tem forma exterior concebida prioritariamente para fender o mar.",
+      "options": {
+        "A": "Certo — a assertiva está integralmente de acordo com o texto de Arte Naval.",
+        "B": "Errado — a assertiva contém erro conceitual em relação ao texto de Arte Naval.",
+        "C": "Parcialmente certo — aplicável apenas a navios de dois hélices.",
+        "D": "Parcialmente certo — aplicável apenas a navios com proa bulbosa.",
+        "E": "Prejudicado — o conceito pertence ao Capítulo 3, não ao Capítulo 1."
+      },
+      "answer": "B",
+      "comment": "Fundamento técnico (arts. 1.3 e 1.4): A assertiva inverteu as definições funcionais das duas extremidades: a proa tem forma exterior adequada para mais facilmente fender o mar (art. 1.3), enquanto a popa tem forma exterior adequada para facilitar o fluxo da água produzido pelo movimento do navio e tornar mais eficiente a ação do leme e do hélice (art. 1.4).",
+      "reference": "Arte Naval (8ª ed.), Cap. 1, Seção A, arts. 1.3 e 1.4",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798826798898_hoddt",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "correta",
+      "stem": "Na Vista Exterior do navio (Fig. 1-3 de Arte Naval), observa-se a disposição geométrica entre linha-d'água, calado, borda-livre e pontal. Qual afirmativa descreve corretamente essa relação?",
+      "options": {
+        "A": "O calado (AV e AR) mede-se abaixo da linha-d'água, a borda-livre situa-se acima da linha-d'água até a altura do convés/borda, e o pontal abrange a altura vertical total correspondente do casco.",
+        "B": "O calado é medido exclusivamente acima da linha-d'água, enquanto a borda-livre corresponde à altura imersa da quilha até o plano de flutuação.",
+        "C": "O pontal representa a largura transversal máxima do casco medida entre o costado de boreste e o costado de bombordo na seção mestra.",
+        "D": "A linha-d'água coincide obrigatoriamente com o limite superior do castelo de proa e com o convés do tombadilho de popa.",
+        "E": "O calado AR refere-se sempre à extremidade de vante junto à roda de proa, e o calado AV refere-se à extremidade de ré junto ao cadaste."
+      },
+      "answer": "A",
+      "comment": "Fundamento técnico (Fig. 1-3): Na Vista Exterior, as medidas verticais do casco organizam-se a partir da linha-d'água (item 10): abaixo dela situam-se as obras vivas (11) e medem-se os calados AV (09, a vante) e AR (17, a ré); acima dela situam-se as obras mortas (15) e mede-se a borda-livre (12). O pontal (14) compreende a altura vertical total do casco (conceitualmente, Pontal = Calado + Borda-livre).B (Incorreta): inverte calado e borda-livre.C (Incorreta): define a boca (item 19), não o pontal.D (Incorreta): a linha-d'água é a interseção da superfície da água com o casco, nunca o convés das superestruturas.E (Incorreta): AV significa a vante (proa) e AR significa a ré (popa).",
+      "reference": "Arte Naval (8ª ed.), Cap. 1, Seção A, Fig. 1-3",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798826798898_2sbgo",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "incorreta",
+      "stem": "Considerando os 19 elementos identificados na Fig. 1-3 (Vista exterior) do Capítulo 1 de Arte Naval, assinale a alternativa INCORRETA:",
+      "options": {
+        "A": "O plano diametral passa longitudinalmente pelo centro do navio, separando o bordo de boreste do bordo de bombordo.",
+        "B": "A bochecha situa-se na parte curva do costado a vante, próximo à proa e abaixo do castelo.",
+        "C": "A alheta corresponde à região extrema de vante do costado, localizada imediatamente acima da linha de flutuação junto à roda de proa.",
+        "D": "A boca representa a dimensão transversal (largura) do casco medida de um bordo ao outro.",
+        "E": "O convés aparece como o pavimento superior contínuo situado entre o castelo a vante e o tombadilho a ré."
+      },
+      "answer": "C",
+      "comment": "Fundamento técnico (Fig. 1-3): A alternativa C é INCORRETA porque o item 16 da Fig. 1-3 (Alheta) localiza-se na região curva do costado a ré, junto à popa/tombadilho — nunca a vante junto à roda de proa (posição que pertence à bochecha, item 04).A, B, D e E (Corretas): reproduzem fielmente os itens 05 (Plano Diametral), 06 (Bombordo), 08 (Boreste), 04 (Bochecha), 19 (Boca) e 07 (Convés) da Fig. 1-3.",
+      "reference": "Arte Naval (8ª ed.), Cap. 1, Seção A, Fig. 1-3",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798826798898_lnshi",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "correta",
+      "stem": "De acordo com o art. 1.11 e a Fig. 1-3 de Arte Naval, qual é o plano de referência que delimita rigorosamente as obras vivas do casco?",
+      "options": {
+        "A": "O plano do convés resistente, ficando as obras vivas restritas ao espaço acima do convés principal.",
+        "B": "O plano de flutuação leve, correspondendo às obras vivas apenas a porção submersa com o navio inteiramente descarregado.",
+        "C": "O plano diametral longitudinal, que divide as obras vivas em boreste imerso e bombordo emerso.",
+        "D": "O plano da linha de base na quilha, abrangendo somente a chapa quilha e as fiadas do resbordo.",
+        "E": "O plano de flutuação em plena carga (art. 2.2), sendo obras vivas a parte do casco abaixo desse plano, total ou quase totalmente imersa."
+      },
+      "answer": "E",
+      "comment": "Fundamento técnico (art. 1.11 c/c art. 2.2): O art. 1.11 define obras vivas como a \"parte do casco abaixo do plano de flutuação em plena carga (art. 2.2), isto é, a parte que fica total ou quase totalmente imersa\".A, B, C e D (Incorretas): nenhum outro plano (convés resistente, flutuação leve, plano diametral ou linha de base) serve de limite superior definidor das obras vivas segundo o art. 1.11.",
+      "reference": "Arte Naval (8ª ed.), Cap. 1, Seção A, art. 1.11 (c/c art. 2.2)",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798826798898_au78a",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "correta",
+      "stem": "Julgue a assertiva a seguir como Certa ou Errada: Segundo o art. 1.11 de Arte Naval, os termos obras vivas e carena possuem exatamente a mesma acepção restrita, designando ambos exclusivamente o volume interno dos tanques de lastro situados abaixo da linha-d'água.",
+      "options": {
+        "A": "Certo — a assertiva está integralmente de acordo com o texto de Arte Naval.",
+        "B": "Errado — a assertiva contém erro conceitual em relação ao texto de Arte Naval.",
+        "C": "Parcialmente certo — aplicável apenas a navios de casco de madeira.",
+        "D": "Parcialmente certo — aplicável apenas a embarcações miúdas.",
+        "E": "Prejudicado — o conceito pertence ao Capítulo 2, não ao Capítulo 1."
+      },
+      "answer": "B",
+      "comment": "Fundamento técnico (art. 1.11): Embora carena seja empregada algumas vezes em lugar de obras vivas, o art. 1.11 faz uma distinção rigorosa: carena significa com mais propriedade o invólucro do casco nas obras vivas (a superfície/chapeamento exterior da parte imersa abaixo do plano de flutuação em plena carga), e não o volume interno de tanques de lastro.",
+      "reference": "Arte Naval (8ª ed.), Cap. 1, Seção A, art. 1.11",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798826798898_w1pzt",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "ce",
+      "stem": "Avalie as assertivas I a V relacionando o art. 1.11 (Obras vivas e carena), a Fig. 1-3 e o art. 2.2 (Linha de flutuação):I. As obras vivas compreendem a parte do casco situada abaixo do plano de flutuação em plena carga.II. As obras mortas (Fig. 1-3) correspondem à porção do costado situada acima da linha-d'água.III. O termo carena designa com maior propriedade o invólucro do casco nas obras vivas.IV. A flutuação em plena carga equivale à flutuação leve, pois ambas representam o navio completamente vazio de carga.V. Os calados AV e AR indicados na Fig. 1-3 correspondem respectivamente às profundidades imersas a vante e a ré até a linha-d'água.Assinale a sequência correta:",
+      "options": {
+        "A": "C – C – E – E – C",
+        "B": "C – E – C – E – E",
+        "C": "E – C – C – E – C",
+        "D": "C – C – C – E – C",
+        "E": "C – C – C – C – E"
+      },
+      "answer": "D",
+      "comment": "Análise item a item (art. 1.11, Fig. 1-3 e art. 2.2):I (Certa): definição exata do art. 1.11.II (Certa): na Fig. 1-3, o item 15 (Obras Mortas) aponta para a parte do costado acima da linha-d'água.III (Certa): precisão conceitual expressa no art. 1.11.IV (Errada): conforme o art. 2.2, a flutuação carregada (ou em plena carga) corresponde ao navio completamente carregado, enquanto a flutuação leve corresponde ao navio completamente vazio (sem carga).V (Certa): itens 09 e 17 da Fig. 1-3.Sequência correta: C – C – C – E – C (alternativa D).",
+      "reference": "Arte Naval (8ª ed.), Cap. 1, Seção A, art. 1.11 e Fig. 1-3 (c/c art. 2.2)",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798826798898_xm6di",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "correta",
+      "stem": "Julgue a assertiva a seguir como Certa ou Errada: A expressão forro interior do fundo era antigamente a denominação do revestimento interior do fundo do navio, correspondendo ao que atualmente se denomina teto do fundo duplo (inner bottom).",
+      "options": {
+        "A": "Certo — a assertiva está integralmente de acordo com o texto de Arte Naval.",
+        "B": "Errado — a assertiva contém erro conceitual em relação ao texto de Arte Naval.",
+        "C": "Parcialmente certo — aplicável apenas a navios-tanque de casco singelo.",
+        "D": "Parcialmente certo — aplicável apenas ao convés resistente.",
+        "E": "Prejudicado — o conceito pertence ao Capítulo 6, não ao Capítulo 1."
+      },
+      "answer": "A",
+      "comment": "Fundamento técnico (art. 1.18): O art. 1.18 registra essa evolução terminológica: o antigo forro interior do fundo (mostrado também na Fig. 1-4a) corresponde hoje ao teto do fundo duplo (inner bottom), revestimento estanque superior dos tanques do fundo duplo que também contribui para a resistência longitudinal do navio (art. 1.55c).",
+      "reference": "Arte Naval (8ª ed.), Cap. 1, Seção A, art. 1.18",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798826798898_2gpdi",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "incorreta",
+      "stem": "Com base no art. 1.19 e nas figuras correlatas de Arte Naval, assinale a alternativa INCORRETA sobre as bochechas do navio:",
+      "options": {
+        "A": "São as partes curvas do costado de um e de outro bordo, situadas junto à roda de proa.",
+        "B": "Situam-se exclusivamente na extremidade de ré do casco, contornando o painel de popa e o cadaste.",
+        "C": "Existem simetricamente em ambos os bordos do navio (bochecha de boreste e bochecha de bombordo).",
+        "D": "Podem também ser designadas pelo termo amura, conforme a sinonímia apontada no art. 1.20.",
+        "E": "Aparecem identificadas na vista exterior do navio (Fig. 1-3) na região curva de vante do costado."
+      },
+      "answer": "B",
+      "comment": "Fundamento técnico (art. 1.19): A alternativa B é INCORRETA porque as bochechas ficam a vante, junto à roda de proa — e não na extremidade de ré junto ao cadaste (onde ficam as alhetas, item 16 da Fig. 1-3).A, C, D e E (Corretas): refletem com precisão o art. 1.19, o art. 1.20 e a Fig. 1-3.",
+      "reference": "Arte Naval (8ª ed.), Cap. 1, Seção A, art. 1.19",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798826798898_erdiu",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "ce",
+      "stem": "Sobre o termo amura (bow ou tack), tratado no art. 1.20 de Arte Naval, analise as assertivas I a V:I. O termo amura tem o mesmo significado anatômico de bochecha.II. Amura designa também uma direção qualquer compreendida entre a proa e o través do navio.III. Na correspondência em língua inglesa apresentada na obra, amura equivale a bow ou tack.IV. Uma direção compreendida entre o través e a popa é tecnicamente denominada amura.V. Existem amuras em ambos os bordos, correspondendo às regiões curvas do costado junto à roda de proa em boreste e em bombordo.Assinale a sequência correta:",
+      "options": {
+        "A": "C – C – C – E – C",
+        "B": "C – E – C – E – C",
+        "C": "E – C – C – E – E",
+        "D": "C – C – E – C – E",
+        "E": "C – C – C – C – E"
+      },
+      "answer": "A",
+      "comment": "Análise item a item (art. 1.20):TermoLocalização no cascoSentido direcionalBochecha (art. 1.19)Partes curvas do costado de cada bordo junto à roda de proa—Amura (bow / tack, art. 1.20)O mesmo que bochechaDireção qualquer entre a proa e o travésAlheta (Fig. 1-3)Região curva do costado na popaSetor de ré (entre o través e a popa)Logo, I, II, III e V são Certas e IV é Errada. Sequência correta: C – C – C – E – C (alternativa A).",
+      "reference": "Arte Naval (8ª ed.), Cap. 1, Seção A, art. 1.20",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798826798898_mwuse",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "incorreta",
+      "stem": "Com base no art. 1.21 de Arte Naval, assinale a alternativa INCORRETA a respeito da borda do navio:",
+      "options": {
+        "A": "A borda é o limite superior do costado do navio.",
+        "B": "A borda pode terminar na altura do convés, situação em que recebe balaustrada.",
+        "C": "A borda pode elevar-se um pouco mais acima do convés, constituindo a borda-falsa.",
+        "D": "A borda corresponde ao limite inferior do costado junto à curvatura do bojo, onde são fixadas as bolinas.",
+        "E": "A escolha entre balaustrada ou elevação em chapa define o remate superior do costado na altura do convés."
+      },
+      "answer": "D",
+      "comment": "Fundamento técnico (art. 1.21): A alternativa D é INCORRETA porque a borda é o limite superior do costado, nunca o limite inferior junto ao bojo (que pertence à região do fundo/obras vivas).A, B, C e E (Corretas): reproduzem as duas possibilidades descritas no art. 1.21: terminar no nível do convés (recebendo balaustrada) ou elevar-se um pouco mais (formando a borda-falsa).",
+      "reference": "Arte Naval (8ª ed.), Cap. 1, Seção A, art. 1.21",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798826798898_s2nwb",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "correta",
+      "stem": "De acordo com o art. 1.22 de Arte Naval, qual é a característica estrutural e a finalidade principal da borda-falsa (bulwark)?",
+      "options": {
+        "A": "Viga longitudinal pesada contínua no convés principal, destinada a absorver integralmente os esforços de flexão da viga navio.",
+        "B": "Parapeito removível formado apenas por cabos de fibra esticados em balaustres tubulares, instalado exclusivamente no tombadilho.",
+        "C": "Parapeito em convés exposto ao tempo, de estrutura mais leve que as outras chapas do costado, para proteger pessoal e material contra queda ao mar.",
+        "D": "Antepara transversal estanque situada a vante para conter o alagamento progressivo em caso de abalroamento de proa.",
+        "E": "Revestimento de madeira colocado sobre o chapeamento do convés para isolamento térmico e antiderrapância."
+      },
+      "answer": "C",
+      "comment": "Fundamento técnico (art. 1.22): A borda-falsa (bulwark) é um parapeito instalado em convés exposto ao tempo. Sua estrutura é mais leve que as outras chapas do costado (precisamente para não assumir grandes tensões da viga navio), e sua função essencial é proteger o pessoal e o material que estiverem no convés, evitando que caiam ao mar.A (Incorreta): contraria o fato de ser estrutura mais leve.B (Incorreta): descreve balaustrada/guarda-mancebo, não borda-falsa.D (Incorreta): descreve a antepara de colisão AV (art. 1.55d).E (Incorreta): descreve o revestimento de madeira dos conveses (art. 6.24).",
+      "reference": "Arte Naval (8ª ed.), Cap. 1, Seção A, art. 1.22",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798826798898_rupoy",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "correta",
+      "stem": "Julgue a assertiva a seguir como Certa ou Errada: Na borda-falsa existem sempre saídas de água (freeing ports), que podem possuir portinholas que se abrem somente de dentro para fora, a fim de permitir o escoamento das grandes massas de água embarcadas no convés em mar grosso, não se devendo confundi-las com escovéns e embornais.",
+      "options": {
+        "A": "Certo — a assertiva está integralmente de acordo com o texto de Arte Naval.",
+        "B": "Errado — a assertiva contém erro conceitual em relação ao texto de Arte Naval.",
+        "C": "Parcialmente certo — as portinholas abrem-se apenas de fora para dentro.",
+        "D": "Parcialmente certo — saídas de água são sinônimas de escovéns.",
+        "E": "Prejudicado — o conceito pertence ao Capítulo 4, não ao Capítulo 1."
+      },
+      "answer": "A",
+      "comment": "Fundamento técnico (art. 1.22 c/c art. 1.91): O art. 1.22 estabelece que na borda-falsa há sempre saídas de água (art. 1.91), podendo ter portinholas que se abrem somente de dentro para fora (em torno de um eixo horizontal, ou grade fixa) para dar vazão às grandes massas de água embarcadas em mar grosso. O art. 1.91 reforça expressamente que não se deve confundir saídas de água (freeing ports) com escovéns nem com embornais.",
+      "reference": "Arte Naval (8ª ed.), Cap. 1, Seção A, art. 1.22 (c/c art. 1.91)",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798826798898_yfw3j",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "ce",
+      "stem": "Consolidando os arts. 1.21 e 1.22 (e sua remissão ao art. 1.91) de Arte Naval, avalie as assertivas I a V:I. A borda corresponde ao limite superior do costado.II. Se o costado termina exatamente na altura do convés, a borda recebe balaustrada.III. A borda-falsa tem chapas estruturalmente mais espessas e pesadas do que as chapas principais do costado.IV. As portinholas das saídas de água na borda-falsa abrem-se livremente tanto de fora para dentro quanto de dentro para fora.V. A finalidade das saídas de água na borda-falsa é escoar grandes massas de água embarcadas no convés em mar grosso.Assinale a sequência correta:",
+      "options": {
+        "A": "C – C – C – E – C",
+        "B": "C – E – E – E – C",
+        "C": "E – C – E – C – C",
+        "D": "C – C – E – C – E",
+        "E": "C – C – E – E – C"
+      },
+      "answer": "E",
+      "comment": "Análise item a item (arts. 1.21, 1.22 e 1.91):I (Certa): definição do art. 1.21.II (Certa): art. 1.21.III (Errada): o art. 1.22 afirma que a borda-falsa é de estrutura mais leve que as outras chapas do costado.IV (Errada): as portinholas abrem-se somente de dentro para fora (para impedir que as ondas entrem no convés pelo mesmo vão).V (Certa): finalidade explícita nos arts. 1.22 e 1.91.Sequência correta: C – C – E – E – C (alternativa E).",
+      "reference": "Arte Naval (8ª ed.), Cap. 1, Seção A, arts. 1.21 e 1.22",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798826798898_ts2g0",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "correta",
+      "stem": "Segundo o art. 1.38 de Arte Naval, como se define o castelo de proa (forecastle deck), ou simplesmente castelo?",
+      "options": {
+        "A": "Compartimento estanque situado abaixo do teto do fundo duplo, na extremidade de vante, destinado exclusivamente à estiva da amarra.",
+        "B": "Pavimento contínuo mais elevado de proa a popa, que atua como aba superior da viga navio nos navios mercantes.",
+        "C": "Superestrutura erigida a meia-nau sobre o convés principal, abrigando o passadiço e o convés do tijupá.",
+        "D": "Estrutura aberta na extremidade da popa destinada ao alojamento da máquina do leme e dos propulsores azimutais.",
+        "E": "Superestrutura situada na parte extrema da proa, podendo ser acompanhada de elevação da borda."
+      },
+      "answer": "E",
+      "comment": "Fundamento técnico (art. 1.38): O castelo de proa (forecastle deck), ou simplesmente castelo, é a superestrutura localizada na parte extrema da proa, podendo ser acompanhada de elevação da borda.A (Incorreta): refere-se ao paiol da amarra (art. 1.68).B (Incorreta): descreve o convés principal / resistente.C (Incorreta): descreve a superestrutura central (art. 1.40 e Fig. 1-7).D (Incorreta): confunde com a região da popa / tombadilho.",
+      "reference": "Arte Naval (8ª ed.), Cap. 1, Seção A, art. 1.38",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798826798898_aedus",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "incorreta",
+      "stem": "A respeito das superestruturas descritas nos arts. 1.38 a 1.40 e ilustradas na Fig. 1-7 de Arte Naval, assinale a alternativa INCORRETA:",
+      "options": {
+        "A": "O tombadilho (poop deck) é a superestrutura localizada na parte extrema da proa, sendo sempre desprovido de elevação da borda.",
+        "B": "O castelo de proa (forecastle deck) situa-se na parte extrema da proa, podendo ser acompanhado de elevação da borda.",
+        "C": "A superestrutura central é a superestrutura localizada na região a meia-nau do navio.",
+        "D": "O tombadilho (poop deck) localiza-se na extremidade de ré do navio, podendo ser acompanhado de elevação da borda.",
+        "E": "Um navio mercante clássico pode apresentar simultaneamente castelo a vante, superestrutura central a meia-nau e tombadilho a ré."
+      },
+      "answer": "A",
+      "comment": "Fundamento técnico (arts. 1.38 a 1.40): A alternativa A é INCORRETA por dois motivos: o tombadilho (poop deck) fica na extremidade da popa (não da proa), e assim como o castelo, pode ser acompanhado de elevação da borda (art. 1.39).SuperestruturaArtigoPosiçãoInglês / ObservaçãoCastelo de proa1.38Parte extrema da proaForecastle deck; pode ter elevação da borda.Superestrutura central1.40Meia-nau do navioEntre os poços AV e AR (Fig. 1-7).Tombadilho1.39Parte extrema da popaPoop deck; pode ter elevação da borda.",
+      "reference": "Arte Naval (8ª ed.), Cap. 1, Seção A, arts. 1.38 a 1.40",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798826798898_tgp6r",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "ce",
+      "stem": "Analise a Fig. 1-7 (Superestruturas de um navio mercante) de Arte Naval e julgue as assertivas I a V:I. O convés do tijupá ocupa o nível mais elevado da superestrutura central.II. Na legenda da Fig. 1-7, acima do convés do passadiço encontra-se o convés superior, e acima deste o convés do tijupá.III. O poço AV localiza-se no nível do convés principal, entre o castelo e a superestrutura central.IV. O poço AR localiza-se no nível do convés principal, entre a superestrutura central e o tombadilho.V. O convés principal estende-se na base inferior das superestruturas ilustradas na figura.Assinale a sequência correta:",
+      "options": {
+        "A": "C – E – C – C – E",
+        "B": "E – C – C – E – C",
+        "C": "C – C – E – C – C",
+        "D": "E – E – C – C – C",
+        "E": "C – C – C – C – C"
+      },
+      "answer": "E",
+      "comment": "Leitura exata da Fig. 1-7: A ilustração mostra, no sentido longitudinal de vante para ré: Castelo → Poço AV → Superestrutura Central → Poço AR → Tombadilho, assentados sobre o Convés Principal. Na superestrutura central, de baixo para cima a partir do convés principal, leem-se os pavimentos: Convés do Passadiço → Convés Superior → Convés do Tijupá. Todas as cinco assertivas são Certas (C – C – C – C – C, alternativa E).",
+      "reference": "Arte Naval (8ª ed.), Cap. 1, Seção A, Fig. 1-7",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798826798898_8u5b5",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "incorreta",
+      "stem": "Observando a configuração clássica de um navio mercante na Fig. 1-7 de Arte Naval, assinale a alternativa INCORRETA quanto ao significado e à posição dos poços (Poço AV e Poço AR):",
+      "options": {
+        "A": "São trechos expostos do convés principal compreendidos entre as superestruturas separadas do navio.",
+        "B": "Constituem túneis verticais fechados dentro do fundo duplo destinados à passagem dos eixos propulsores.",
+        "C": "O Poço AV situa-se entre o castelo de proa e a superestrutura central.",
+        "D": "O Poço AR situa-se entre a superestrutura central e o tombadilho.",
+        "E": "Recebem a designação de \"poço\" por permanecerem em nível inferior ao dos tetos das superestruturas que os ladeiam."
+      },
+      "answer": "B",
+      "comment": "Fundamento técnico (Fig. 1-7): A alternativa B é INCORRETA porque os poços AV e AR são trechos externos e expostos do convés principal situados nos intervalos entre castelo, superestrutura central e tombadilho — não tendo nenhuma relação com o fundo duplo nem com túneis de eixo (art. 1.65).A, C, D e E (Corretas): descrevem exatamente a geometria ilustrada na Fig. 1-7.",
+      "reference": "Arte Naval (8ª ed.), Cap. 1, Seção A, Fig. 1-7",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798826798898_cvtn4",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "correta",
+      "stem": "Julgue a assertiva a seguir como Certa ou Errada: Conforme a disposição ilustrada na Fig. 1-7 de Arte Naval, o convés principal situa-se no topo absoluto da superestrutura central, acima do convés do tijupá e do convés do passadiço.",
+      "options": {
+        "A": "Certo — a assertiva está integralmente de acordo com o texto de Arte Naval.",
+        "B": "Errado — a assertiva contém erro conceitual em relação ao texto de Arte Naval.",
+        "C": "Parcialmente certo — aplicável apenas ao tombadilho de popa.",
+        "D": "Parcialmente certo — aplicável apenas ao castelo de proa.",
+        "E": "Prejudicado — o conceito pertence ao Capítulo 3, não ao Capítulo 1."
+      },
+      "answer": "B",
+      "comment": "Fundamento técnico (Fig. 1-7): A ordem vertical está invertida. Na Fig. 1-7, o convés principal é o pavimento inferior contínuo sobre o qual se erguem o castelo, a superestrutura central e o tombadilho; o pavimento situado no topo da superestrutura central é o convés do tijupá.",
+      "reference": "Arte Naval (8ª ed.), Cap. 1, Seção A, Fig. 1-7",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798826798898_mk3bt",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "ce",
+      "stem": "Avalie as assertivas I a V sobre termos em inglês e localização das superestruturas (arts. 1.38 a 1.40 e Fig. 1-7):I. A designação inglesa para castelo de proa é poop deck.II. A designação inglesa para tombadilho é forecastle deck.III. A superestrutura central localiza-se a meia-nau do navio.IV. O castelo de proa pode ser acompanhado de elevação da borda.V. O tombadilho localiza-se na extremidade de ré, podendo também ser acompanhado de elevação da borda.Assinale a sequência correta:",
+      "options": {
+        "A": "C – C – C – C – C",
+        "B": "E – E – E – C – C",
+        "C": "C – E – C – C – E",
+        "D": "E – E – C – C – C",
+        "E": "E – C – C – E – C"
+      },
+      "answer": "D",
+      "comment": "Análise item a item (arts. 1.38 a 1.40):I (Errada): castelo de proa em inglês é forecastle deck (art. 1.38).II (Errada): tombadilho em inglês é poop deck (art. 1.39).III (Certa): art. 1.40.IV (Certa): art. 1.38.V (Certa): art. 1.39.Sequência correta: E – E – C – C – C (alternativa D).",
+      "reference": "Arte Naval (8ª ed.), Cap. 1, Seção A, arts. 1.38 a 1.40",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798826798898_ulxyn",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "correta",
+      "stem": "Na Fig. 1-12 (Detalhe da proa) do Capítulo 1 de Arte Naval, são identificadas peças estruturais, acessórios e elementos tradicionais da extremidade de vante. Qual alternativa reúne apenas elementos corretamente presentes nessa figura?",
+      "options": {
+        "A": "Gurupés, roda de proa, contrarroda, talhamar, figura de proa e quilha.",
+        "B": "Cadaste exterior, soleira da clara do hélice, leme, bolinas e pés-de-galinha.",
+        "C": "Tombadilho, poço AR, buzina do painel, cambotas e tubo telescópico.",
+        "D": "Espelho de popa, tubulão da madre, rabeta do cadaste e alheta de boreste.",
+        "E": "Carlinga do mastro de ré, paiol da máquina do leme e chapa colar do eixo."
+      },
+      "answer": "A",
+      "comment": "Fundamento técnico (Fig. 1-12): A legenda da Fig. 1-12 (Detalhe da proa) identifica os seguintes elementos na região de vante: gurupés, escovém, buzina, raposas, quilha, recesso do tonel, figura de proa, talhamar, roda de proa e contrarroda.B (Incorreta): lista exatamente os apêndices e peças da popa/carena (art. 1.50).C, D e E (Incorretas): reúnem elementos da popa ou de compartimentos internos.",
+      "reference": "Arte Naval (8ª ed.), Cap. 1, Seção A, Fig. 1-12",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798826798898_zs8cg",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "incorreta",
+      "stem": "Considerando os elementos ilustrados na Fig. 1-12 (Detalhe da proa) e suas referências correlatas em Arte Naval (arts. 1.54, 1.115 e 1.120), assinale a alternativa INCORRETA:",
+      "options": {
+        "A": "A roda de proa prolonga a quilha na extremidade de vante do navio, sendo acompanhada internamente pela contrarroda.",
+        "B": "A buzina situada na borda da proa serve de guia aos cabos de amarração do navio.",
+        "C": "O escovém localiza-se na região da proa/bochecha para passagem e alojamento da amarra e da âncora.",
+        "D": "As raposas (anchor bolster) eram apoios salientes para as unhas de âncoras Almirantado ou, em navios de proa bulbosa, recessos no costado na extremidade inferior do escovém.",
+        "E": "O gurupés e o talhamar constituem reforços exclusivos da popa tipo espelho, localizados abaixo da linha-d'água junto à porta do leme."
+      },
+      "answer": "E",
+      "comment": "Fundamento técnico (Fig. 1-12 c/c arts. 1.115 e 1.120): A alternativa E é INCORRETA porque tanto o gurupés quanto o talhamar são elementos típicos da proa (Fig. 1-12), e não da popa tipo espelho.A, B, C e D (Corretas): descrevem fielmente a roda de proa/contrarroda (Fig. 1-12 e art. 1.54a), a buzina (art. 1.120), o escovém e as raposas (art. 1.115).",
+      "reference": "Arte Naval (8ª ed.), Cap. 1, Seção A, Fig. 1-12 (c/c arts. 1.115 e 1.120)",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798826798898_nojfj",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "ce",
+      "stem": "Analise as assertivas I a V sobre o torreão de comando, conforme o art. 1.49 de Arte Naval:I. Tratava-se de um abrigo encouraçado empregado nos antigos navios de guerra de grande porte.II. Era destinado ao Comandante e também podia ser denominado torre de comando.III. Situava-se em posição que permitia dominar com a vista um grande campo no horizonte.IV. Localizava-se sob o passadiço, substituindo-o para o comando do navio em combate.V. Ficava posicionado no fundo do porão central, abaixo da linha-d'água, desprovido de qualquer visibilidade externa.Assinale a sequência correta:",
+      "options": {
+        "A": "C – C – E – C – E",
+        "B": "E – C – C – C – E",
+        "C": "C – C – C – C – E",
+        "D": "C – E – C – C – E",
+        "E": "C – C – C – E – C"
+      },
+      "answer": "C",
+      "comment": "Análise item a item (art. 1.49):I (Certa): abrigo encouraçado dos antigos navios de guerra de grande porte.II (Certa): destinado ao Comandante; sinônimo: torre de comando.III (Certa): de seu interior dominava-se com a vista um grande campo no horizonte.IV (Certa): localizado sob o passadiço, substituía o passadiço para o comando em combate.V (Errada): contraria diretamente o requisito de amplo campo visual no horizonte e sua localização sob o passadiço.Sequência correta: C – C – C – C – E (alternativa C).",
+      "reference": "Arte Naval (8ª ed.), Cap. 1, Seção A, art. 1.49",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798826798898_nwqpz",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "correta",
+      "stem": "Julgue a assertiva a seguir como Certa ou Errada: Nos antigos navios de guerra de grande porte, o torreão de comando localizava-se sob o passadiço e tinha a função de substituir o passadiço para o comando do navio em combate.",
+      "options": {
+        "A": "Certo — a assertiva está integralmente de acordo com o texto de Arte Naval.",
+        "B": "Errado — a assertiva contém erro conceitual em relação ao texto de Arte Naval.",
+        "C": "Parcialmente certo — localizava-se acima do tijupá.",
+        "D": "Parcialmente certo — destinava-se apenas ao controle de avarias.",
+        "E": "Prejudicado — o conceito pertence ao Capítulo 3, não ao Capítulo 1."
+      },
+      "answer": "A",
+      "comment": "Fundamento técnico (art. 1.49): Exato. O passadiço normal oferecia menor proteção balística; por isso, em combate, o Comandante recolhia-se ao torreão de comando (torre de comando), situado logo sob o passadiço, mantendo proteção encouraçada e amplo horizonte visual.",
+      "reference": "Arte Naval (8ª ed.), Cap. 1, Seção A, art. 1.49",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798826798898_rktzy",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "incorreta",
+      "stem": "De acordo com a definição e os exemplos de apêndices constantes no art. 1.50 de Arte Naval, assinale a alternativa INCORRETA:",
+      "options": {
+        "A": "Os apêndices são partes relativamente pequenas do casco que se projetam além da superfície exterior do chapeamento da carena.",
+        "B": "As cavernas, os vaus, as hastilhas e os pés-de-carneiro são exemplos típicos de apêndices do casco.",
+        "C": "A parte saliente da quilha maciça, o leme e as bolinas integram o conjunto de apêndices do navio.",
+        "D": "Os pés-de-galinha, o cadaste exterior e a soleira da clara do hélice figuram entre os exemplos de apêndices citados no art. 1.50.",
+        "E": "Por projetarem-se além do chapeamento exterior da carena, os apêndices constituem uma parcela própria no cálculo do deslocamento do navio (art. 2.69)."
+      },
+      "answer": "B",
+      "comment": "Fundamento técnico (art. 1.50 c/c art. 2.69): A alternativa B é INCORRETA porque cavernas, vaus, hastilhas e pés-de-carneiro são peças da estrutura interna do casco (Seção B do Cap. 1 e Cap. 6), jamais projeções externas além do chapeamento da carena.A, C, D e E (Corretas): reproduzem a definição exata do art. 1.50, os seis exemplos ali listados (parte saliente da quilha maciça, leme, bolinas, pés-de-galinha, cadaste exterior, soleira da clara do hélice) e a parcela correspondente no cálculo do deslocamento (art. 2.69: deslocamento moldado + chapeamento + apêndices).",
+      "reference": "Arte Naval (8ª ed.), Cap. 1, Seção A, art. 1.50 (c/c art. 2.69)",
+      "image": "",
+      "selected": null,
+      "eliminated": []
+    },
+    {
+      "id": "q_1798826798898_z2cav",
+      "areaId": "area-2",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "type": "ce",
+      "stem": "Em síntese final da Seção A (Do Navio), avalie as assertivas I a V integrando detalhes da proa, torreão de comando e apêndices:I. Os apêndices são partes relativamente pequenas do casco que se projetam além da superfície exterior do chapeamento da carena.II. A parte saliente da quilha maciça, o leme, as bolinas e os pés-de-galinha são exemplos de apêndices.III. O cadaste exterior e a soleira da clara do hélice não podem ser considerados apêndices por fazerem parte do fundo duplo interno.IV. O torreão de comando era uma superestrutura leve de alumínio instalada sobre o tombadilho para manobras de atracação.V. Na Fig. 1-12, observam-se na região da proa elementos como roda de proa, contrarroda, talhamar, escovém, buzina e raposas.Assinale a sequência correta:",
+      "options": {
+        "A": "C – C – C – E – C",
+        "B": "C – C – E – E – C",
+        "C": "C – E – E – C – C",
+        "D": "E – C – E – E – C",
+        "E": "C – C – E – C – E"
+      },
+      "answer": "B",
+      "comment": "Análise item a item (Fig. 1-12, arts. 1.49 e 1.50):I (Certa): definição literal do art. 1.50.II (Certa): exemplos literais do art. 1.50.III (Errada): o art. 1.50 cita expressamente o cadaste exterior e a soleira da clara do hélice como exemplos de apêndices.IV (Errada): o torreão de comando (art. 1.49) era abrigo encouraçado de antigos navios de guerra de grande porte, situado sob o passadiço para o comando em combate.V (Certa): todos esses rótulos constam na Fig. 1-12 (Detalhe da proa).Sequência correta: C – C – E – E – C (alternativa B).",
+      "reference": "Arte Naval (8ª ed.), Cap. 1, Seção A, Fig. 1-12, arts. 1.49 e 1.50",
+      "image": "",
+      "selected": null,
+      "eliminated": []
     }
   ],
   "summaries": [
@@ -2743,31 +3499,6 @@
       "tag": ""
     },
     {
-      "id": "sum_1798731262595_ztttk",
-      "subjectId": "subj-an-1",
-      "chapterId": "chap-an-1",
-      "title": "Aula - Arte Naval - Cap.1 - Seções A a C",
-      "url": "https://notebooklm.link.google/OiaYXYFZC2vJ",
-      "tag": "Site",
-      "studied": false
-    },
-    {
-      "id": "sum_1798731342539_acotg",
-      "subjectId": "subj-an-1",
-      "chapterId": "chap-an-1",
-      "title": "Aula - Cap. 1 - Seções D a G",
-      "url": "https://notebooklm.link.google/mhznnCrtK0Yz",
-      "tag": "Site"
-    },
-    {
-      "id": "sum_1798731733722_tipsl",
-      "subjectId": "subj-an-1",
-      "chapterId": "chap-an-1",
-      "title": "Aula - Cap. 1 - Seções H a J",
-      "url": "https://notebooklm.link.google/wI9hPZECPEVj",
-      "tag": "Site"
-    },
-    {
       "id": "sum_1798733126357_lib8i",
       "subjectId": "subj-an-1",
       "chapterId": "chap-an-2",
@@ -2790,6 +3521,14 @@
       "title": "Aula - Forces Affecting the Ship",
       "url": "https://notebooklm.link.google/LvcwtdU5avFF",
       "tag": "Site"
+    },
+    {
+      "id": "sum_1798853247744_oyk3j",
+      "subjectId": "subj-an-1",
+      "chapterId": "chap-an-1",
+      "title": "Aula Reversa - Capítulo 1",
+      "url": "https://notebooklm.link.google/CZXsaHudZMX6",
+      "tag": "Reversa"
     }
   ],
   "trail": [
@@ -2823,7 +3562,8 @@
   ],
   "trailProgress": {
     "t-01": {
-      "site": true
+      "site": true,
+      "audio": true
     }
   },
   "trailItems": [
